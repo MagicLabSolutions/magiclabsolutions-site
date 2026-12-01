@@ -25,12 +25,12 @@ phone_langs: [en, de, es, fr, pt-BR, ja, ko, zh-Hans]
   <title>Toc Toc — {{ copy.headline }} · Magic Lab Solutions</title>
   <meta name="description" content="{{ copy.description | escape }}">
   <meta name="theme-color" content="#101528">
-  <link rel="canonical" {% static_href %}href="https://magiclabsolutions.com{{ prefix }}/apps/toctoc/"{% endstatic_href %}>
+  <link rel="canonical" {% static_href %}href="{{ site.url }}{{ prefix }}/apps/toctoc/"{% endstatic_href %}>
   {% for lang in site.languages %}
   {% assign lang_prefix = '' %}{% if lang != site.default_lang %}{% assign lang_prefix = lang | prepend: '/' %}{% endif %}
-  <link rel="alternate" hreflang="{{ lang }}" {% static_href %}href="https://magiclabsolutions.com{{ lang_prefix }}/apps/toctoc/"{% endstatic_href %}>
+  <link rel="alternate" hreflang="{{ lang }}" {% static_href %}href="{{ site.url }}{{ lang_prefix }}/apps/toctoc/"{% endstatic_href %}>
   {% endfor %}
-  <link rel="alternate" hreflang="x-default" {% static_href %}href="https://magiclabsolutions.com/apps/toctoc/"{% endstatic_href %}>
+  <link rel="alternate" hreflang="x-default" {% static_href %}href="{{ site.url }}/apps/toctoc/"{% endstatic_href %}>
   <link rel="icon" href="/images/portfolio/toctoc/icon.webp" type="image/png">
   <link rel="stylesheet" href="/css/toctoc.css">
   <link rel="stylesheet" href="{{ '/css/portfolio.css' | relative_url }}">
@@ -48,7 +48,7 @@ phone_langs: [en, de, es, fr, pt-BR, ja, ko, zh-Hans]
       <nav aria-label="{{ copy.languages }}">
         {% for lang in site.languages %}
         {% assign lang_prefix = '' %}{% if lang != site.default_lang %}{% assign lang_prefix = lang | prepend: '/' %}{% endif %}
-        <a lang="{{ lang }}" hreflang="{{ lang }}" {% if lang == site.active_lang %}aria-current="page"{% endif %} {% static_href %}href="https://magiclabsolutions.com{{ lang_prefix }}/apps/toctoc/"{% endstatic_href %}>{{ site.data.language_names[lang] }}</a>
+        <a lang="{{ lang }}" hreflang="{{ lang }}" {% if lang == site.active_lang %}aria-current="page"{% endif %} {% static_href %}href="{{ site.url }}{{ lang_prefix }}/apps/toctoc/"{% endstatic_href %}>{{ site.data.language_names[lang] }}</a>
         {% endfor %}
       </nav>
     </details>
@@ -115,9 +115,9 @@ phone_langs: [en, de, es, fr, pt-BR, ja, ko, zh-Hans]
   <footer class="wrap">
     <p><strong>Toc Toc</strong> · {{ copy.soon }}</p>
     <nav aria-label="{{ copy.footer_label | escape }}">
-      <a {% static_href %}href="https://magiclabsolutions.com{{ legal_prefix }}/toctoc/support/"{% endstatic_href %}>{{ copy.support }}</a>
+      <a {% static_href %}href="{{ site.url }}{{ legal_prefix }}/toctoc/support/"{% endstatic_href %}>{{ copy.support }}</a>
       <a href="mailto:contact@magiclabsolutions.com?subject=Toc%20Toc">{{ copy.contact }}</a>
-      <a {% static_href %}href="https://magiclabsolutions.com{{ legal_prefix }}/toctoc/privacy-policy/"{% endstatic_href %}>{{ copy.privacy }}</a>
+      <a {% static_href %}href="{{ site.url }}{{ legal_prefix }}/toctoc/privacy-policy/"{% endstatic_href %}>{{ copy.privacy }}</a>
       <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">{{ copy.terms }}</a>
     </nav>
     <small>© {{ site.time | date: '%Y' }} Magic Lab Solutions</small>

@@ -25,7 +25,7 @@ for prefix, language in [("", "en"), ("pt-BR/", "pt-BR")]:
         assert not any(tag in {"script", "form", "iframe"} for tag, _ in page.tags), path
         assert next(attrs["lang"] for tag, attrs in page.tags if tag == "html") == language
         for target_lang, target_prefix in [("en", ""), ("pt-BR", "/pt-BR")]:
-            target = f"https://magiclabsolutions.com{target_prefix}/tumtum/{document}/"
+            target = f"https://www.magiclabsolutions.com{target_prefix}/tumtum/{document}/"
             assert any(tag == "a" and attrs.get("lang") == target_lang and attrs.get("href") == target
                        for tag, attrs in page.tags), f"Broken language switch: {path} -> {target}"
         for tag, attrs in page.tags:

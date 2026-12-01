@@ -97,7 +97,7 @@ if __name__ == '__main__':
     catalog = {p['slug']:p for p in json.loads((ROOT/'_data/portfolio.json').read_text())}
     for p in PRODUCTS:
         item=catalog[p['slug']]
-        p.update(locale='en-US',status=item['status'],icon=item['icon'],landing=f'https://magiclabsolutions.com/apps/{p["slug"]}/',source_repository=item['repositories'][0])
+        p.update(locale='en-US',status=item['status'],icon=item['icon'],landing=f'https://www.magiclabsolutions.com/apps/{p["slug"]}/',source_repository=item['repositories'][0])
         p['cta']='Make a card' if p['slug']=='hooray' else ('Explore the project' if p['status']!='released' else 'Discover '+p['name'])
         p['store_format']='web-editorial' if p['device']=='web' else ('mac-16x10' if p['device']=='mac' else 'iphone-6.9')
         assert len(p['title'])<=30 and len(p['subtitle'])<=30, p['slug']

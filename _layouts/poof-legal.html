@@ -12,19 +12,19 @@
   <title>Poof · {{ title }} — Magic Lab Solutions</title>
   <meta name="description" content="{{ doc.intro | escape }}">
   <meta name="theme-color" content="#2b1257">
-  <link rel="canonical" {% static_href %}href="https://magiclabsolutions.com{{ prefix }}{{ page.url }}"{% endstatic_href %}>
-  <link rel="alternate" hreflang="en" {% static_href %}href="https://magiclabsolutions.com{{ page.url }}"{% endstatic_href %}>
-  <link rel="alternate" hreflang="pt-BR" {% static_href %}href="https://magiclabsolutions.com/pt-BR{{ page.url }}"{% endstatic_href %}>
-  <link rel="alternate" hreflang="x-default" {% static_href %}href="https://magiclabsolutions.com{{ page.url }}"{% endstatic_href %}>
+  <link rel="canonical" {% static_href %}href="{{ site.url }}{{ prefix }}{{ page.url }}"{% endstatic_href %}>
+  <link rel="alternate" hreflang="en" {% static_href %}href="{{ site.url }}{{ page.url }}"{% endstatic_href %}>
+  <link rel="alternate" hreflang="pt-BR" {% static_href %}href="{{ site.url }}/pt-BR{{ page.url }}"{% endstatic_href %}>
+  <link rel="alternate" hreflang="x-default" {% static_href %}href="{{ site.url }}{{ page.url }}"{% endstatic_href %}>
   <link rel="icon" href="/images/poof/app-icon.png" type="image/png">
   <link rel="stylesheet" href="/css/poof.css">
 </head>
 <body class="legal">
   <header class="brand-bar wrap">
-    <a class="brand" {% static_href %}href="https://magiclabsolutions.com/apps/poof/"{% endstatic_href %}><img src="/images/poof/app-icon.png" width="44" height="44" alt=""><span>Poof<small>Magic Lab Solutions</small></span></a>
+    <a class="brand" {% static_href %}href="{{ site.url }}/apps/poof/"{% endstatic_href %}><img src="/images/poof/app-icon.png" width="44" height="44" alt=""><span>Poof<small>Magic Lab Solutions</small></span></a>
     <nav aria-label="{{ copy.languages }}" class="languages">
-      <a {% if copy.lang == 'en' %}aria-current="page"{% endif %} {% static_href %}href="https://magiclabsolutions.com{{ page.url }}"{% endstatic_href %} lang="en">English</a>
-      <a {% if copy.lang == 'pt-BR' %}aria-current="page"{% endif %} {% static_href %}href="https://magiclabsolutions.com/pt-BR{{ page.url }}"{% endstatic_href %} lang="pt-BR">Português</a>
+      <a {% if copy.lang == 'en' %}aria-current="page"{% endif %} {% static_href %}href="{{ site.url }}{{ page.url }}"{% endstatic_href %} lang="en">English</a>
+      <a {% if copy.lang == 'pt-BR' %}aria-current="page"{% endif %} {% static_href %}href="{{ site.url }}/pt-BR{{ page.url }}"{% endstatic_href %} lang="pt-BR">Português</a>
     </nav>
   </header>
   <main>
@@ -55,8 +55,8 @@
   <footer>
     <p>{{ copy.note }}</p>
     <nav>
-      <a {% if page.document == 'privacy' %}aria-current="page"{% endif %} {% static_href %}href="https://magiclabsolutions.com{{ prefix }}/poof/privacy-policy/"{% endstatic_href %}>{{ copy.privacyTitle }}</a>
-      <a {% if page.document == 'terms' %}aria-current="page"{% endif %} {% static_href %}href="https://magiclabsolutions.com{{ prefix }}/poof/terms-of-use/"{% endstatic_href %}>{{ copy.termsTitle }}</a>
+      <a {% if page.document == 'privacy' %}aria-current="page"{% endif %} {% static_href %}href="{{ site.url }}{{ prefix }}/poof/privacy-policy/"{% endstatic_href %}>{{ copy.privacyTitle }}</a>
+      <a {% if page.document == 'terms' %}aria-current="page"{% endif %} {% static_href %}href="{{ site.url }}{{ prefix }}/poof/terms-of-use/"{% endstatic_href %}>{{ copy.termsTitle }}</a>
     </nav>
     <small>© 2026 Magic Lab Solutions</small>
   </footer>
