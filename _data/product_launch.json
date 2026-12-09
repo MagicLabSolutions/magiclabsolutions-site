@@ -1016,6 +1016,35 @@
           "ratio": 1.5,
           "source_sha256": "3caa24df422e930b7fa846b15abe0536cfef32d8f707a80ce4c153135c5ccd2c"
         }
+      },
+      {
+        "label": "Android",
+        "device": {
+          "image": {
+            "src": "/images/products-localized/giftly/en-US/android/native-1.webp",
+            "width": 840,
+            "height": 1874
+          },
+          "frame": {
+            "dimensions": [
+              1408,
+              2974
+            ],
+            "screen": [
+              60,
+              61,
+              1280,
+              2856
+            ],
+            "radius": 109,
+            "src": "/images/products/hardware/pixel-9-pro.webp",
+            "width": 1408,
+            "height": 2974
+          },
+          "kind": "android",
+          "ratio": 0.4734364492266308,
+          "source_sha256": "2f90d76615c4c44d41d69f286fc5bfdd17a6e0cbe26f6813fb0e36ce83608cd3"
+        }
       }
     ],
     "platforms": [
