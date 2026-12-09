@@ -1,0 +1,664 @@
+{
+  "gift": {
+    "ar": {
+      "title": "فكّر فيمن ستُهديه.",
+      "intro": "اختر اهتمامًا، وحوّل تلميحًا صغيرًا إلى فكرة هدية مدروسة.",
+      "label": "أكثر ما يحبه",
+      "options": [
+        "الفن والإبداع",
+        "طقوس القهوة",
+        "الطبيعة والهواء الطلق"
+      ],
+      "ideas": [
+        "دفتر رسم لعطلة نهاية الأسبوع",
+        "مجموعة لتذوّق القهوة",
+        "طقم نزهة للرحلات"
+      ],
+      "save": "احفظ هذه الفكرة",
+      "saved": "تم الحفظ ✓",
+      "kicker": "فكرة لشخص مميز",
+      "caption": "أفكار هدايا على سبيل المثال، وليست توصيات حيّة من الذكاء الاصطناعي.",
+      "added": "أُضيفت إلى قائمة الأمثلة."
+    },
+    "ca": {
+      "title": "Pensa en qui el rebrà.",
+      "intro": "Tria un interès i converteix una petita pista en una idea de regal ben pensada.",
+      "label": "El que més li agrada",
+      "options": [
+        "Art i creativitat",
+        "Rituals del cafè",
+        "A l'aire lliure"
+      ],
+      "ideas": [
+        "Un quadern d'esbossos per al cap de setmana",
+        "Un kit de tast de cafè",
+        "Un set de pícnic per a excursions"
+      ],
+      "save": "Desa aquesta idea",
+      "saved": "Desada ✓",
+      "kicker": "Una idea per a algú especial",
+      "caption": "Idees d'exemple, no recomanacions d'IA en temps real.",
+      "added": "Afegida a la teva llista d'exemple."
+    },
+    "cs": {
+      "title": "Ať je to hlavně o nich.",
+      "intro": "Vyber zájem a proměň drobné vodítko v promyšlený nápad na dárek.",
+      "label": "Co má nejradši",
+      "options": [
+        "Umění a tvoření",
+        "Kávové rituály",
+        "Pobyt v přírodě"
+      ],
+      "ideas": [
+        "Skicák na víkend",
+        "Degustační sada kávy",
+        "Piknikový set na výlety"
+      ],
+      "save": "Uložit tento nápad",
+      "saved": "Uloženo ✓",
+      "kicker": "Nápad pro někoho výjimečného",
+      "caption": "Ukázkové nápady na dárky, ne živá doporučení od AI.",
+      "added": "Přidáno do tvého ukázkového seznamu."
+    },
+    "da": {
+      "title": "Gør det personligt.",
+      "intro": "Vælg en interesse. Gør et lille hint til en gennemtænkt gaveidé.",
+      "label": "Det, de elsker mest",
+      "options": [
+        "Kunst og kreativitet",
+        "Kafferitualer",
+        "Livet udendørs"
+      ],
+      "ideas": [
+        "En skitsebog til weekenden",
+        "Et kaffesmagningssæt",
+        "Et picnicsæt til turen"
+      ],
+      "save": "Gem idéen",
+      "saved": "Gemt ✓",
+      "kicker": "En idé til en særlig person",
+      "caption": "Eksempler på gaveidéer, ikke live-anbefalinger fra AI.",
+      "added": "Tilføjet til din eksempelliste."
+    },
+    "de": {
+      "title": "Mach es persönlich.",
+      "intro": "Wähle ein Interesse und mach aus einem kleinen Hinweis eine liebevolle Geschenkidee.",
+      "label": "Was die Person liebt",
+      "options": [
+        "Kunst & Kreativität",
+        "Kaffee-Rituale",
+        "Raus in die Natur"
+      ],
+      "ideas": [
+        "Ein Skizzenbuch fürs Wochenende",
+        "Ein Kaffee-Tasting-Set",
+        "Ein Picknick-Set für die Wanderung"
+      ],
+      "save": "Idee speichern",
+      "saved": "Gespeichert ✓",
+      "kicker": "Eine Idee für einen besonderen Menschen",
+      "caption": "Beispielhafte Geschenkideen, keine Live-Empfehlungen einer KI.",
+      "added": "Zu deiner Beispielliste hinzugefügt."
+    },
+    "el": {
+      "title": "Σκέψου ποιος θα το πάρει.",
+      "intro": "Διάλεξε ένα ενδιαφέρον. Κάνε ένα μικρό στοιχείο μια προσεγμένη ιδέα για δώρο.",
+      "label": "Αυτό που αγαπά πιο πολύ",
+      "options": [
+        "Τέχνη και δημιουργία",
+        "Η τελετουργία του καφέ",
+        "Στο ύπαιθρο"
+      ],
+      "ideas": [
+        "Ένα μπλοκ σκίτσων για το Σαββατοκύριακο",
+        "Ένα σετ γευσιγνωσίας καφέ",
+        "Ένα σετ πικνίκ για πεζοπορία"
+      ],
+      "save": "Αποθήκευση ιδέας",
+      "saved": "Αποθηκεύτηκε ✓",
+      "kicker": "Μια ιδέα για κάποιον ξεχωριστό",
+      "caption": "Ενδεικτικές ιδέες, όχι ζωντανές προτάσεις AI.",
+      "added": "Προστέθηκε στη λίστα-παράδειγμα."
+    },
+    "es": {
+      "title": "Piensa en quien lo recibe.",
+      "intro": "Elige un interés y convierte una pequeña pista en una idea de regalo con cariño.",
+      "label": "Lo que más le gusta",
+      "options": [
+        "Arte y creatividad",
+        "Rituales de café",
+        "Aire libre"
+      ],
+      "ideas": [
+        "Un cuaderno de bocetos para el finde",
+        "Un kit de cata de café",
+        "Un set de pícnic para senderismo"
+      ],
+      "save": "Guardar esta idea",
+      "saved": "Guardada ✓",
+      "kicker": "Una idea para alguien especial",
+      "caption": "Ideas de ejemplo, no recomendaciones de IA en tiempo real.",
+      "added": "Añadida a tu lista de ejemplo."
+    },
+    "fi": {
+      "title": "Tee siitä henkilökohtainen.",
+      "intro": "Valitse kiinnostuksen kohde. Tee pienestä vihjeestä harkittu lahjaidea.",
+      "label": "Hänen lempijuttunsa",
+      "options": [
+        "Taide ja luovuus",
+        "Kahvihetket",
+        "Ulkoilu ja luonto"
+      ],
+      "ideas": [
+        "Luonnoskirja viikonlopuksi",
+        "Kahvinmaistelusetti",
+        "Piknikkisetti retkelle"
+      ],
+      "save": "Tallenna idea",
+      "saved": "Tallennettu ✓",
+      "kicker": "Idea jollekulle erityiselle",
+      "caption": "Esimerkkejä lahjaideoista, ei tekoälyn reaaliaikaisia suosituksia.",
+      "added": "Lisätty esimerkkilistaasi."
+    },
+    "fr": {
+      "title": "Pensez à la personne.",
+      "intro": "Choisissez un centre d’intérêt. Transformez un petit indice en idée cadeau attentionnée.",
+      "label": "Ce qu’elle préfère",
+      "options": [
+        "Art et créativité",
+        "Rituels du café",
+        "Grand air"
+      ],
+      "ideas": [
+        "Un carnet de croquis pour le week-end",
+        "Un coffret dégustation de café",
+        "Un kit pique-nique pour la randonnée"
+      ],
+      "save": "Enregistrer cette idée",
+      "saved": "Enregistrée ✓",
+      "kicker": "Une idée pour quelqu’un de spécial",
+      "caption": "Idées d’exemple, pas des recommandations d’IA en direct.",
+      "added": "Ajoutée à votre liste d’exemple."
+    },
+    "he": {
+      "title": "מתנה שמדברת אליהם.",
+      "intro": "בוחרים תחום עניין והופכים רמז קטן לרעיון למתנה מכל הלב.",
+      "label": "מה שהם הכי אוהבים",
+      "options": [
+        "אמנות ויצירה",
+        "טקסי קפה",
+        "טבע ושטח"
+      ],
+      "ideas": [
+        "מחברת סקיצות לסופ״ש",
+        "ערכת טעימות קפה",
+        "סט פיקניק לטיולים"
+      ],
+      "save": "שמירת הרעיון",
+      "saved": "נשמר ✓",
+      "kicker": "רעיון למישהו מיוחד",
+      "caption": "רעיונות למתנה לדוגמה, לא המלצות חיות של AI.",
+      "added": "נוסף לרשימת הדוגמה."
+    },
+    "hi": {
+      "title": "तोहफ़ा, उनके हिसाब से।",
+      "intro": "कोई दिलचस्पी चुनो। एक छोटे-से इशारे को दिल से सोचे तोहफ़े के आइडिया में बदलो।",
+      "label": "उन्हें सबसे ज़्यादा क्या पसंद है",
+      "options": [
+        "कला और क्रिएटिविटी",
+        "कॉफ़ी का शौक",
+        "कुदरत की सैर"
+      ],
+      "ideas": [
+        "वीकेंड के लिए स्केचबुक",
+        "कॉफ़ी टेस्टिंग किट",
+        "ट्रेकिंग पिकनिक सेट"
+      ],
+      "save": "यह आइडिया सेव करो",
+      "saved": "सेव हो गया ✓",
+      "kicker": "किसी खास के लिए एक आइडिया",
+      "caption": "ये तोहफ़े के उदाहरण आइडिया हैं, AI के लाइव सुझाव नहीं।",
+      "added": "तुम्हारी उदाहरण लिस्ट में जुड़ गया।"
+    },
+    "hr": {
+      "title": "Neka bude o njima.",
+      "intro": "Odaberi interes i pretvori mali trag u promišljenu ideju za poklon.",
+      "label": "Ono što najviše voli",
+      "options": [
+        "Umjetnost i kreativnost",
+        "Kavski rituali",
+        "Boravak u prirodi"
+      ],
+      "ideas": [
+        "Skicirka za vikend",
+        "Set za kušanje kave",
+        "Set za piknik na stazi"
+      ],
+      "save": "Spremi ovu ideju",
+      "saved": "Spremljeno ✓",
+      "kicker": "Ideja za nekoga posebnog",
+      "caption": "Primjeri ideja za poklon, a ne AI preporuke uživo.",
+      "added": "Dodano na tvoj popis primjera."
+    },
+    "hu": {
+      "title": "Róluk szóljon.",
+      "intro": "Válassz egy érdeklődési kört, és egy apró nyomból átgondolt ajándékötlet lesz.",
+      "label": "Amit a legjobban szeret",
+      "options": [
+        "Művészet és kreativitás",
+        "Kávérituálék",
+        "Szabadtéri kalandok"
+      ],
+      "ideas": [
+        "Hétvégi vázlatfüzet",
+        "Kávékóstoló készlet",
+        "Piknikszett túrázáshoz"
+      ],
+      "save": "Ötlet mentése",
+      "saved": "Mentve ✓",
+      "kicker": "Ötlet egy különleges embernek",
+      "caption": "Példa ajándékötletek, nem élő MI-ajánlások.",
+      "added": "Hozzáadva a példalistádhoz."
+    },
+    "id": {
+      "title": "Khusus untuk dia.",
+      "intro": "Pilih satu minat. Ubah petunjuk kecil jadi ide kado yang berkesan.",
+      "label": "Hal favoritnya",
+      "options": [
+        "Seni & kreativitas",
+        "Ritual ngopi",
+        "Alam terbuka"
+      ],
+      "ideas": [
+        "Buku sketsa akhir pekan",
+        "Set cicip kopi",
+        "Set piknik untuk mendaki"
+      ],
+      "save": "Simpan ide ini",
+      "saved": "Tersimpan ✓",
+      "kicker": "Ide untuk orang spesial",
+      "caption": "Contoh ide kado, bukan rekomendasi AI langsung.",
+      "added": "Ditambahkan ke daftar contohmu."
+    },
+    "it": {
+      "title": "Pensa a chi lo riceve.",
+      "intro": "Scegli un interesse e trasforma un piccolo indizio in un'idea regalo pensata.",
+      "label": "La sua passione",
+      "options": [
+        "Arte e creatività",
+        "Il rito del caffè",
+        "All'aria aperta"
+      ],
+      "ideas": [
+        "Un album da schizzi per il weekend",
+        "Un kit di degustazione caffè",
+        "Un set da picnic per le escursioni"
+      ],
+      "save": "Salva questa idea",
+      "saved": "Salvata ✓",
+      "kicker": "Un'idea per una persona speciale",
+      "caption": "Idee di esempio, non suggerimenti IA in tempo reale.",
+      "added": "Aggiunta alla tua lista di esempio."
+    },
+    "ja": {
+      "title": "その人らしさを贈ろう。",
+      "intro": "興味をひとつ選んで、小さなヒントを心のこもったギフトのアイデアに。",
+      "label": "その人の好きなもの",
+      "options": [
+        "アートと創作",
+        "コーヒーの時間",
+        "アウトドア"
+      ],
+      "ideas": [
+        "週末のスケッチブック",
+        "コーヒーの飲み比べセット",
+        "ハイキング用ピクニックセット"
+      ],
+      "save": "このアイデアを保存",
+      "saved": "保存済み ✓",
+      "kicker": "大切な人へのアイデア",
+      "caption": "ギフトのアイデアの例です。AIによるリアルタイムのおすすめではありません。",
+      "added": "例のリストに追加しました。"
+    },
+    "ko": {
+      "title": "그 사람에게 꼭 맞게.",
+      "intro": "관심사를 하나 골라 보세요. 작은 단서가 정성 어린 선물 아이디어가 돼요.",
+      "label": "그 사람이 좋아하는 것",
+      "options": [
+        "예술과 창작",
+        "커피 한 잔의 여유",
+        "자연 속 야외 활동"
+      ],
+      "ideas": [
+        "주말용 스케치북",
+        "커피 테이스팅 키트",
+        "트레킹 피크닉 세트"
+      ],
+      "save": "이 아이디어 저장",
+      "saved": "저장됨 ✓",
+      "kicker": "특별한 사람을 위한 아이디어",
+      "caption": "선물 아이디어 예시이며, 실시간 AI 추천이 아니에요.",
+      "added": "예시 목록에 추가했어요."
+    },
+    "ms": {
+      "title": "Fikirkan tentang dia.",
+      "intro": "Pilih satu minat. Jadikan petunjuk kecil idea hadiah yang bermakna.",
+      "label": "Perkara kegemarannya",
+      "options": [
+        "Seni & kreativiti",
+        "Ritual kopi",
+        "Alam terbuka"
+      ],
+      "ideas": [
+        "Buku lakaran hujung minggu",
+        "Set rasa kopi",
+        "Set berkelah untuk mendaki"
+      ],
+      "save": "Simpan idea ini",
+      "saved": "Disimpan ✓",
+      "kicker": "Idea untuk insan istimewa",
+      "caption": "Contoh idea hadiah, bukan cadangan AI secara langsung.",
+      "added": "Ditambah ke senarai contoh anda."
+    },
+    "nb": {
+      "title": "Gjør det personlig.",
+      "intro": "Velg en interesse. Gjør et lite hint om til en gjennomtenkt gaveidé.",
+      "label": "Det de liker best",
+      "options": [
+        "Kunst og kreativitet",
+        "Kafferitualer",
+        "Friluftsliv"
+      ],
+      "ideas": [
+        "En skisseblokk til helgen",
+        "Et kaffesmakingssett",
+        "Et piknikksett til turen"
+      ],
+      "save": "Lagre ideen",
+      "saved": "Lagret ✓",
+      "kicker": "En idé til en spesiell person",
+      "caption": "Eksempler på gaveideer, ikke live-anbefalinger fra KI.",
+      "added": "Lagt til i eksempellisten din."
+    },
+    "nl": {
+      "title": "Maak het persoonlijk.",
+      "intro": "Kies een interesse. Maak van een kleine hint een doordacht cadeau-idee.",
+      "label": "Waar ze dol op zijn",
+      "options": [
+        "Kunst & creativiteit",
+        "Koffierituelen",
+        "Lekker naar buiten"
+      ],
+      "ideas": [
+        "Een schetsboek voor het weekend",
+        "Een koffieproeverijset",
+        "Een picknickset voor onderweg"
+      ],
+      "save": "Idee opslaan",
+      "saved": "Opgeslagen ✓",
+      "kicker": "Een idee voor iemand speciaals",
+      "caption": "Voorbeelden van cadeau-ideeën, geen live AI-aanbevelingen.",
+      "added": "Toegevoegd aan je voorbeeldlijst."
+    },
+    "pl": {
+      "title": "Zrób to z myślą o nich.",
+      "intro": "Wybierz zainteresowanie i zamień drobną wskazówkę w przemyślany pomysł na prezent.",
+      "label": "Co lubi najbardziej",
+      "options": [
+        "Sztuka i kreatywność",
+        "Kawowe rytuały",
+        "Życie na świeżym powietrzu"
+      ],
+      "ideas": [
+        "Szkicownik na weekend",
+        "Zestaw do degustacji kawy",
+        "Zestaw piknikowy na szlak"
+      ],
+      "save": "Zapisz ten pomysł",
+      "saved": "Zapisano ✓",
+      "kicker": "Pomysł dla kogoś wyjątkowego",
+      "caption": "Przykładowe pomysły na prezent, nie rekomendacje AI na żywo.",
+      "added": "Dodano do twojej przykładowej listy."
+    },
+    "pt-BR": {
+      "title": "Pense em quem vai receber.",
+      "intro": "Escolha um interesse e transforme uma pequena pista em uma ideia de presente.",
+      "label": "O que a pessoa gosta",
+      "options": [
+        "Arte e criatividade",
+        "Rituais de café",
+        "Passeios ao ar livre"
+      ],
+      "ideas": [
+        "Um caderno de desenhos",
+        "Um kit de degustação de café",
+        "Um kit de piquenique"
+      ],
+      "save": "Salvar esta ideia",
+      "saved": "Salvo ✓",
+      "kicker": "Uma ideia para alguém especial",
+      "caption": "Ideias de exemplo, não recomendações de IA ao vivo.",
+      "added": "Adicionado à lista de exemplo."
+    },
+    "pt-PT": {
+      "title": "Pensa em quem vai receber.",
+      "intro": "Escolhe um interesse e transforma uma pequena pista numa ideia de presente.",
+      "label": "Aquilo de que mais gosta",
+      "options": [
+        "Arte e criatividade",
+        "Rituais de café",
+        "Ar livre"
+      ],
+      "ideas": [
+        "Um caderno de esboços para o fim de semana",
+        "Um kit de prova de café",
+        "Um conjunto de piquenique para trilhos"
+      ],
+      "save": "Guardar esta ideia",
+      "saved": "Guardada ✓",
+      "kicker": "Uma ideia para alguém especial",
+      "caption": "Ideias de exemplo, não recomendações de IA em tempo real.",
+      "added": "Adicionada à tua lista de exemplo."
+    },
+    "ro": {
+      "title": "Gândește-te la persoana dragă.",
+      "intro": "Alege o pasiune. Transformă un mic indiciu într-o idee de cadou atentă.",
+      "label": "Ce îi place cel mai mult",
+      "options": [
+        "Artă și creativitate",
+        "Ritualul cafelei",
+        "În aer liber"
+      ],
+      "ideas": [
+        "Un caiet de schițe pentru weekend",
+        "Un set de degustare de cafea",
+        "Un set de picnic pentru drumeții"
+      ],
+      "save": "Salvează ideea",
+      "saved": "Salvată ✓",
+      "kicker": "O idee pentru cineva special",
+      "caption": "Idei de exemplu, nu recomandări AI în timp real.",
+      "added": "Adăugată în lista ta de exemplu."
+    },
+    "ru": {
+      "title": "Всё ради них.",
+      "intro": "Выбери интерес — и маленькая подсказка превратится в продуманную идею подарка.",
+      "label": "Главное увлечение",
+      "options": [
+        "Искусство и творчество",
+        "Кофейные ритуалы",
+        "Жизнь на природе"
+      ],
+      "ideas": [
+        "Скетчбук для выходных",
+        "Набор для дегустации кофе",
+        "Набор для пикника в походе"
+      ],
+      "save": "Сохранить идею",
+      "saved": "Сохранено ✓",
+      "kicker": "Идея для особенного человека",
+      "caption": "Примеры идей подарков, а не живые рекомендации ИИ.",
+      "added": "Добавлено в твой список-пример."
+    },
+    "sk": {
+      "title": "Nech je to hlavne o nich.",
+      "intro": "Vyber záujem a premeň malú stopu na premyslený nápad na darček.",
+      "label": "Čo má najradšej",
+      "options": [
+        "Umenie a tvorenie",
+        "Kávové rituály",
+        "Pobyt v prírode"
+      ],
+      "ideas": [
+        "Skicár na víkend",
+        "Degustačná sada kávy",
+        "Piknikový set na výlety"
+      ],
+      "save": "Uložiť tento nápad",
+      "saved": "Uložené ✓",
+      "kicker": "Nápad pre niekoho výnimočného",
+      "caption": "Ukážkové nápady na darčeky, nie živé odporúčania od AI.",
+      "added": "Pridané do tvojho ukážkového zoznamu."
+    },
+    "sv": {
+      "title": "Gör det personligt.",
+      "intro": "Välj ett intresse. Gör en liten ledtråd till en genomtänkt presentidé.",
+      "label": "Det de gillar mest",
+      "options": [
+        "Konst och kreativitet",
+        "Kafferitualer",
+        "Friluftsliv"
+      ],
+      "ideas": [
+        "En skissbok för helgen",
+        "Ett kaffeprovningskit",
+        "Ett picknickset för vandringen"
+      ],
+      "save": "Spara idén",
+      "saved": "Sparad ✓",
+      "kicker": "En idé till någon speciell",
+      "caption": "Exempel på presentidéer, inte live-rekommendationer från AI.",
+      "added": "Tillagd i din exempellista."
+    },
+    "th": {
+      "title": "คิดถึงคนที่จะได้รับ",
+      "intro": "เลือกความสนใจ แล้วเปลี่ยนเบาะแสเล็กๆ ให้เป็นไอเดียของขวัญที่ใส่ใจ",
+      "label": "สิ่งที่เขาชอบที่สุด",
+      "options": [
+        "ศิลปะและความคิดสร้างสรรค์",
+        "ช่วงเวลากาแฟ",
+        "ธรรมชาติกลางแจ้ง"
+      ],
+      "ideas": [
+        "สมุดสเก็ตช์สำหรับวันหยุด",
+        "ชุดชิมกาแฟ",
+        "ชุดปิกนิกเดินป่า"
+      ],
+      "save": "บันทึกไอเดียนี้",
+      "saved": "บันทึกแล้ว ✓",
+      "kicker": "ไอเดียสำหรับคนพิเศษ",
+      "caption": "ไอเดียของขวัญตัวอย่าง ไม่ใช่คำแนะนำจาก AI แบบเรียลไทม์",
+      "added": "เพิ่มในรายการตัวอย่างแล้ว"
+    },
+    "tr": {
+      "title": "Onu düşün.",
+      "intro": "Bir ilgi alanı seç. Küçük bir ipucunu özenli bir hediye fikrine dönüştür.",
+      "label": "En sevdiği şey",
+      "options": [
+        "Sanat ve yaratıcılık",
+        "Kahve ritüelleri",
+        "Açık hava"
+      ],
+      "ideas": [
+        "Hafta sonu eskiz defteri",
+        "Kahve tadım seti",
+        "Doğa yürüyüşü için piknik seti"
+      ],
+      "save": "Bu fikri kaydet",
+      "saved": "Kaydedildi ✓",
+      "kicker": "Özel biri için bir fikir",
+      "caption": "Örnek hediye fikirleri, canlı yapay zekâ önerileri değil.",
+      "added": "Örnek listene eklendi."
+    },
+    "uk": {
+      "title": "Усе заради них.",
+      "intro": "Обери інтерес — і маленька підказка стане продуманою ідеєю подарунка.",
+      "label": "Головне захоплення",
+      "options": [
+        "Мистецтво й творчість",
+        "Кавові ритуали",
+        "Життя на природі"
+      ],
+      "ideas": [
+        "Скетчбук на вихідні",
+        "Набір для дегустації кави",
+        "Набір для пікніка в поході"
+      ],
+      "save": "Зберегти ідею",
+      "saved": "Збережено ✓",
+      "kicker": "Ідея для особливої людини",
+      "caption": "Приклади ідей подарунків, а не живі рекомендації ШІ.",
+      "added": "Додано до твого списку-прикладу."
+    },
+    "vi": {
+      "title": "Nghĩ về người nhận.",
+      "intro": "Chọn một sở thích. Biến một gợi ý nhỏ thành ý tưởng quà thật chu đáo.",
+      "label": "Điều họ thích nhất",
+      "options": [
+        "Nghệ thuật & sáng tạo",
+        "Thú vui cà phê",
+        "Khám phá thiên nhiên"
+      ],
+      "ideas": [
+        "Sổ phác thảo cho cuối tuần",
+        "Bộ nếm thử cà phê",
+        "Bộ dã ngoại leo núi"
+      ],
+      "save": "Lưu ý tưởng này",
+      "saved": "Đã lưu ✓",
+      "kicker": "Ý tưởng cho một người đặc biệt",
+      "caption": "Ý tưởng quà mẫu, không phải gợi ý AI theo thời gian thực.",
+      "added": "Đã thêm vào danh sách mẫu của bạn."
+    },
+    "zh-Hans": {
+      "title": "为 TA 用心挑选。",
+      "intro": "选一个兴趣，把一点小线索变成贴心的礼物灵感。",
+      "label": "TA 最爱的东西",
+      "options": [
+        "艺术与创意",
+        "咖啡时光",
+        "户外探索"
+      ],
+      "ideas": [
+        "一本周末速写本",
+        "一套咖啡品鉴礼盒",
+        "一套徒步野餐装备"
+      ],
+      "save": "保存这个灵感",
+      "saved": "已保存 ✓",
+      "kicker": "送给特别的人的灵感",
+      "caption": "示例礼物灵感，并非 AI 实时推荐。",
+      "added": "已加入示例列表。"
+    },
+    "zh-Hant": {
+      "title": "讓禮物更貼近對方。",
+      "intro": "選一個興趣，把小小的線索變成貼心的禮物靈感。",
+      "label": "對方最愛的事",
+      "options": [
+        "藝術與創作",
+        "咖啡儀式感",
+        "戶外踏青"
+      ],
+      "ideas": [
+        "週末素描本",
+        "咖啡品飲組",
+        "健行野餐組"
+      ],
+      "save": "儲存這個靈感",
+      "saved": "已儲存 ✓",
+      "kicker": "送給特別的人的靈感",
+      "caption": "禮物靈感範例，並非 AI 即時推薦。",
+      "added": "已加入你的範例清單。"
+    }
+  }
+}
