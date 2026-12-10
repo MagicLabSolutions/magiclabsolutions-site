@@ -337,12 +337,42 @@
             "ratio": 1.5,
             "source_sha256": "b51d8fc13d251e5ddac3eea5246712fcf49d8d4037072aaae36e786debe11cc5"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/ar/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "979fd6cc40c055c0a7c708add617ff5cbce43fea4416c6b97323b9e042de4c40"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "ar",
@@ -998,12 +1028,42 @@
             "ratio": 1.5,
             "source_sha256": "6fd40f8635caeb2476b2341efc9369224cce98d32ecfcf19d4b857917621d577"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/ja/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "b378d86baf01b7f3910fc1c23e4127ceb411c85c489a2f67bca1511fa420fdc9"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "ja",
@@ -1659,12 +1719,42 @@
             "ratio": 1.5,
             "source_sha256": "1a3a17e753794e407d9c94ca8605e0b58ac16dd7ee8aba618981e60344fb2003"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/pt-BR/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "074c5cccff18358b345418e9723f71da6c8469c13f809dab36901d968f1a5313"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "pt-BR",
@@ -2320,12 +2410,42 @@
             "ratio": 1.5,
             "source_sha256": "f6934be4fb59909813794f08c683c1a330cfa7351df0f6b1d0850474bc1d9c9f"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/zh-Hans/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "7288ee7dc3ea38d68340e78562ce491eef3d7e7283f2160ea75d3295fa7d856d"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "zh-Hans",
@@ -2981,12 +3101,42 @@
             "ratio": 1.5,
             "source_sha256": "0998ff1f414a2b39b1b42e66ec8d2a1186404edee2bdd195a6c1264fbbc3e4c7"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/ca/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "3e00f31c06f158886d6049097d8d4f31a7498e45c66c02347881bca4698ff7b8"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "ca",
@@ -3642,12 +3792,42 @@
             "ratio": 1.5,
             "source_sha256": "826bc74c07df23c9ffbf8924bceaaa6caa7086a3f3dc88965ad5a4ac9c816fee"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/cs/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "171dc8b90fadf97d01f80c72a919cedd5ec5c2586c41b8094a1722144bf9adf3"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "cs",
@@ -4303,12 +4483,42 @@
             "ratio": 1.5,
             "source_sha256": "9ab8dd65e734ecea216027bbd8e12608e1cbc17b8ed772dcb71baa54e55799ae"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/da/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "eb3146fdfcfc527642223873832ba631c7161b78e42606773b4f3593ba344852"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "da",
@@ -4964,12 +5174,42 @@
             "ratio": 1.5,
             "source_sha256": "2ac66541f79f341d3afafa60e9c862b9046352b41117909d494c85bf0db353e3"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/de/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "c309faca522756c4a4c9013dc0ca59d4af474bf991bd194b39886d5f5d25dfea"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "de",
@@ -5625,12 +5865,42 @@
             "ratio": 1.5,
             "source_sha256": "1eae768027f9b4918905f6daa8018ddb7ff40c020593b4e4dbf1c1fb889153d8"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/el/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "dccdf43a70dd57f8acca160dd134ed12874035cce8cfb4768141f82efc569fa1"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "el",
@@ -6286,12 +6556,42 @@
             "ratio": 1.5,
             "source_sha256": "3caa24df422e930b7fa846b15abe0536cfef32d8f707a80ce4c153135c5ccd2c"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/en-US/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "2f90d76615c4c44d41d69f286fc5bfdd17a6e0cbe26f6813fb0e36ce83608cd3"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "en-US",
@@ -6947,12 +7247,42 @@
             "ratio": 1.5,
             "source_sha256": "77ddc32132dfc7a9f484aebc4fa58523cea2714054e2dd6f1fe61a81a10ebd5d"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/es/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "4680e89cc5e87941844639d1a3d60915d9ab12d360d6e6921ea0f159e9a90fd6"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "es",
@@ -7608,12 +7938,42 @@
             "ratio": 1.5,
             "source_sha256": "aa1e49c05fa1d770e446cde6f8dfc92c846fd518663bbaed75a096ce6f399a75"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/fi/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "50bc4898786c5de6b2e398fec66f76ad71b60e1ca598c38e297492f53c6c01d9"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "fi",
@@ -8269,12 +8629,42 @@
             "ratio": 1.5,
             "source_sha256": "387b9741f9d75c8c2c28ced8e1b8be24c2937f4b49bda2aee64dc7d267593076"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/fr/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "480327d7adfb1bd3f076872d93b3f0b8978112b11ce662f798c0feb0839c744e"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "fr",
@@ -8930,12 +9320,42 @@
             "ratio": 1.5,
             "source_sha256": "6d9a0b0675a9891b33047088e528a91feaaae9d50fda64f0bf45f597ba284113"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/he/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "2583e32324f46e331366e9ce43ef388df42635bc626c31dde79996a7076ee863"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "he",
@@ -9591,12 +10011,42 @@
             "ratio": 1.5,
             "source_sha256": "f5afb92d75dc504d85656672a8320c6465a6e9adb3a679ae3bbfa5f21e0d07d1"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/hi/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "fe828c380d2376c737886b452e9a28982abbd90b6785468073cb9886411b2ca6"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "hi",
@@ -10252,12 +10702,42 @@
             "ratio": 1.5,
             "source_sha256": "5370bce71cf450a6083d3feba795d5af6317c8806247dec58bcc32f7b473dedd"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/hr/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "95d8334bf81272c1d13286f79568712dbe266881bc1705032fe7e168f98c952c"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "hr",
@@ -10913,12 +11393,42 @@
             "ratio": 1.5,
             "source_sha256": "aebc0deda6868402a93cb7d88f3eba2ffd9b86422ea2014538adde91b9bb1162"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/hu/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "b85216c16047cf2fa60cd88a035103dabb862c4adce2e88d2e01870ef6e55051"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "hu",
@@ -11574,12 +12084,42 @@
             "ratio": 1.5,
             "source_sha256": "2f5018f87c719791818e9e3d5d1d9a5cd7b379cfb56dc8bf24f7b621441b5f0f"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/id/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "73603c798478761fa442a5afe7d7212711bf44cfde991d1e69eddab905e84c28"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "id",
@@ -12235,12 +12775,42 @@
             "ratio": 1.5,
             "source_sha256": "9eeafe2278221f0c059ca3059b31c29d44f9253cdba47689cd1b45540b8269f4"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/it/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "98f62d914840b2e5703d2fa9a2092e5ef1e0a9ce66230ddfbf9693de475a203e"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "it",
@@ -12896,12 +13466,42 @@
             "ratio": 1.5,
             "source_sha256": "1672894924b96b70668f91111e1c0c677d6d4ee64ba6a3996fbd92c4dcc6fcae"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/ko/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "83eef21d8214d8909201e621f7aabff52c118d1ba9019e299a4a7f7b39d3ed85"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "ko",
@@ -13557,12 +14157,42 @@
             "ratio": 1.5,
             "source_sha256": "8236e792d724591ae61c34f7c89d2ee7d51520e8b5d6b911476011c7f223ed9f"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/ms/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "18ee1b32d0a7bd8dc850c10d54f8044c753ec228bd3490f1d0bd5e8fef766758"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "ms",
@@ -14218,12 +14848,42 @@
             "ratio": 1.5,
             "source_sha256": "024f4b61d1ebbeb302714b8306c5a817f35ccec9b25dc47cd5f73b7a6d8d5245"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/nb/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "a6de82936bdf0d0cbeff4ddff687028b83aa0459fce025b45a9f0f550c34c7fb"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "nb",
@@ -14879,12 +15539,42 @@
             "ratio": 1.5,
             "source_sha256": "99fc7c322e2d39fd6abe0d038c77ac42f747532d711bd084a15bcc064bfd91cd"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/nl/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "10835e8e82b45bbea8c01d3b6a5471aeead5f19ca853e1c09b07d90da50ced56"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "nl",
@@ -15540,12 +16230,42 @@
             "ratio": 1.5,
             "source_sha256": "7bfa3a5d7941679719e19b3721d252f6a4ab5ffe65005a319400b36b9d7f0997"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/pl/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "06fe0b1457273d2621f823100be8cb28bb8d1b4030bbb513ac119348473f089f"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "pl",
@@ -16201,12 +16921,42 @@
             "ratio": 1.5,
             "source_sha256": "29009692effd2d9952588299c0ee3e52ae28b4c16015651378d4b6943cd2c32d"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/pt-PT/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "98f7ee928a7e4dd43db1c9317264cb1192e8b280bd1fe66aeeec3236558eb161"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "pt-PT",
@@ -16862,12 +17612,42 @@
             "ratio": 1.5,
             "source_sha256": "6e215655555c4c2e319d362408299454081572ee836f32bdef3643f3fed43e8a"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/ro/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "343b84bb43844e4ca4934da1e8642bc42d1b84c955f15358fcfa0717b1e52925"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "ro",
@@ -17523,12 +18303,42 @@
             "ratio": 1.5,
             "source_sha256": "591b246c36a5317a8549f4371a9ce8c612d2a242f96d23189879720e351356e7"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/ru/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "3978d3ca69f04959a1a001e37c75a6501c30b89178a0713d1da515dc390cd1e0"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "ru",
@@ -18184,12 +18994,42 @@
             "ratio": 1.5,
             "source_sha256": "31a2d6807803c0c82a6c15c7eb82dae1de9b5355f67b238f01b1a82fbb0f3604"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/sk/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "721bf9222ed4b0100ca52dbff13cba45294f9ad90ffaccaadf1f71bed5ef8251"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "sk",
@@ -18845,12 +19685,42 @@
             "ratio": 1.5,
             "source_sha256": "6fc75f85579be5e70d7bcba7041757a6226480787105f9f8987ec26bc9e9a13d"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/sv/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "5484cdadfdd97d7ec012bc29b77392d7b489cd37ffe9abf6dc6bf942bcbf3425"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "sv",
@@ -19506,12 +20376,42 @@
             "ratio": 1.5,
             "source_sha256": "7a9aacd3c3d1b70bb3ea9c35c9faf90fc6bec79e44ff426a8277ef81ec1d88c8"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/th/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "88449c9b437dae545edf155f0c2007c30429500ea4b2c54ef99817c1ecdc7add"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "th",
@@ -20167,12 +21067,42 @@
             "ratio": 1.5,
             "source_sha256": "a45856b72a5c942ece053b6bd6b7e15b192d865b20508d8b0f1ce0e44e697edd"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/tr/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "8e1138d5bdedc0be375f1ca63aa941a360638e0775537dd1c1b3e118849e7ddb"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "tr",
@@ -20828,12 +21758,42 @@
             "ratio": 1.5,
             "source_sha256": "9074a6182ea250b84fd99fec437a659bdd3c78eb7df528b200ae131be58856b5"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/uk/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "5630762496b6680d32c116008a1fd39ae9cc487cd1cee6a4b002697291451a41"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "uk",
@@ -21489,12 +22449,42 @@
             "ratio": 1.5,
             "source_sha256": "0b416a0fe2c7d20c45f10e2526fe30db9bf5062e36d8c669ddec2a0edb56b336"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/vi/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "ae7d71bfc7149f86c945a671af3b749a077ce45d4190345a7764d4202c1f57b7"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "vi",
@@ -22150,12 +23140,42 @@
             "ratio": 1.5,
             "source_sha256": "53099c732931ecac9ec29b345b785cb7073a0a0334babfa8fb54f93428a73be5"
           }
+        },
+        {
+          "label": "Android",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/giftly/zh-Hant/android/native-1.webp",
+              "width": 840,
+              "height": 1874
+            },
+            "frame": {
+              "dimensions": [
+                1408,
+                2974
+              ],
+              "screen": [
+                60,
+                61,
+                1280,
+                2856
+              ],
+              "radius": 109,
+              "src": "/images/products/hardware/pixel-9-pro.webp",
+              "width": 1408,
+              "height": 2974
+            },
+            "kind": "android",
+            "ratio": 0.4734364492266308,
+            "source_sha256": "8b318f57131d5241572c12b14901d99c9549483131f0de55fc66d37237c7a28d"
+          }
         }
       ],
       "platforms": [
         "iPhone",
         "iPad",
-        "Mac"
+        "Mac",
+        "Android"
       ],
       "legacy_details": "giftly",
       "locale": "zh-Hant",

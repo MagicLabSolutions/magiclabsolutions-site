@@ -44,18 +44,22 @@ send it to without passing through us. Our page that opens these links has no an
 
 ### Online Secret Santa
 
-When an organiser chooses **"Everyone joins on their own phone"**, the exchange is stored online
-so each person can join from their own phone with the invite link:
+A Secret Santa group is stored online so each person can join from their own phone with the
+group's invite link or QR code. The organiser can also add people by hand (for someone without the
+app), with a wish list if they like:
 
 * **Stored:** the exchange's name, day and maximum budget, the organiser's name, the names of the
-  people taking part, each person's **wish list and tastes** (only what they choose to write), and
-  the result of the draw.
+  people taking part, each person's **wish list and tastes** (only what they, or the organiser for
+  someone added by hand, choose to write), and the result of the draw.
 * **Who can see what:** anyone with the invite link sees the exchange and the list of names, so
   they can pick theirs. A person's wish list can be read by that person and, after the draw, by
   whoever drew them. The organiser's phone makes the draw and keeps only the organiser's own match;
-  every other match can be read only by the person who drew it.
-* **Identity:** joining creates a random anonymous identifier for your device (Firebase Anonymous
-  Authentication). No name, email or phone number is asked for.
+  every other match can be read only by the person who drew it. For people added by hand, the
+  organiser's phone can show each one their own match, one at a time, so it can be passed on to
+  them.
+* **Identity:** creating or joining a group creates a random anonymous identifier for your device
+  (Firebase Anonymous Authentication). No account, email or phone number is asked for, and the
+  name you join with is only shown to the group.
 * **How long:** everything is deleted **30 days after the gift swap** (or 90 days after the
   exchange was created if it has no date), and immediately when the organiser deletes it.
 
