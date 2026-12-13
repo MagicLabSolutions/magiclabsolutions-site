@@ -57,6 +57,12 @@ def main():
             if not path.is_file():
                 errors.append(f'Missing {route}')
                 continue
+            # A product with a website of its own: its page here only sends people there.
+            if product.get('site_url'):
+                to = product['site_url'].get(locale.strip('/'), product['site_url']['en'])
+                if f'content="0; url={to}"' not in path.read_text():
+                    errors.append(f'{route}: does not go to {to}')
+                continue
             page = Page()
             page.feed(path.read_text())
             if page.image_expansion:
@@ -78,7 +84,8 @@ def main():
         home = Page()
         home.feed((args.build / locale / 'index.html').read_text())
         for product in products:
-            if f'/{locale}apps/{product["slug"]}/' not in home.links:
+            own = product.get('site_url', {})
+            if (own.get(locale.strip('/'), own.get('en')) or f'/{locale}apps/{product["slug"]}/') not in home.links:
                 errors.append(f'{locale}home: missing {product["slug"]}')
     for internal in ('docs', 'scripts'):
         if (args.build / internal).exists():

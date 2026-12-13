@@ -1,5 +1,10 @@
 ---
-layout: not-your-earth
-product: not-your-earth
-lang-ref: not-your-earth-page
+layout: null
+sitemap: false
 ---
+{% comment %} The game has a website of its own since 13 December 2026. Old links end here and go on to it. {% endcomment %}{% assign game = site.data.portfolio | where: 'slug', 'not-your-earth' | first %}{% assign to = game.site_url[site.active_lang] | default: game.site_url.en %}{% assign text = game.copy[site.active_lang] | default: game.copy.en %}<!doctype html>
+<html lang="{{ site.active_lang }}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Not Your Earth</title>
+<link rel="canonical" href="{{ to }}"><meta http-equiv="refresh" content="0; url={{ to }}"><script>location.replace('{{ to }}' + location.hash)</script>
+<meta name="description" content="{{ text.description | escape }}"><meta property="og:type" content="website"><meta property="og:url" content="{{ to }}"><meta property="og:title" content="Not Your Earth — {{ text.headline | escape }}"><meta property="og:description" content="{{ text.description | escape }}"><meta property="og:image" content="https://notyourearth.com/assets/img/share-en-98dcbf6486.jpg"><meta name="twitter:card" content="summary_large_image">
+<style>body{background:#05060a;color:#f5f3ef;font:20px/1.5 system-ui,sans-serif;padding:15vh 24px;text-align:center}a{color:#f0913a}</style></head>
+<body><p>Not Your Earth: <a href="{{ to }}">notyourearth.com</a></p></body></html>

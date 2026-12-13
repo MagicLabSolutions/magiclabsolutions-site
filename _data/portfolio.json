@@ -2232,7 +2232,6 @@
     "status": "development",
     "color": "#F0913A",
     "platform": "iPhone · iPad · Apple Vision Pro",
-    "demo": "space",
     "repositories": [
       "Sundust2"
     ],
@@ -2267,13 +2266,10 @@
         ]
       }
     },
-    "artwork": [
-      {
-        "source": "Sundust2/trailers/film/wide/trailer-moonwalk.mov",
-        "output": "/images/not-your-earth/hero.webp",
-        "kind": "app-capture"
-      }
-    ],
-    "release_platforms": []
+    "release_platforms": [],
+    "site_url": {
+      "en": "https://notyourearth.com/",
+      "pt-BR": "https://notyourearth.com/pt-BR/"
+    }
   }
 ]
