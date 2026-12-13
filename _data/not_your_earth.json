@@ -5,7 +5,7 @@
     "nav_worlds": "Worlds",
     "nav_follow": "Follow",
     "line": "It looks like home. It isn’t.",
-    "lede": "Fly the whole solar system. Land on forty real worlds. Then find out why nobody on Earth answers.",
+    "lede": "Fly the whole solar system. Land on forty real worlds. Survive the dinosaurs. Then find out why nobody on Earth answers.",
     "cta": "Follow the launch",
     "cta2": "See the worlds",
     "hero_alt": "An astronaut walks on the Moon under a huge Earth",
@@ -24,7 +24,7 @@
         "name": "The Moon",
         "text": "Open the door, go down the steps and walk. Then look up. That was supposed to be home.",
         "alt": "An astronaut beside their ship on the Moon, the Earth in the sky",
-        "pos": "3% 50%"
+        "pos": "9% 50%"
       },
       {
         "id": "mars",
@@ -73,8 +73,8 @@
         "Caves under the ground. Reefs under the sea."
       ],
       [
-        "Watch your back",
-        "You are not at the top of the food chain here."
+        "Make friends",
+        "Feed an animal over a few days and it is yours. Camels and elephants will even carry you."
       ]
     ],
     "end_h": "Whose Earth is it?",
@@ -83,7 +83,49 @@
     "real": "Every picture on this page is from the game.",
     "legal": "Apple Vision Pro, iPad and iPhone are trademarks of Apple Inc.",
     "contact": "Contact",
-    "privacy": "Privacy"
+    "privacy": "Privacy",
+    "rex_h": "Here, the dinosaurs never died.",
+    "rex_p": "Herds cross the plains. Raptors hunt in packs. And the big one has already seen you.",
+    "rex_alt": "A Tyrannosaurus rex towers over an astronaut on a green plain at sunset",
+    "fight_h": "Stand your ground. Or run.",
+    "fight_p": "Your suit has a laser, but it overheats. Fire keeps them back. Inside the ship, nothing can reach you.",
+    "fight_alt": "The astronaut fires a laser at a pack of feathered raptors",
+    "kinds_h": "More than forty kinds of animals.",
+    "kinds_p": "On land, in the air and under the sea. Watch them hunt, feed the gentle ones, and tame a few to keep.",
+    "kinds": [
+      [
+        "triceratops",
+        "Triceratops"
+      ],
+      [
+        "tiger",
+        "Tiger"
+      ],
+      [
+        "stegosaurus",
+        "Stegosaurus"
+      ],
+      [
+        "turtle",
+        "Sea turtle"
+      ],
+      [
+        "hadrosaur",
+        "Edmontosaurus"
+      ],
+      [
+        "zebra",
+        "Zebra"
+      ],
+      [
+        "kangaroo",
+        "Kangaroo"
+      ],
+      [
+        "shark",
+        "Shark"
+      ]
+    ]
   },
   "pt-BR": {
     "status": "Em desenvolvimento",
@@ -91,7 +133,7 @@
     "nav_worlds": "Mundos",
     "nav_follow": "Seguir",
     "line": "Parece a sua casa. Não é.",
-    "lede": "Voe por todo o sistema solar. Pouse em quarenta mundos reais. Depois descubra por que ninguém na Terra responde.",
+    "lede": "Voe por todo o sistema solar. Pouse em quarenta mundos reais. Sobreviva aos dinossauros. Depois descubra por que ninguém na Terra responde.",
     "cta": "Acompanhe o lançamento",
     "cta2": "Veja os mundos",
     "hero_alt": "Um astronauta caminha na Lua sob uma Terra enorme",
@@ -110,7 +152,7 @@
         "name": "Lua",
         "text": "Abra a porta, desça os degraus e caminhe. Depois olhe para cima. Aquilo deveria ser a sua casa.",
         "alt": "Um astronauta ao lado da nave na Lua, com a Terra no céu",
-        "pos": "3% 50%"
+        "pos": "9% 50%"
       },
       {
         "id": "mars",
@@ -159,8 +201,8 @@
         "Cavernas debaixo da terra. Recifes debaixo do mar."
       ],
       [
-        "Cuidado",
-        "Aqui, você não está no topo da cadeia alimentar."
+        "Faça amigos",
+        "Alimente um animal por alguns dias e ele será seu. Camelos e elefantes até carregam você."
       ]
     ],
     "end_h": "De quem é esta Terra?",
@@ -169,6 +211,48 @@
     "real": "Todas as imagens desta página são do jogo.",
     "legal": "Apple Vision Pro, iPad e iPhone são marcas da Apple Inc.",
     "contact": "Contato",
-    "privacy": "Privacidade"
+    "privacy": "Privacidade",
+    "rex_h": "Aqui, os dinossauros nunca morreram.",
+    "rex_p": "Manadas cruzam as planícies. Raptores caçam em bando. E o maior deles já viu você.",
+    "rex_alt": "Um Tyrannosaurus rex gigante diante de um astronauta em uma planície ao pôr do sol",
+    "fight_h": "Enfrente. Ou corra.",
+    "fight_p": "Seu traje tem um laser, mas ele superaquece. O fogo mantém todos longe. Dentro da nave, nada alcança você.",
+    "fight_alt": "O astronauta dispara um laser contra um bando de raptores com penas",
+    "kinds_h": "Mais de quarenta tipos de animais.",
+    "kinds_p": "Em terra, no ar e debaixo do mar. Veja como caçam, alimente os mansos e domestique alguns para você.",
+    "kinds": [
+      [
+        "triceratops",
+        "Tricerátops"
+      ],
+      [
+        "tiger",
+        "Tigre"
+      ],
+      [
+        "stegosaurus",
+        "Estegossauro"
+      ],
+      [
+        "turtle",
+        "Tartaruga marinha"
+      ],
+      [
+        "hadrosaur",
+        "Edmontossauro"
+      ],
+      [
+        "zebra",
+        "Zebra"
+      ],
+      [
+        "kangaroo",
+        "Canguru"
+      ],
+      [
+        "shark",
+        "Tubarão"
+      ]
+    ]
   }
 }

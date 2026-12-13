@@ -35,6 +35,21 @@
       <div class="story-copy reveal"><h2>{{ c.story_h }}</h2>{% for p in c.story %}<p>{{ p }}</p>{% endfor %}</div>
     </section>
 
+    <section class="rex">
+      <picture><source media="(max-aspect-ratio: 1/1)" srcset="{{ img }}rex-tall.webp" width="1080" height="1920"><img src="{{ img }}rex.webp" width="2560" height="1440" loading="lazy" alt="{{ c.rex_alt }}"></picture>
+      <div class="rex-copy reveal"><h2>{{ c.rex_h }}</h2><p class="lede">{{ c.rex_p }}</p></div>
+    </section>
+
+    <section class="fight">
+      <img src="{{ img }}raptors.webp" width="1920" height="1080" loading="lazy" alt="{{ c.fight_alt }}">
+      <div class="reveal"><h2>{{ c.fight_h }}</h2><p class="lede">{{ c.fight_p }}</p></div>
+    </section>
+
+    <section class="kinds wrap">
+      <div class="reveal"><h2>{{ c.kinds_h }}</h2><p class="lede">{{ c.kinds_p }}</p></div>
+      <ul>{% for k in c.kinds %}<li class="reveal"><img src="{{ img }}animal-{{ k[0] }}.webp" width="480" height="360" loading="lazy" alt=""><span>{{ k[1] }}</span></li>{% endfor %}</ul>
+    </section>
+
     <section class="worlds" id="worlds" data-capture-tour>
       <div class="wrap reveal"><h2>{{ c.tour_h }}</h2><p class="lede">{{ c.tour_p }}</p></div>
       <div class="stage">
