@@ -1,0 +1,174 @@
+{
+  "en": {
+    "status": "In development",
+    "skip": "Skip to content",
+    "nav_worlds": "Worlds",
+    "nav_follow": "Follow",
+    "line": "It looks like home. It isn’t.",
+    "lede": "Fly the whole solar system. Land on forty real worlds. Then find out why nobody on Earth answers.",
+    "cta": "Follow the launch",
+    "cta2": "See the worlds",
+    "hero_alt": "An astronaut walks on the Moon under a huge Earth",
+    "story_h": "You came home. Nobody answered.",
+    "story": [
+      "On the way back, you flew through a patch of sky with no stars in it.",
+      "On the far side, everything is where it should be. The Moon is right. The coasts are right. But there are no cities, and no voices on the radio.",
+      "At night, small fires burn at the pyramids. And something out on the plains is far too big to be there."
+    ],
+    "tour_h": "Every world you ever looked up at is a place.",
+    "tour_p": "Go and stand on it. Forty of them have ground to land on, from the Moon to Pluto.",
+    "tour_label": "Choose a world",
+    "worlds": [
+      {
+        "id": "moon",
+        "name": "The Moon",
+        "text": "Open the door, go down the steps and walk. Then look up. That was supposed to be home.",
+        "alt": "An astronaut beside their ship on the Moon, the Earth in the sky",
+        "pos": "3% 50%"
+      },
+      {
+        "id": "mars",
+        "name": "Mars",
+        "text": "Watch the Sun go down on another world. Bring your own air.",
+        "alt": "An astronaut on red ground in front of the setting Sun",
+        "pos": "54% 50%"
+      },
+      {
+        "id": "jupiter",
+        "name": "Jupiter",
+        "text": "There is nothing to land on. Go anyway.",
+        "alt": "The ship flying past Jupiter’s clouds",
+        "pos": "36% 50%"
+      },
+      {
+        "id": "saturn",
+        "name": "Saturn",
+        "text": "Fly between the blocks of the rings. They are solid, so steer.",
+        "alt": "The ship among the blocks of Saturn’s rings",
+        "pos": "44% 50%"
+      },
+      {
+        "id": "sun",
+        "name": "The Sun",
+        "text": "You can go there. You can’t stay long.",
+        "alt": "The ship over the surface of the Sun",
+        "pos": "40% 50%"
+      }
+    ],
+    "seat_h": "Take the pilot’s seat.",
+    "seat_p": "Lift off by hand, point at the Moon and go. On Apple Vision Pro, you hold the controls with your own hands.",
+    "seat_alt": "The view from the cockpit: stars streaming past and the Moon ahead",
+    "live_h": "Then stay alive.",
+    "live": [
+      [
+        "Build",
+        "A cabin. A base with its own air. A ship of your own design."
+      ],
+      [
+        "Eat",
+        "Fish, farm and cook. Cold, hunger and tiredness are real."
+      ],
+      [
+        "Go deeper",
+        "Caves under the ground. Reefs under the sea."
+      ],
+      [
+        "Watch your back",
+        "You are not at the top of the food chain here."
+      ]
+    ],
+    "end_h": "Whose Earth is it?",
+    "end_p": "Coming soon to iPhone, iPad and Apple Vision Pro. Follow along for the first trailer.",
+    "end_alt": "A total eclipse of the Sun",
+    "real": "Every picture on this page is from the game.",
+    "legal": "Apple Vision Pro, iPad and iPhone are trademarks of Apple Inc.",
+    "contact": "Contact",
+    "privacy": "Privacy"
+  },
+  "pt-BR": {
+    "status": "Em desenvolvimento",
+    "skip": "Pular para o conteúdo",
+    "nav_worlds": "Mundos",
+    "nav_follow": "Seguir",
+    "line": "Parece a sua casa. Não é.",
+    "lede": "Voe por todo o sistema solar. Pouse em quarenta mundos reais. Depois descubra por que ninguém na Terra responde.",
+    "cta": "Acompanhe o lançamento",
+    "cta2": "Veja os mundos",
+    "hero_alt": "Um astronauta caminha na Lua sob uma Terra enorme",
+    "story_h": "Você voltou para casa. Ninguém respondeu.",
+    "story": [
+      "No caminho de volta, você atravessou um pedaço do céu sem nenhuma estrela.",
+      "Do outro lado, tudo está no lugar certo. A Lua está certa. Os litorais estão certos. Mas não há cidades, nem vozes no rádio.",
+      "À noite, pequenas fogueiras queimam nas pirâmides. E algo lá nas planícies é grande demais para estar ali."
+    ],
+    "tour_h": "Cada mundo que você já viu no céu é um lugar.",
+    "tour_p": "Vá até lá e pise nele. Quarenta deles têm chão para pousar, da Lua a Plutão.",
+    "tour_label": "Escolha um mundo",
+    "worlds": [
+      {
+        "id": "moon",
+        "name": "Lua",
+        "text": "Abra a porta, desça os degraus e caminhe. Depois olhe para cima. Aquilo deveria ser a sua casa.",
+        "alt": "Um astronauta ao lado da nave na Lua, com a Terra no céu",
+        "pos": "3% 50%"
+      },
+      {
+        "id": "mars",
+        "name": "Marte",
+        "text": "Veja o Sol se pôr em outro mundo. Leve o seu próprio ar.",
+        "alt": "Um astronauta no chão vermelho diante do pôr do sol",
+        "pos": "54% 50%"
+      },
+      {
+        "id": "jupiter",
+        "name": "Júpiter",
+        "text": "Não há onde pousar. Vá mesmo assim.",
+        "alt": "A nave passando pelas nuvens de Júpiter",
+        "pos": "36% 50%"
+      },
+      {
+        "id": "saturn",
+        "name": "Saturno",
+        "text": "Voe entre os blocos dos anéis. Eles são sólidos, então desvie.",
+        "alt": "A nave entre os blocos dos anéis de Saturno",
+        "pos": "44% 50%"
+      },
+      {
+        "id": "sun",
+        "name": "Sol",
+        "text": "Dá para ir até lá. Não dá para ficar muito tempo.",
+        "alt": "A nave sobre a superfície do Sol",
+        "pos": "40% 50%"
+      }
+    ],
+    "seat_h": "Assuma o comando.",
+    "seat_p": "Decole com as próprias mãos, aponte para a Lua e vá. No Apple Vision Pro, são as suas mãos que seguram os controles.",
+    "seat_alt": "A vista da cabine: estrelas passando e a Lua à frente",
+    "live_h": "Depois, sobreviva.",
+    "live": [
+      [
+        "Construa",
+        "Uma cabana. Uma base com ar próprio. Uma nave desenhada por você."
+      ],
+      [
+        "Coma",
+        "Pesque, plante e cozinhe. Frio, fome e cansaço são reais."
+      ],
+      [
+        "Vá mais fundo",
+        "Cavernas debaixo da terra. Recifes debaixo do mar."
+      ],
+      [
+        "Cuidado",
+        "Aqui, você não está no topo da cadeia alimentar."
+      ]
+    ],
+    "end_h": "De quem é esta Terra?",
+    "end_p": "Em breve para iPhone, iPad e Apple Vision Pro. Siga para ver o primeiro trailer.",
+    "end_alt": "Um eclipse total do Sol",
+    "real": "Todas as imagens desta página são do jogo.",
+    "legal": "Apple Vision Pro, iPad e iPhone são marcas da Apple Inc.",
+    "contact": "Contato",
+    "privacy": "Privacidade"
+  }
+}

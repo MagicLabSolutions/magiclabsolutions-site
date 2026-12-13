@@ -2224,5 +2224,55 @@
         "version": "1.2.0"
       }
     ]
+  },
+  {
+    "slug": "not-your-earth",
+    "name": "Not Your Earth",
+    "category": "games",
+    "status": "development",
+    "color": "#F0913A",
+    "platform": "iPhone · iPad · Apple Vision Pro",
+    "demo": "space",
+    "repositories": [
+      "Sundust2"
+    ],
+    "icon": "/images/portfolio/not-your-earth/icon.webp",
+    "keywords": [
+      "space survival game",
+      "solar system game",
+      "open world space game",
+      "jogo de sobrevivência espacial",
+      "Apple Vision Pro space game"
+    ],
+    "screenshots": [],
+    "checked_at": "2026-12-13",
+    "copy": {
+      "pt-BR": {
+        "headline": "Parece a sua casa. Não é.",
+        "description": "Voe por todo o sistema solar. Pouse em quarenta mundos reais. Depois descubra por que ninguém na Terra responde.",
+        "features": [
+          "Voe por todo o sistema solar",
+          "Pouse em quarenta mundos",
+          "Sobreviva e descubra a verdade"
+        ]
+      },
+      "en": {
+        "headline": "It looks like home. It isn’t.",
+        "description": "Fly the whole solar system. Land on forty real worlds. Then find out why nobody on Earth answers.",
+        "features": [
+          "Fly the whole solar system",
+          "Land on forty worlds",
+          "Survive, and find out why"
+        ]
+      }
+    },
+    "artwork": [
+      {
+        "source": "Sundust2/trailers/film/wide/trailer-moonwalk.mov",
+        "output": "/images/not-your-earth/hero.webp",
+        "kind": "app-capture"
+      }
+    ],
+    "release_platforms": []
   }
 ]
