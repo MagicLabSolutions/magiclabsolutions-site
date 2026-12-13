@@ -1,13 +1,13 @@
 ---
 layout: legal
-title: "Turbulence Tracker & Forecast Privacy Policy"
+title: "Turbulence Tracker & Forecasts Privacy Policy"
 permalink: /skylull/privacy-policy/
-description: "Turbulence Tracker & Forecast has no account, no ads and no tracking. What stays on your device, and the little that leaves it to make a forecast."
+description: "Turbulence Tracker & Forecasts has no account, no ads and no tracking. What stays on your device, and the little that leaves it to make a forecast."
 effective_date: December 13, 2026
 lang-ref: skylull-privacy-policy
 ---
 
-Turbulence Tracker & Forecast is made by Hoffmann Tech LTDA ("Magic Lab Solutions", "we"). It has no account, no advertising, no analytics and no tracking. We don't know who you are, and we don't collect personal data about you.
+Turbulence Tracker & Forecasts is made by Hoffmann Tech LTDA ("Magic Lab Solutions", "we"). It has no account, no advertising, no analytics and no tracking. We don't know who you are, and we don't collect personal data about you.
 
 ## What stays on your device
 
@@ -34,7 +34,7 @@ Maps are drawn by Apple Maps, under [Apple's privacy policy](https://www.apple.c
 
 ## Children
 
-Turbulence Tracker & Forecast is suitable for all ages and collects no personal data from anyone, children included.
+Turbulence Tracker & Forecasts is suitable for all ages and collects no personal data from anyone, children included.
 
 ## Your rights
 

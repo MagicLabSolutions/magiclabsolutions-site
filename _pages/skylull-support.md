@@ -1,8 +1,8 @@
 ---
 layout: legal
-title: "Turbulence Tracker & Forecast Support"
+title: "Turbulence Tracker & Forecasts Support"
 permalink: /skylull/support/
-description: "Answers about Turbulence Tracker & Forecast: how far ahead forecasts go, using it without Wi-Fi, flights it cannot find, and how to reach us."
+description: "Answers about Turbulence Tracker & Forecasts: how far ahead forecasts go, using it without Wi-Fi, flights it cannot find, and how to reach us."
 effective_date: December 13, 2026
 lang-ref: skylull-support
 ---
