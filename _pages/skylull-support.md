@@ -3,11 +3,11 @@ layout: legal
 title: "Turbulence Tracker & Forecasts Support"
 permalink: /skylull/support/
 description: "Answers about Turbulence Tracker & Forecasts: how far ahead forecasts go, using it without Wi-Fi, flights it cannot find, and how to reach us."
-effective_date: December 13, 2026
+effective_date: December 19, 2026
 lang-ref: skylull-support
 ---
 
-Write to [contact@magiclabsolutions.com](mailto:contact@magiclabsolutions.com?subject=Turbulence%20Tracker). Tell us the flight and the day, and we'll look into it.
+In the app, open Settings and tap Write to us to chat with us. Or write to [contact@magiclabsolutions.com](mailto:contact@magiclabsolutions.com?subject=Turbulence%20Tracker). Tell us the flight and the day, and we'll look into it.
 
 ## How far ahead can I see a forecast?
 
@@ -31,4 +31,4 @@ Changes are checked in the background, and iOS decides when an app may do that. 
 
 ## How do I delete my data?
 
-Press and hold a flight to remove it. Deleting the app deletes everything: there is no account and we hold nothing about you.
+Press and hold a flight, on the Flights tab or in your logbook, to remove it, or tap the trash button on the flight's page. Deleting the app deletes everything else on your device: there is no account. A support conversation is deleted from the chat's ⋯ menu.
