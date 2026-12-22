@@ -15,9 +15,16 @@ Room Raid AR is a free game. It shows your room through the camera and adds virt
 
 ### Play safely
 
+- **Play only indoors, at home or in another private place** where everyone knows about the game. Never play in the street, at school, in a shop, on public transport or anywhere else in public: people could mistake the game for something real.
 - You are looking at a screen, not at the room. **Look around, keep your space clear and watch for people, pets, stairs and furniture** while you play. Don't play near stairs, roads, water or anything else dangerous.
-- Don't point the camera at people who haven't agreed to play, and don't use the game to bother anyone. Shooting a person in the game only draws an outline and a point on your screen. It does nothing to them.
+- Don't aim at people who haven't agreed to play, and don't use the game to bother anyone. Shooting a person in the game only draws an outline and a point on your screen. It does nothing to them.
 - Take breaks. Stop if you feel unwell.
+
+You are responsible for where and how you play.
+
+### If you are under 18
+
+A parent or guardian must read and accept these terms before you play.
 
 ### Your use
 
