@@ -9,7 +9,7 @@ lang-ref: skylull-privacy-policy
 
 Turbulence Tracker & Forecasts is made by Hoffmann Tech LTDA ("Magic Lab Solutions", "we"). It has no account, no advertising, no analytics and no tracking. We don't know who you are, and we don't collect personal data about you, unless you write to us in the support chat.
 
-## What stays on your device
+### What stays on your device
 
 - The flights you add, your logbook, and how you said each flight felt.
 - Your settings.
@@ -18,7 +18,7 @@ Turbulence Tracker & Forecasts is made by Hoffmann Tech LTDA ("Magic Lab Solutio
 
 Deleting the app deletes all of it. If you back up your device, Apple's backup may include it.
 
-## What the app sends, and why
+### What the app sends, and why
 
 - **To make a forecast:** the two airports, the departure and arrival times, and the aircraft type go to our server, which answers with the forecast.
 - **To find your flight:** the flight number or the two airports, and the date. Our server asks a flight-schedule provider for the matching flights. The provider receives that question from our server, not from your device, and nothing about you.
@@ -28,7 +28,7 @@ These requests carry no name, account, advertising identifier or device identifi
 
 Our server runs on Google Cloud in the United States.
 
-## The support chat
+### The support chat
 
 Settings → Write to us opens a chat with us. Only if you use it, we receive:
 
@@ -42,22 +42,22 @@ The first answer usually comes from Cherry, our AI assistant: an AI model (Anthr
 
 To delete the conversation, open the chat's ⋯ menu and choose Delete conversation. It is removed for you and for us.
 
-## Apple services
+### Apple services
 
 Maps are drawn by Apple Maps, under [Apple's privacy policy](https://www.apple.com/legal/privacy/). Notifications about your flights are created on your device and don't pass through us. If you chose to share app analytics with developers in your device's settings, Apple gives us anonymous crash and usage totals.
 
-## Children
+### Children
 
 Turbulence Tracker & Forecasts is suitable for all ages. It collects no personal data from anyone, children included, apart from what someone chooses to write in the support chat.
 
-## Your rights
+### Your rights
 
 Privacy laws such as the GDPR and the LGPD let you ask for a copy of your data or its deletion. Apart from a support conversation, which you can delete from the chat itself, we hold no data that we could link to you. Write to us with any question and we will answer.
 
-## Changes
+### Changes
 
 If this policy changes, the new version will be on this page with a new date.
 
-## Contact
+### Contact
 
 [contact@magiclabsolutions.com](mailto:contact@magiclabsolutions.com)
