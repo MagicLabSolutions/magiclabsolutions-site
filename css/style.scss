@@ -939,39 +939,6 @@ $grid-spacing: {{ site.data.settings.post_settings.grid_spacing }}px;
   }
 }
 
-// About page
-.about-photo {
-  text-align: center;
-  margin-bottom: 30px;
-
-  img {
-    border-radius: 16px;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
-  }
-}
-
-.about-socials {
-  display: flex;
-  gap: 12px;
-  justify-content: center;
-  margin-top: 20px;
-
-  a {
-    display: inline-block;
-    padding: 10px 20px;
-    background: $accent-color;
-    color: #FFFFFF;
-    border-radius: 980px;
-    font-size: 15px;
-    font-weight: 500;
-
-    &:hover {
-      background: darken($accent-color, 8%);
-      color: #FFFFFF;
-    }
-  }
-}
-
 
 // - - - - - - - - - - Language switcher
 
