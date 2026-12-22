@@ -67,10 +67,6 @@
       heading('Escreva um carinho.','Write a little kindness.');const input=make('input');input.type='text';input.maxLength=100;input.value=word('Que venham muitas coisas boas!','Here’s to good things ahead!');input.setAttribute('aria-label',word('Mensagem do cartão','Card message'));controls.append(input);
       button(word('Abrir o cartão','Open the card'),()=>{c.querySelector('strong').textContent=input.value.trim()||word('Você faz a diferença.','You make a difference.');c.classList.add('is-open');output.textContent=word('Um cartão de exemplo, só aqui no navegador.','An example card, right here in your browser.');burst(stage);},true);
       button(word('Fechar e tentar de novo','Close and try again'),()=>{c.classList.remove('is-open');c.querySelector('strong').textContent=word('Tem uma surpresa aqui.','There’s a surprise inside.');output.textContent='';});
-    }else if(type==='clue'){
-      const c=card(word('ARQUIVO 01','FILE 01'),word('Quem ficou com a chave?','Who kept the key?'),word('Ana deixou a chave com quem chegou por último. Bruno chegou antes de Clara.','Ana left the key with the last person to arrive. Bruno arrived before Clara.'));
-      heading('Um pequeno exercício de dedução.','A little exercise in deduction.','Qual das três pessoas está com a chave?','Which of the three has the key?');
-      ['Ana','Bruno','Clara'].forEach(name=>button(name,()=>{const ok=name==='Clara';output.textContent=ok?word('Isso! Clara chegou por último.','Exactly! Clara arrived last.'):word('Quase. Releia a ordem de chegada.','Almost. Read the order of arrival again.');c.classList.toggle('is-open',ok);if(ok)burst(stage);}));
     }else if(type==='flashcard'){
       const c=card('BRAINFOLD',word('O que é repetição espaçada?','What is spaced repetition?'));let flipped=false;
       heading('Vire uma ideia.','Turn an idea over.','Uma pergunta de cada vez. Um pouco mais de memória.','One question at a time. A little more remembered.');
@@ -80,12 +76,6 @@
       heading('Escolha um destino.','Choose a destination.','Uma pequena viagem ilustrativa pela proposta do jogo.','A small illustrative journey through the game’s idea.');
       const places=[['Aurora','70%','12%',word('Um mundo para observar.','A world to observe.')],['Echo','9%','50%',word('Há sinais no horizonte.','Signals on the horizon.')],['Nacre','63%','85%',word('Outra descoberta à frente.','Another discovery ahead.')]];
       places.forEach((p,i)=>button(p[0],()=>{planet.style.setProperty('--planet-x',p[1]);planet.style.setProperty('--planet-y',p[2]);label.textContent=`0${i+1} / ${p[0].toUpperCase()}`;output.textContent=p[3];}));
-    }else if(type==='story'){
-      const c=card('MURMUR',word('Você também ouviu isso?','Did you hear it, too?'),word('Uma mensagem acaba de chegar.','A message just arrived.'));
-      heading('A próxima frase é sua.','The next line is yours.');
-      button(word('“O que aconteceu?”','“What happened?”'),()=>{c.querySelector('strong').textContent=word('O sinal voltou. Mas a voz mudou.','The signal is back. But the voice has changed.');output.textContent=word('Você escolheu investigar.','You chose to investigate.');c.classList.add('is-open');});
-      button(word('“Estou aqui.”','“I’m here.”'),()=>{c.querySelector('strong').textContent=word('Ainda bem. Não queria ouvir isso sozinho.','Good. I didn’t want to hear this alone.');output.textContent=word('Você escolheu se aproximar.','You chose to reach out.');c.classList.add('is-open');});
-      button(word('Recomeçar','Start again'),()=>{c.querySelector('strong').textContent=word('Você também ouviu isso?','Did you hear it, too?');c.classList.remove('is-open');output.textContent='';});
     }else if(type==='static'){
       const c=card('STATIC',word('Três batidas na porta. É a Marta.','Three knocks on your door. It’s Marta.'),word('“O Tomas está ardendo em febre. Você vem dar uma olhada?”','“Tomas is burning up. Would you come and look at him?”'));
       heading('Responda com um aceno.','Answer with a nod.','No app, a história é narrada e você responde com a cabeça, com fones AirPods.','In the app, the story is read to you and you answer with your head, with AirPods.');
@@ -122,24 +112,6 @@
       icon();const c=make('strong','p-value-label',word('Cuidado que conecta.','Care that connects.'));stage.append(c);
       heading('Cada ajuda tem seu lugar.','Every kind of help matters.');
       [word('Adotar','Adopt'),word('Apadrinhar','Sponsor'),word('Cuidar','Care')].forEach((label,i)=>button(label,()=>{c.textContent=label;output.textContent=[word('Conhecer um animal é o começo de uma nova história.','Meeting an animal starts a new story.'),word('O apoio contínuo ajuda o abrigo a planejar os cuidados.','Ongoing support helps the shelter plan care.'),word('A organização da equipe deixa mais tempo para os animais.','Team organisation leaves more time for the animals.')][i];}));
-    }else if(type==='table'){
-      const table=make('div','p-friends-table');
-      const names=['Ana','Bruno','Clara','Davi'];
-      const coasters=names.map((name,i)=>{const c=make('span','p-coaster');c.append(make('span','p-coaster-face',['☺','◡','☺','◡'][i]),make('strong','',name));table.append(c);return c;});
-      const bell=make('span','p-table-bell','✦');bell.setAttribute('aria-hidden','true');table.append(bell);stage.append(table);
-      heading('Quem paga o café?','Who’s buying coffee?','Quatro amigos, um combinado. Toque para ver a mesa escolher.','Four friends, one agreement. Tap to let the table choose.');
-      let pending=null,turn=0;
-      const draw=button(word('Deixar a mesa decidir','Let the table decide'),()=>{
-        clearTimeout(pending);const current=++turn;
-        coasters.forEach(c=>c.classList.remove('is-picked'));
-        output.textContent=word('A mesa está escolhendo…','The table is choosing…');
-        draw.disabled=true;table.classList.add('is-drawing');
-        const pick=new Uint32Array(1);crypto.getRandomValues(pick);const chosen=pick[0]%names.length;
-        pending=setTimeout(()=>{if(current!==turn)return;table.classList.remove('is-drawing');coasters[chosen].classList.add('is-picked');output.textContent=word(`${names[chosen]} paga o café nesta rodada de exemplo.`,`${names[chosen]} buys coffee in this example round.`);draw.disabled=false;},motion.matches?0:1100);
-      },true);
-      const reset=()=>{turn++;clearTimeout(pending);draw.disabled=false;table.classList.remove('is-drawing');coasters.forEach(c=>c.classList.remove('is-picked'));output.textContent='';};
-      button(word('Começar outra rodada','Start another round'),reset);
-      document.addEventListener('visibilitychange',()=>{if(document.hidden)reset();});window.addEventListener('pagehide',reset);
     }else if(type==='qr'){
       const img=make('img');img.src='/images/portfolio/qramen/demo-qr.svg';img.width=200;img.height=200;img.alt=word('QR de exemplo para magiclabsolutions.com','Example QR for magiclabsolutions.com');stage.append(img);
       heading('Um endereço pronto para compartilhar.','An address ready to share.','Este QR abre o site da Magic Lab.','This QR opens the Magic Lab website.');

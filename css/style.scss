@@ -759,7 +759,7 @@ $grid-spacing: {{ site.data.settings.post_settings.grid_spacing }}px;
   position: relative;
   background: $background-alt-color;
   border-radius: 20px;
-  padding: 40px 28px;
+  padding: 60px 28px 40px; // the badge sits above the icon
   text-align: center;
   border: 1px solid $border-color;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
