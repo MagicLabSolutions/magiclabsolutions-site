@@ -92,23 +92,15 @@
       [[word('Acenar · Ver o Tomas agora','Nod · Look at him now'),word('A Marta vai lembrar disso.','Marta will remember that.')],
        [word('Balançar · Depois do plantão','Shake · After my shift'),word('Promessa: passar na casa do Tomas à noite.','Promise: look in on Tomas tonight.')],
        [word('Inclinar · Ligue para o médico','Tilt · Ring the doctor, Marta'),word('A Marta não vai esquecer disso.','Marta won’t forget that.')]].forEach(([label,note])=>button(label,()=>{c.querySelector('strong').textContent=note;c.classList.add('is-open');output.textContent=note;}));
-    }else if(type==='plant'){
-      const plant=make('div','p-plant'),stem=make('div','p-stem');for(let i=0;i<3;i++)stem.append(make('span','p-leaf'));plant.append(stem,make('span','p-pot'));stage.append(plant);
-      heading('Cada planta tem seu contexto.','Every plant has its context.','Veja como a luz muda esta ilustração. No app, o cuidado vem acompanhado de uma explicação.','See light change this illustration. In the app, care comes with an explanation.');
-      range(word('Luz no ambiente','Light in the room'),0,100,60,n=>{stem.style.setProperty('--lean',`${(50-n)/4}deg`);plant.style.opacity=.55+n/220;output.textContent=n<35?word('Um canto com pouca luz.','A low-light corner.'):n<75?word('Luz indireta iluminando as folhas.','Indirect light on the leaves.'):word('Um espaço cheio de luz.','A bright, sunlit space.');});
-    }else if(type==='bedtime'){
-      const stars=make('div','p-stars','✦ · ✧'),moon=make('div','p-moon'),label=make('span','p-room-rest',word('A noite começa.','The night begins.'));stage.append(stars,moon,label);
-      heading('Um passo de cada vez.','One little step at a time.');
-      [word('1. Preparar o quarto','1. Settle the room'),word('2. Escolher uma história','2. Choose a story'),word('3. Dar boa-noite','3. Say goodnight')].forEach((text,i)=>button(text,()=>{stage.style.background=['#222b43','#182238','#10192b'][i];moon.style.opacity=1-i*.15;label.textContent=[word('Tudo no seu lugar.','Everything in its place.'),word('Era uma vez…','Once upon a time…'),word('Boa-noite. Até amanhã.','Goodnight. See you tomorrow.')][i];output.textContent=label.textContent;}));
     }else if(type==='baby'){
       icon();const list=make('ol');stage.append(list);let count=0;
       heading('Um toque. Um momento registrado.','One tap. One moment recorded.','Experimente montar uma rotina de exemplo.','Try building an example routine.');
       [word('Mamou','Feeding'),word('Dormiu','Sleep'),word('Trocou a fralda','Diaper change')].forEach(label=>button(label,()=>{count++;list.prepend(make('li','',`${String(count).padStart(2,'0')} · ${label}`));while(list.children.length>4)list.lastChild.remove();output.textContent=word('Registro fictício adicionado à prévia.','Example log added to the preview.');}));
       button(word('Limpar a prévia','Clear the preview'),()=>{list.replaceChildren();count=0;output.textContent='';});
-    }else if(type==='tasks'||type==='family'){
-      const c=card(type==='tasks'?'PAUTA':'KINFOLD',word('Um dia mais leve.','A lighter day.')),progress=make('div','p-progress'),bar=make('span');progress.append(bar);stage.append(progress);let done=0;
+    }else if(type==='family'){
+      const c=card('KINFOLD',word('Um dia mais leve.','A lighter day.')),progress=make('div','p-progress'),bar=make('span');progress.append(bar);stage.append(progress);let done=0;
       heading('Comece pelo próximo passo.','Start with the next step.');
-      checks(type==='family' ? [word('Conferir os passaportes','Check the passports'),word('Separar os documentos','Pack the documents'),word('Preparar a mala','Pack the bags')] : [word('Planejar a semana','Plan the week'),word('Organizar as ideias','Organise ideas'),word('Reservar um tempo juntos','Make time together')],(i,on)=>{done+=on?1:-1;bar.style.width=`${done/3*100}%`;c.querySelector('strong').textContent=`${done} / 3`;output.textContent=done===3?word('O pequeno plano de hoje está completo.','Today’s little plan is complete.'):word('Um passo de cada vez.','One step at a time.');if(done===3)burst(stage);});
+      checks([word('Conferir os passaportes','Check the passports'),word('Separar os documentos','Pack the documents'),word('Preparar a mala','Pack the bags')],(i,on)=>{done+=on?1:-1;bar.style.width=`${done/3*100}%`;c.querySelector('strong').textContent=`${done} / 3`;output.textContent=done===3?word('O pequeno plano de hoje está completo.','Today’s little plan is complete.'):word('Um passo de cada vez.','One step at a time.');if(done===3)burst(stage);});
     }else if(type==='timeline'){
       const c=card('MEMORIES','01',word('Um mês de descobertas.','One month of discoveries.'));
       heading('Passe pelos meses.','Move through the months.','Aqui, os números representam sua linha do tempo de fotos.','Here, numbers stand in for your photo timeline.');

@@ -19,14 +19,10 @@ lang-ref: home
   <div class="hero-lab" id="hero-lab" data-product="toctoc">
     <span class="hero-spark spark-one" aria-hidden="true">✳&#xFE0E;</span><span class="hero-spark spark-two" aria-hidden="true">✦</span>
     <div class="hero-stage">
-      <div class="stage-label"><span><span class="status-dot"></span> {{ h.spotlight }}</span><span data-stage-number>01 / 04</span></div>
+      <div class="stage-label"><span><span class="status-dot"></span> {{ h.spotlight }}</span><span data-stage-number>01 / 03</span></div>
       <div class="stage-panel" id="preview-toctoc" role="tabpanel" aria-labelledby="tab-toctoc">
         <div class="hero-monitor"><img src="{{ '/images/toctoc/' | append: site.active_lang | append: '/mac-knock.jpg' | relative_url }}" alt="{{ t.projects.project-toctoc.subtitle }}" width="1600" height="1000" fetchpriority="high"></div>
         <div class="stage-caption"><img src="{{ '/images/home/toctoc.webp' | relative_url }}" width="58" height="58" alt=""><div><strong>Toc Toc</strong><p>{{ t.projects.project-toctoc.subtitle }}</p></div><a href="{{ '/apps/toctoc/' | relative_url }}" aria-label="{{ t.app_card.learn_more }} — Toc Toc">↗</a></div><span class="stage-tag">{{ h.soon }} · Mac + iPhone</span>
-      </div>
-      <div class="stage-panel" id="preview-pauta" role="tabpanel" aria-labelledby="tab-pauta" hidden>
-        <div class="hero-monitor"><img src="{{ '/images/portfolio/pauta/screen-2.webp' | relative_url }}" width="1440" height="1080" loading="lazy" alt="Pauta — {{ t.projects.project-pauta.subtitle }}"></div>
-        <div class="stage-caption"><img src="{{ '/images/home/pauta.webp' | relative_url }}" width="58" height="58" alt=""><div><strong>Pauta</strong><p>{{ t.projects.project-pauta.subtitle }}</p></div><a href="{{ '/apps/pauta/' | relative_url }}" aria-label="{{ t.app_card.learn_more }} — Pauta">↗</a></div><span class="stage-tag">{{ h.soon }} · iPhone, iPad + Mac</span>
       </div>
       <div class="stage-panel" id="preview-sundust" role="tabpanel" aria-labelledby="tab-sundust" hidden>
         <div class="space-preview"><img src="{{ '/images/sundust/preview-poster.jpg' | relative_url }}" width="1200" height="675" loading="lazy" alt="Sundust — {{ t.projects.project-sundust.subtitle }}"></div>
@@ -39,7 +35,6 @@ lang-ref: home
     </div>
     <div class="product-tabs" role="tablist" aria-label="{{ h.spotlight }}">
       <button id="tab-toctoc" role="tab" aria-selected="true" aria-controls="preview-toctoc" data-preview="toctoc"><img src="{{ '/images/home/toctoc.webp' | relative_url }}" width="34" height="34" alt=""><span>Toc Toc</span></button>
-      <button id="tab-pauta" role="tab" aria-selected="false" aria-controls="preview-pauta" data-preview="pauta" tabindex="-1"><img src="{{ '/images/home/pauta.webp' | relative_url }}" width="34" height="34" alt=""><span>Pauta</span></button>
       <button id="tab-sundust" role="tab" aria-selected="false" aria-controls="preview-sundust" data-preview="sundust" tabindex="-1"><img src="{{ '/images/home/sundust.webp' | relative_url }}" width="34" height="34" alt=""><span>Sundust</span></button>
       <button id="tab-poof" role="tab" aria-selected="false" aria-controls="preview-poof" data-preview="poof" tabindex="-1"><img src="{{ '/images/home/poof.webp' | relative_url }}" width="34" height="34" alt=""><span>Poof</span></button>
     </div>
