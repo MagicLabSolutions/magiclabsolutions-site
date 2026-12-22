@@ -70,7 +70,7 @@
       },
       "de": {
         "headline": "Klopft vor jedem Meeting an",
-        "description": "Eine Minute vor jedem Meeting klopft Toc Toc an – im Vollbild auf deinem Mac, mit Countdown und Beitreten-Button, und mit einem Wecker auf deinem iPhone, selbst im Stummmodus. Kein Account, nichts verlässt deine Geräte. Demnächst für Mac und iPhone.",
+        "description": "Eine Minute vor jedem Meeting klopft Toc Toc an – im Vollbild auf deinem Mac, mit Countdown und Beitreten-Button, und mit einem Wecker auf deinem iPhone, selbst im Stummmodus. Kein Account, nichts verlässt deine Geräte. Für Mac und iPhone verfügbar.",
         "features": [
           "Two knocks to get your attention",
           "A countdown you can see",
@@ -79,7 +79,7 @@
       },
       "es": {
         "headline": "Toca antes de cada reunión",
-        "description": "Un minuto antes de cada reunión, Toc Toc toca: en toda la pantalla de tu Mac, con una cuenta atrás y un botón Unirse, y como alarma en tu iPhone, incluso en modo Silencio. Sin cuenta, nada sale de tus dispositivos. Muy pronto para Mac y iPhone.",
+        "description": "Un minuto antes de cada reunión, Toc Toc toca: en toda la pantalla de tu Mac, con una cuenta atrás y un botón Unirse, y como alarma en tu iPhone, incluso en modo Silencio. Sin cuenta, nada sale de tus dispositivos. Disponible para Mac y iPhone.",
         "features": [
           "Two knocks to get your attention",
           "A countdown you can see",
@@ -88,7 +88,7 @@
       },
       "fr": {
         "headline": "Frappe avant chaque réunion",
-        "description": "Une minute avant chaque réunion, Toc Toc frappe — en plein écran sur votre Mac, avec un compte à rebours et un bouton Rejoindre, et avec une alarme sur votre iPhone, même en mode Silence. Sans compte, rien ne quitte vos appareils. Bientôt disponible sur Mac et iPhone.",
+        "description": "Une minute avant chaque réunion, Toc Toc frappe — en plein écran sur votre Mac, avec un compte à rebours et un bouton Rejoindre, et avec une alarme sur votre iPhone, même en mode Silence. Sans compte, rien ne quitte vos appareils. Disponible sur Mac et iPhone.",
         "features": [
           "Two knocks to get your attention",
           "A countdown you can see",
@@ -97,7 +97,7 @@
       },
       "ja": {
         "headline": "会議の前に、ノックでお知らせ",
-        "description": "会議の1分前、Toc Tocがノックします。Macでは画面いっぱいにカウントダウンと「参加」ボタンを表示し、iPhoneでは消音モードのときでもアラームが鳴ります。アカウント不要で、データがデバイスの外に出ることはありません。Mac・iPhone向けに近日公開。",
+        "description": "会議の1分前、Toc Tocがノックします。Macでは画面いっぱいにカウントダウンと「参加」ボタンを表示し、iPhoneでは消音モードのときでもアラームが鳴ります。アカウント不要で、データがデバイスの外に出ることはありません。MacとiPhoneで利用できます。",
         "features": [
           "Two knocks to get your attention",
           "A countdown you can see",
@@ -106,7 +106,7 @@
       },
       "ko": {
         "headline": "회의 직전마다 똑똑 노크",
-        "description": "회의 1분 전, Toc Toc이 노크합니다. Mac에서는 카운트다운과 참가 버튼으로 화면 전체를 채우고, iPhone에서는 무음 모드에서도 알람으로 울립니다. 계정이 필요 없고, 어떤 데이터도 기기 밖으로 나가지 않습니다. Mac과 iPhone용으로 출시 예정입니다.",
+        "description": "회의 1분 전, Toc Toc이 노크합니다. Mac에서는 카운트다운과 참가 버튼으로 화면 전체를 채우고, iPhone에서는 무음 모드에서도 알람으로 울립니다. 계정이 필요 없고, 어떤 데이터도 기기 밖으로 나가지 않습니다. Mac 및 iPhone에서 이용할 수 있습니다.",
         "features": [
           "Two knocks to get your attention",
           "A countdown you can see",
@@ -115,7 +115,7 @@
       },
       "zh-Hans": {
         "headline": "每场会议前都来敲门",
-        "description": "每场会议开始前一分钟，Toc Toc 就会来敲门：在 Mac 上全屏显示倒计时和“加入”按钮，在 iPhone 上以闹钟响起，静音模式下也不例外。无需账户，数据不会离开你的设备。即将登陆 Mac 和 iPhone。",
+        "description": "每场会议开始前一分钟，Toc Toc 就会来敲门：在 Mac 上全屏显示倒计时和“加入”按钮，在 iPhone 上以闹钟响起，静音模式下也不例外。无需账户，数据不会离开你的设备。现已支持 Mac 和 iPhone。",
         "features": [
           "Two knocks to get your attention",
           "A countdown you can see",
@@ -592,58 +592,6 @@
     }
   },
   {
-    "slug": "casecraft",
-    "name": "CaseCraft",
-    "category": "games",
-    "status": "development",
-    "color": "#78CCC6",
-    "platform": "iPhone · iPad · Mac · Apple TV",
-    "demo": "clue",
-    "repositories": [
-      "CaseCraft"
-    ],
-    "icon": "/images/portfolio/casecraft/icon.webp",
-    "keywords": [
-      "jogo detetive",
-      "detective puzzle",
-      "jogo lógica investigação"
-    ],
-    "screenshots": [],
-    "checked_at": "2026-09-30",
-    "copy": {
-      "pt-BR": {
-        "headline": "Todo detalhe conta uma história.",
-        "description": "Uma antologia de mistérios ilustrados. Cruze pistas, teste álibis e resolva puzzles de lógica em diferentes épocas e lugares.",
-        "features": [
-          "Cenários ilustrados",
-          "Pistas que se conectam",
-          "Puzzles de dedução"
-        ]
-      },
-      "en": {
-        "headline": "Every detail tells a story.",
-        "description": "An anthology of illustrated mysteries. Connect clues, test alibis and solve logic puzzles across places and eras.",
-        "features": [
-          "Illustrated settings",
-          "Clues that connect",
-          "Deduction puzzles"
-        ]
-      }
-    },
-    "artwork": [
-      {
-        "source": "Casecraft/Packs/london-1964/assets/story/london-hero.png",
-        "output": "/images/portfolio/casecraft/art-1.webp",
-        "kind": "in-game-illustration"
-      },
-      {
-        "source": "Casecraft/Packs/tycho-station-2061/assets/story/hero.png",
-        "output": "/images/portfolio/casecraft/art-2.webp",
-        "kind": "in-game-illustration"
-      }
-    ]
-  },
-  {
     "slug": "donaneusa",
     "name": "Dona Neusa",
     "category": "apps",
@@ -966,75 +914,6 @@
     "release_platforms": []
   },
   {
-    "slug": "murmur",
-    "name": "Murmur",
-    "category": "games",
-    "status": "development",
-    "color": "#B3ADDE",
-    "platform": "iPhone · iPad",
-    "demo": "story",
-    "repositories": [
-      "Murmur"
-    ],
-    "icon": "/images/portfolio/murmur/icon.webp",
-    "keywords": [
-      "histórias interativas",
-      "interactive chat stories",
-      "ficção escolhas"
-    ],
-    "screenshots": [
-      {
-        "source": "Murmur/fastlane/screenshots_final/en-US/iPhone17ProMax-01_picker.png",
-        "output": "/images/portfolio/murmur/screen-1.webp",
-        "kind": "app-capture",
-        "alt": {
-          "pt-BR": "Biblioteca de histórias por mensagens",
-          "en": "Library of chat stories"
-        }
-      },
-      {
-        "source": "Murmur/fastlane/screenshots_final/en-US/iPhone17ProMax-03_choice.png",
-        "output": "/images/portfolio/murmur/screen-2.webp",
-        "kind": "app-capture",
-        "alt": {
-          "pt-BR": "Escolhas dentro de uma conversa",
-          "en": "Choices in a conversation"
-        }
-      },
-      {
-        "source": "Murmur/fastlane/screenshots_final/en-US/iPhone17ProMax-04_world.png",
-        "output": "/images/portfolio/murmur/screen-3.webp",
-        "kind": "app-capture",
-        "alt": {
-          "pt-BR": "O mundo da história",
-          "en": "The story world"
-        }
-      }
-    ],
-    "checked_at": "2026-10-12",
-    "copy": {
-      "pt-BR": {
-        "headline": "Uma mensagem muda tudo.",
-        "description": "Histórias que acontecem em conversas. Escolha o que responder e descubra aonde cada decisão pode levar.",
-        "features": [
-          "Converse com a história",
-          "Escolha uma resposta",
-          "Descubra outros caminhos"
-        ]
-      },
-      "en": {
-        "headline": "One message changes everything.",
-        "description": "Stories told through conversations. Choose your reply and discover where each decision can lead.",
-        "features": [
-          "Talk to the story",
-          "Choose a reply",
-          "Discover other paths"
-        ]
-      }
-    },
-    "release_platforms": []
-  },
-  {
     "slug": "zuzu",
     "name": "Zuzu",
     "category": "apps",
@@ -1179,53 +1058,6 @@
         "version": "2.7.1"
       }
     ]
-  },
-  {
-    "slug": "whyme",
-    "name": "Why Me?",
-    "category": "games",
-    "status": "development",
-    "color": "#F5A524",
-    "platform": "iPhone · iPad",
-    "demo": "table",
-    "repositories": [
-      "WhyMe"
-    ],
-    "icon": "/images/portfolio/whyme/icon.webp",
-    "keywords": [
-      "Why Me jogos de boteco",
-      "quem paga a conta",
-      "jogos de mesa para amigos",
-      "who pays the bill app",
-      "party games iPhone"
-    ],
-    "screenshots": [],
-    "checked_at": "2026-09-30",
-    "copy": {
-      "pt-BR": {
-        "headline": "A conta chegou. A mesa decide.",
-        "description": "Jogos rápidos para decidir quem paga e continuar a diversão entre amigos. O Why Me? transforma o iPhone ou iPad em uma mesa de boteco, com sorteios, jogos tradicionais e combinados do grupo. Em desenvolvimento.",
-        "features": [
-          "Sorteios rápidos entre amigos",
-          "Jogos de mesa de vários países",
-          "Combinados antes da brincadeira"
-        ]
-      },
-      "en": {
-        "headline": "The bill is here. The table decides.",
-        "description": "Quick draws to decide who pays and keep the fun going with friends. Why Me? turns an iPhone or iPad into a bar table, with draws, traditional games and your group’s house rules. In development.",
-        "features": [
-          "Quick draws with friends",
-          "Table games from around the world",
-          "Agree on the rules before playing"
-        ]
-      }
-    },
-    "availability_note": {
-      "pt-BR": "Em desenvolvimento para iPhone e iPad. A prévia abaixo ilustra a ideia no navegador.",
-      "en": "In development for iPhone and iPad. The preview below illustrates the idea in your browser."
-    },
-    "evidence": "WhyMe/CHECKLIST.md — S2 table UI, S3 quick draws and S7 hand games; not a public release"
   },
   {
     "slug": "tumtum",

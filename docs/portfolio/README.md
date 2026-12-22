@@ -27,6 +27,8 @@ was changed for testing. Why Me? remains in development and has no fabricated ap
 
 ## Catalog changes — 2026-12-22
 
+- CaseCraft, Murmur and Why Me? were taken off the site at the owner's request, the same way as the three below.
+- Toc Toc's copy no longer says it is coming soon: it is in the App Store (1.2.0, checked 2026-12-22).
 - Pauta, Hortulus and Moonfold were taken off the site at the owner's request: catalog entries, app pages, footer link and
   Pauta's place in the home page showcase. Their images stay in the repository, and the pages are in Git history.
 - Pauta's privacy policy, terms and support pages stay at `/pauta/…`, because its beta may link to them.
@@ -43,13 +45,10 @@ was changed for testing. Why Me? remains in development and has no fabricated ap
 | Poof | unverified | 1 | 0 |
 | Hooray | released | 2 | 0 |
 | Memories | released | 3 | 0 |
-| CaseCraft | development | 0 | 2 |
 | Dona Neusa | released | 1 | 0 |
 | Brainfold | released | 2 | 0 |
 | Starwake | development | 0 | 2 |
-| Murmur | development | 3 | 0 |
 | Zuzu | released | 3 | 0 |
-| Why Me? | development | 0 | 0 |
 | TumTum | released | 2 | 0 |
 | Giftly | released | 3 | 0 |
 | Sundust | released | 1 | 0 |
@@ -88,13 +87,10 @@ Search phrases belong in meaningful copy, titles and descriptions. Google does n
 | Poof | limpeza de Mac, Mac cleaner, liberar espaço macOS |
 | Hooray | cartão coletivo online, group greeting cards, cartão aniversário |
 | Memories | vídeo mesversário, baby milestone video, fotos bebê |
-| CaseCraft | jogo detetive, detective puzzle, jogo lógica investigação |
 | Dona Neusa | abrigo de animais, plataforma adoção, gestão abrigo |
 | Brainfold | flashcards com IA, repetição espaçada, AI flashcards |
 | Starwake | exploração espacial, procedural galaxy game, jogo planetas |
-| Murmur | histórias interativas, interactive chat stories, ficção escolhas |
 | Zuzu | rotina do bebê, baby tracker, sono alimentação fraldas |
-| Why Me? | jogos de boteco, quem paga a conta, party games iPhone, who pays the bill app |
 | TumTum | brinquedos digitais infantis, jogo Montessori, toddler playroom |
 | Giftly | organizador presentes, gift planner, lista de presentes |
 | Sundust | jogo exploração espacial, space exploration game, Sundust |

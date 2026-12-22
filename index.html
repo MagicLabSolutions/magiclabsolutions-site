@@ -22,7 +22,7 @@ lang-ref: home
       <div class="stage-label"><span><span class="status-dot"></span> {{ h.spotlight }}</span><span data-stage-number>01 / 03</span></div>
       <div class="stage-panel" id="preview-toctoc" role="tabpanel" aria-labelledby="tab-toctoc">
         <div class="hero-monitor"><img src="{{ '/images/toctoc/' | append: site.active_lang | append: '/mac-knock.jpg' | relative_url }}" alt="{{ t.projects.project-toctoc.subtitle }}" width="1600" height="1000" fetchpriority="high"></div>
-        <div class="stage-caption"><img src="{{ '/images/home/toctoc.webp' | relative_url }}" width="58" height="58" alt=""><div><strong>Toc Toc</strong><p>{{ t.projects.project-toctoc.subtitle }}</p></div><a href="{{ '/apps/toctoc/' | relative_url }}" aria-label="{{ t.app_card.learn_more }} — Toc Toc">↗</a></div><span class="stage-tag">{{ h.soon }} · Mac + iPhone</span>
+        <div class="stage-caption"><img src="{{ '/images/home/toctoc.webp' | relative_url }}" width="58" height="58" alt=""><div><strong>Toc Toc</strong><p>{{ t.projects.project-toctoc.subtitle }}</p></div><a href="{{ '/apps/toctoc/' | relative_url }}" aria-label="{{ t.app_card.learn_more }} — Toc Toc">↗</a></div><span class="stage-tag">Mac + iPhone</span>
       </div>
       <div class="stage-panel" id="preview-sundust" role="tabpanel" aria-labelledby="tab-sundust" hidden>
         <div class="space-preview"><img src="{{ '/images/sundust/preview-poster.jpg' | relative_url }}" width="1200" height="675" loading="lazy" alt="Sundust — {{ t.projects.project-sundust.subtitle }}"></div>
@@ -61,10 +61,11 @@ lang-ref: home
     </div>
   </div>
 </section>
+{% assign toctoc = site.data.portfolio | where: 'slug', 'toctoc' | first %}
 <section class="lab-play lab-wrap" id="play" aria-labelledby="play-title">
   <div class="section-heading" data-reveal><div><p class="lab-kicker">01 / {{ h.try }}</p><h2 id="play-title">{{ h.play_title }}</h2></div><p>{{ h.play_intro }}</p></div>
   <div class="demo-layout" data-reveal>
-    <div class="demo-copy"><img src="{{ '/images/home/toctoc.webp' | relative_url }}" width="70" height="70" loading="lazy" alt="Toc Toc"><span class="lab-pill">{{ h.soon }} · Mac + iPhone</span><h3>{{ h.demo_title }}</h3><p>{{ h.demo_intro }}</p><ol class="demo-steps"><li class="is-active" data-step="0"><span>01</span>{{ h.step_focus }}</li><li data-step="1"><span>02</span>{{ h.step_knock }}</li><li data-step="2"><span>03</span>{{ h.step_join }}</li></ol><a class="lab-text-link" href="{{ '/apps/toctoc/' | relative_url }}">{{ t.app_card.learn_more }} — Toc Toc ↗</a></div>
+    <div class="demo-copy"><img src="{{ '/images/home/toctoc.webp' | relative_url }}" width="70" height="70" loading="lazy" alt="Toc Toc"><span class="lab-pill">{{ ui.status[toctoc.status] }} · Mac + iPhone</span><h3>{{ h.demo_title }}</h3><p>{{ h.demo_intro }}</p><ol class="demo-steps"><li class="is-active" data-step="0"><span>01</span>{{ h.step_focus }}</li><li data-step="1"><span>02</span>{{ h.step_knock }}</li><li data-step="2"><span>03</span>{{ h.step_join }}</li></ol><a class="lab-text-link" href="{{ '/apps/toctoc/' | relative_url }}">{{ t.app_card.learn_more }} — Toc Toc ↗</a></div>
     <div class="demo-interactive">
       <div class="demo-window" id="demo-window"><div class="window-bar"><span class="window-dots" aria-hidden="true">● ● ●</span><span>{{ h.demo_workspace }}</span><span>09:59</span></div>
         <div class="demo-desktop"><div class="focus-paper"><span class="lab-kicker">{{ h.paper_today }}</span><strong>{{ h.focus_title }}</strong><div class="skeleton-line"></div><div class="skeleton-line short"></div><div class="focus-task">✓ {{ h.paper_item }}</div><div class="focus-task">○ {{ h.paper_task }}</div><div class="focus-cursor" aria-hidden="true"></div></div><span class="desktop-note">{{ h.focus_note }}</span></div>
