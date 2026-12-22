@@ -12,7 +12,7 @@
       panels[i].hidden = i !== index;
     });
     lab.dataset.product = tabs[index].dataset.preview;
-    lab.querySelector('[data-stage-number]').textContent = `0${index + 1} / 04`;
+    lab.querySelector('[data-stage-number]').textContent = `0${index + 1} / 0${tabs.length}`;
     if (focus) tabs[index].focus();
   }
   tabs.forEach((tab, index) => {

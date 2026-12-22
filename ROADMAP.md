@@ -16,7 +16,7 @@ studio's storefront and every app's legal/support home, so it moves with every r
 
 | App | Needed | When |
 |---|---|---|
-| Pauta | `/pauta/privacy-policy/`, `/pauta/terms-of-use/`, `/pauta/support/` (en, pt-BR, es) + coming-soon card; landing at launch | 14/09 (legal), 25/09 (landing) |
+| Pauta | `/pauta/privacy-policy/`, `/pauta/terms-of-use/`, `/pauta/support/` (en, pt-BR, es) stay up; its app page came off the site | 22/12 |
 | TumTum | flip `coming_soon` and add the store link the day it is approved; keep its pages script-free | at approval |
 | Casecraft | `/games/casecraft/` coming soon (W3 of its roadmap), live at launch | 28/09 → 13/10 |
 | Sundust | terms page (only privacy exists) + support page; Steam link when live | Oct |
