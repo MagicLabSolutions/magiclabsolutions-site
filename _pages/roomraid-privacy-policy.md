@@ -7,7 +7,7 @@ effective_date: December 22, 2026
 lang-ref: roomraid-privacy-policy
 ---
 
-Room Raid AR is made by Hoffmann Tech LTDA ("Magic Lab Solutions", "we"). It has no account, no advertising, no analytics and no tracking. We don't know who you are. Playing sends nothing to us: we only receive something if you open the support chat or write to us.
+Room Raid AR, which is called AR Laser Tag on your iPhone, is made by Hoffmann Tech LTDA ("Magic Lab Solutions", "we"). It has no account, no advertising, no analytics and no tracking. We don't know who you are. Playing sends nothing to us: we only receive something if you open the support chat or write to us.
 
 ### What stays on your device
 
