@@ -2,7 +2,7 @@
 layout: legal
 title: "Room Raid AR Terms of Use"
 permalink: /roomraid/terms-of-use/
-description: "The terms for using Room Raid AR, a free augmented reality shooting game: play safely and keep your space clear."
+description: "Terms for Room Raid AR, including safe play, optional purchases, Pro subscriptions, cancellation and restoring purchases."
 effective_date: December 22, 2026
 lang-ref: roomraid-terms-of-use
 ---
@@ -11,24 +11,43 @@ These terms are between you and Hoffmann Tech LTDA ("Magic Lab Solutions", "we")
 
 ### What Room Raid AR is
 
-Room Raid AR is a free game. It shows your room through the camera and adds virtual drones and tanks that you shoot. It can be played alone, or with friends nearby.
+Room Raid AR is free to play with optional in-app purchases. The game uses your camera to add virtual drones, tanks and zombies to your room. You can play alone or with nearby friends. In solo play, only virtual enemies are targets.
 
 ### Play safely
 
-- **Play only indoors, at home or in another private place** where everyone knows about the game. Never play in the street, at school, in a shop, on public transport or anywhere else in public: people could mistake the game for something real.
-- You are looking at a screen, not at the room. **Look around, keep your space clear and watch for people, pets, stairs and furniture** while you play. Don't play near stairs, roads, water or anything else dangerous.
-- Don't aim at people who haven't agreed to play, and don't use the game to bother anyone. Shooting a person in the game only draws an outline and a point on your screen. It does nothing to them.
-- Take breaks. Stop if you feel unwell.
+- **Play indoors in a private place** where everyone knows about the game. Never play outside or in public, including at school, in a shop or on public transport. Someone could mistake the game for a real threat.
+- **Clear your space and look around frequently.** Watch for people, pets and furniture. Keep away from stairs, roads, water and other hazards.
+- Only aim at another person if they know about the game and have agreed to participate. Stop if anyone asks. Get permission before recording or sharing a clip of someone.
+- Take breaks and stop if you feel unwell.
 
-You are responsible for where and how you play.
+Starting in version 2.2, the app asks you to agree to these rules before your first game. You are responsible for where and how you play.
 
 ### If you are under 18
 
 A parent or guardian must read and accept these terms before you play.
 
+### Optional purchases
+
+Apple shows the price and currency before you confirm a purchase and charges your Apple Account. The Sidearm and Stinger are free. The following purchases are available in version 2.2.
+
+- **Raid Pro** gives you all guns, all shop skins, the paid season tracks and 50% more coins from each round while you have access. Choose a weekly or yearly subscription, or buy Lifetime Access once without renewal.
+- **Season 1 Pass** is a one-time purchase for that season's paid track. Play to reach tiers and claim rewards during the season. Pro already includes this track.
+- **Starter Kit** is a one-time purchase with 1,500 coins, the Raider skin and the Raider badge.
+- **Coin packs** add 500, 1,200, 3,000 or 6,500 virtual coins to your balance. Coins are for use in the game.
+
+### Subscriptions and cancellation
+
+Weekly and yearly plans renew automatically until you cancel. If Apple offers you a three-day trial on the yearly plan, your paid yearly subscription starts when the trial ends unless you cancel in time. The purchase screen shows the price and any trial you qualify for.
+
+To avoid the next charge, cancel at least 24 hours before the trial or current billing period ends. On iPhone, open **Settings → your name → Subscriptions**, choose the game and follow [Apple's cancellation instructions](https://support.apple.com/118428). Deleting the app doesn't cancel a subscription.
+
+### Restore purchases
+
+Using the same Apple Account, open **Store → Restore purchases** at the bottom of the Store to restore eligible purchases. Apple doesn't restore consumable coin packs. If an item is missing, [contact Support](/roomraid/support/).
+
 ### Your use
 
-You may use the app for yourself, for free. Please don't copy, resell, reverse engineer or tamper with it.
+You may use the app for personal play. Please don't copy, resell, reverse engineer or tamper with it. Our [privacy policy](/roomraid/privacy-policy/) explains how we handle your information.
 
 ### Availability
 

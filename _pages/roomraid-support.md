@@ -21,11 +21,23 @@ Move the phone slowly in front of you, over a floor with some texture and good l
 
 ### How do I play with a friend?
 
-You each need an iPhone with the same version of the app, in the same room. One of you taps Play with a friend, then Host a game. The other taps Play with a friend, then Join a game. Allow the local network question when it appears. There is no account and no code to type from the internet: the phones find each other directly.
+Play together in a clear, private indoor space with everyone’s consent. Each player needs an iPhone with the same version of the game. Tap **With a Friend** and allow Local Network access. One player hosts Co-op or Duel and the others join the nearby room. The host taps **Let in** for each friend.
 
 ### Do I need Wi-Fi or an internet connection?
 
-No. The game works in airplane mode. To play with a friend, keep Wi-Fi and Bluetooth turned on: the phones use them to reach each other, without the internet. The support chat, Game Center and the iCloud copy of your progress do need a connection.
+You can play solo offline. For nearby games, keep Wi-Fi and Bluetooth on. Purchases, restoring purchases, support chat, Game Center and iCloud sync need an internet connection.
+
+### Where are the purchases in version 2.2?
+
+In **Store**, tap **See Plans** for yearly or weekly Pro. Lifetime Access is directly below Raid Pro. Tap the Season 1 ticket for the pass or scroll down for coin packs. If you already have Pro, your season pass is included. For the Starter Kit, open **Armory → Sidearm**, scroll to **Skins** and select **Raider**.
+
+### How do I restore a purchase?
+
+Sign in with the Apple Account used to buy it. Scroll to the bottom of **Store** and tap **Restore purchases**. Coin packs are consumable and can't be restored this way. For a missing purchase, open **Settings → Support** in the game and tell us the item and purchase date. Never send a password or card number.
+
+### How do I cancel a subscription?
+
+On your iPhone, open **Settings → your name → Subscriptions** and choose the game. [Apple explains how to cancel](https://support.apple.com/118428). Deleting the game doesn't cancel billing. Lifetime Access and the season pass are one-time purchases.
 
 ### The camera or local network question was refused
 
@@ -33,10 +45,12 @@ Open your iPhone's Settings, then AR Laser Tag, and turn Camera (and Local Netwo
 
 ### How do I delete my data?
 
-If you have used the support chat, delete that conversation first, as described below. Then delete the app: this deletes your scores, progress and settings from your phone. There is no account. If you have never opened the support chat or written to us, we hold no data about you.
+Deleting the app removes the local game save and settings. To remove the support conversation, follow the steps below before deleting the app. For requests about purchase records, app activity or identifiers, use Support or email [contact@magiclabsolutions.com](mailto:contact@magiclabsolutions.com).
 
-Some things are not deleted with the app:
+Some information can remain after you delete the app.
 
+- **Purchases and game activity.** Deleting the app does not erase transaction or analytics records. Manage tracking on your iPhone under Settings → Privacy & Security → Tracking.
+- **Clips.** Remove saved videos in Photos.
 - **The support chat.** Open the chat's ⋯ menu and choose Delete conversation. This deletes your messages and files from the chat, for you and for us. Three things can remain: a note our team made of a problem you reported, which may quote you or include your files; the details of your phone; and the codes the chat uses. To have those deleted too, ask us in the chat before you delete it. If you have already deleted the chat or the app, write to [contact@magiclabsolutions.com](mailto:contact@magiclabsolutions.com?subject=Room%20Raid%20AR) and tell us when you wrote and what about.
 - **iCloud.** If you are signed in to iCloud, the game keeps a copy of your progress in your own iCloud, so that it comes back if you install the game again. It stays there after you delete the app. We can't see it.
 - **Game Center.** If you use Game Center, Apple has the scores and achievements the game sent it.
