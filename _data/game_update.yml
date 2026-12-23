@@ -1,0 +1,90 @@
+# The "update coming" card on the contact page and the three /roomraid/ pages (_includes/game-update.html).
+# show: false takes it off every page. Do that once the update is in the App Store.
+show: true
+# When the update comes out, e.g. "2026-12-26T18:00:00+01:00". Empty: no countdown. Set it only once Apple has approved
+# the version and we choose the release moment ourselves; at zero the countdown goes away and the card stays.
+release_at: ""
+
+# The page's language comes first in the HTML; a phone set to another language here gets its own (the app opens the
+# English address for everyone).
+text:
+  en:
+    title: "A big update is coming"
+    body: "Zombies, a longer campaign, 20 guns and 52 languages. It's a free update, out as soon as Apple approves it."
+    tip: "Turn on automatic app updates on your iPhone to get it right away."
+    countdown: "Out in"
+  ar:
+    title: "تحديث كبير في الطريق"
+    body: "زومبي، وحملة أطول، و20 سلاحًا، و52 لغة. تحديث مجاني يصدر فور موافقة Apple عليه."
+    tip: "فعّل التحديثات التلقائية للتطبيقات على iPhone لتحصل عليه فورًا."
+    countdown: "يصدر خلال"
+  th:
+    title: "อัปเดตครั้งใหญ่กำลังจะมา"
+    body: "ซอมบี้ แคมเปญที่ยาวขึ้น ปืน 20 กระบอก และ 52 ภาษา เป็นอัปเดตฟรี ออกทันทีที่ Apple อนุมัติ"
+    tip: "เปิดการอัปเดตแอปอัตโนมัติบน iPhone เพื่อรับทันที"
+    countdown: "ออกในอีก"
+  es:
+    title: "Se acerca una gran actualización"
+    body: "Zombis, una campaña más larga, 20 armas y 52 idiomas. Es una actualización gratuita y saldrá en cuanto Apple la apruebe."
+    tip: "Activa las actualizaciones automáticas de apps en tu iPhone para recibirla enseguida."
+    countdown: "Sale en"
+  ja:
+    title: "大型アップデート、まもなく登場"
+    body: "ゾンビ、さらに長くなったキャンペーン、20種類の銃、52言語に対応。Appleの承認が下り次第、無料アップデートとして配信します。"
+    tip: "iPhoneでアプリの自動アップデートをオンにしておくと、すぐに届きます。"
+    countdown: "配信まで"
+  pt-BR:
+    title: "Uma grande atualização está chegando"
+    body: "Zumbis, uma campanha mais longa, 20 armas e 52 idiomas. É uma atualização gratuita e sai assim que a Apple aprovar."
+    tip: "Ative as atualizações automáticas de apps no iPhone para receber na hora."
+    countdown: "Sai em"
+  tr:
+    title: "Büyük bir güncelleme geliyor"
+    body: "Zombiler, daha uzun bir macera, 20 silah ve 52 dil. Ücretsiz güncelleme, Apple onayladığı anda yayında."
+    tip: "Hemen almak için iPhone'unda otomatik uygulama güncellemelerini aç."
+    countdown: "Kalan süre"
+  fr:
+    title: "Une grande mise à jour arrive"
+    body: "Des zombies, une campagne plus longue, 20 armes et 52 langues. La mise à jour est gratuite et sortira dès qu'Apple l'aura approuvée."
+    tip: "Activez les mises à jour automatiques des apps sur votre iPhone pour la recevoir aussitôt."
+    countdown: "Sortie dans"
+  de:
+    title: "Ein großes Update kommt"
+    body: "Zombies, eine längere Kampagne, 20 Waffen und 52 Sprachen. Das Update ist kostenlos und erscheint, sobald Apple es freigibt."
+    tip: "Schalte auf deinem iPhone automatische App-Updates ein, dann bekommst du es sofort."
+    countdown: "Erscheint in"
+  ru:
+    title: "Скоро большое обновление"
+    body: "Зомби, более длинная кампания, 20 видов оружия и 52 языка. Обновление бесплатное и выйдет, как только его одобрит Apple."
+    tip: "Включите на iPhone автоматическое обновление приложений, чтобы получить его сразу."
+    countdown: "Выйдет через"
+  vi:
+    title: "Sắp có bản cập nhật lớn"
+    body: "Zombie, chiến dịch dài hơn, 20 khẩu súng và 52 ngôn ngữ. Cập nhật miễn phí, ra mắt ngay khi Apple phê duyệt."
+    tip: "Bật cập nhật ứng dụng tự động trên iPhone để nhận ngay."
+    countdown: "Ra mắt sau"
+  he:
+    title: "עדכון גדול בדרך"
+    body: "זומבים, מסע ארוך יותר, 20 כלי נשק ו-52 שפות. עדכון חינמי שייצא ברגע ש-Apple תאשר אותו."
+    tip: "הפעילו עדכונים אוטומטיים של יישומים ב-iPhone כדי לקבל אותו מיד."
+    countdown: "יוצא בעוד"
+  el:
+    title: "Έρχεται μεγάλη ενημέρωση"
+    body: "Ζόμπι, μεγαλύτερη εκστρατεία, 20 όπλα και 52 γλώσσες. Δωρεάν ενημέρωση, μόλις την εγκρίνει η Apple."
+    tip: "Ενεργοποιήστε τις αυτόματες ενημερώσεις εφαρμογών στο iPhone για να τη λάβετε αμέσως."
+    countdown: "Κυκλοφορεί σε"
+  ko:
+    title: "대규모 업데이트가 곧 나옵니다"
+    body: "좀비, 더 길어진 캠페인, 20종의 총, 52개 언어. Apple 승인이 나는 대로 무료 업데이트로 출시됩니다."
+    tip: "iPhone에서 앱 자동 업데이트를 켜 두면 바로 받을 수 있습니다."
+    countdown: "출시까지"
+  zh-Hans:
+    title: "大型更新即将推出"
+    body: "僵尸、更长的战役、20 把枪和 52 种语言。免费更新，Apple 批准后立即推出。"
+    tip: "在 iPhone 上打开 App 自动更新，即可第一时间获得。"
+    countdown: "距离推出"
+  zh-Hant:
+    title: "大型更新即將推出"
+    body: "殭屍、更長的戰役、20 把槍和 52 種語言。免費更新，Apple 核准後立即推出。"
+    tip: "在 iPhone 上開啟 App 自動更新，即可第一時間取得。"
+    countdown: "距離推出"

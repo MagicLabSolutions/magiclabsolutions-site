@@ -5,6 +5,7 @@ permalink: /roomraid/privacy-policy/
 description: "How Room Raid AR uses the camera, game progress, purchases, app events and support messages, and how to manage your privacy."
 effective_date: December 22, 2026
 lang-ref: roomraid-privacy-policy
+game_update: true
 ---
 
 Room Raid AR, which is called AR Laser Tag on your iPhone, is made by Hoffmann Tech LTDA ("Magic Lab Solutions", "we"). You can play without a game account. We show no ads in the game. This policy covers version 2.2, including optional purchases, app analytics and how we measure ads for the game that you may see elsewhere.

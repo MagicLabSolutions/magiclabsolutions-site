@@ -5,6 +5,7 @@ permalink: /roomraid/terms-of-use/
 description: "Terms for Room Raid AR, including safe play, optional purchases, Pro subscriptions, cancellation and restoring purchases."
 effective_date: December 22, 2026
 lang-ref: roomraid-terms-of-use
+game_update: true
 ---
 
 These terms are between you and Hoffmann Tech LTDA ("Magic Lab Solutions", "we"), the maker of Room Raid AR, which is called AR Laser Tag on your iPhone. By using the app you accept them. Apple's [standard licence agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies.
