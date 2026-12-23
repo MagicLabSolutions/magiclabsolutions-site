@@ -3,7 +3,7 @@ layout: legal
 title: "Room Raid AR Privacy Policy"
 permalink: /roomraid/privacy-policy/
 description: "How Room Raid AR uses the camera, game progress, purchases, app events and support messages, and how to manage your privacy."
-effective_date: December 22, 2026
+effective_date: December 24, 2026
 lang-ref: roomraid-privacy-policy
 game_update: true
 ---
@@ -72,9 +72,29 @@ If you are under 18, a parent or guardian must read and accept the [terms of use
 
 ### Deletion and your rights
 
-Deleting the app removes its local game save and settings. It doesn't cancel a subscription or erase your iCloud copy, Game Center records, saved clips, support records, purchase history or analytics held by services.
+Deleting the app removes its local game save and settings. It doesn't cancel a subscription or erase your iCloud copy, Game Center records, saved clips, online player, support records, purchase history or analytics held by services.
 
 Depending on where you live, laws such as the GDPR and LGPD may give you rights to access, correct or delete your data. Contact us in Support or by email to make a request. Include enough information to help us find the relevant records, such as the date of a support conversation or the item and date of a purchase. Never send a password or payment card number.
+
+### Online play
+
+Online play is optional. The first time you open **With a Friend → Play online**, the game creates a player on our game server, which runs on Google Cloud in the United States. It doesn't ask for your email address, your phone number or a password.
+
+**What the server keeps.**
+
+- A player ID, the date it was created and a player name, which is "Player" and four characters until you change it.
+- A country, if you add one.
+- Your friends and friend requests.
+- Your rating, your medals and the results of your matches, with your score every five seconds.
+- A copy of your progress, if you tap **Sync progress** in your online profile. It includes your coins, rank, guns, cosmetics and play statistics. To count coins, it also holds Apple's vendor identifier for each phone that earned or spent them.
+
+**What other players see.** Anyone who plays online can open your profile. It shows your player name, player ID, country, rating, medals and last 20 matches. The rankings show your name, country and score or rating. Other players can also race against your score from a past match. Choose a player name you are happy to show to strangers.
+
+**During a match,** your phone sends its movement and direction, your shots and your other controls to the server. The people you play with can see your player name, and your teammates also see where you are in the arena. The server doesn't store your movements. Your phone doesn't send it your camera picture, a scan of your room or the people it detects.
+
+**Who handles it.** Our team can see online players and their results, and can suspend a player. Google Cloud also logs each request to the server, including your IP address, the game's build and your system version. These logs are deleted after 30 days.
+
+**Deleting your online player.** It stays on the server until you ask us to delete it. Deleting the app doesn't delete it. The key that signs your phone in is kept in the keychain and may survive app deletion. To have your online player and its data deleted, write to us in Support or by email and include your player ID, which is under **Play online → Friends**. Never send a private link code. Backup copies can remain for about a week after we delete it.
 
 ### Changes
 

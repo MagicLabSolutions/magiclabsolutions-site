@@ -3,7 +3,7 @@ layout: legal
 title: "Room Raid AR Terms of Use"
 permalink: /roomraid/terms-of-use/
 description: "Terms for Room Raid AR, including safe play, optional purchases, Pro subscriptions, cancellation and restoring purchases."
-effective_date: December 22, 2026
+effective_date: December 24, 2026
 lang-ref: roomraid-terms-of-use
 game_update: true
 ---
@@ -12,7 +12,7 @@ These terms are between you and Hoffmann Tech LTDA ("Magic Lab Solutions", "we")
 
 ### What Room Raid AR is
 
-Room Raid AR is free to play with optional in-app purchases. The game uses your camera to add virtual drones, tanks and zombies to your room. You can play alone or with nearby friends. In solo play, only virtual enemies are targets.
+Room Raid AR is free to play with optional in-app purchases. The game uses your camera to add virtual drones, tanks and zombies to your room. You can play alone, with nearby friends or online. In solo play, only virtual enemies are targets.
 
 ### Play safely
 

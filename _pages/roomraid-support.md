@@ -3,7 +3,7 @@ layout: legal
 title: "Room Raid AR Support"
 permalink: /roomraid/support/
 description: "Answers about Room Raid AR: the floor isn't found, playing with a friend, which iPhones work, deleting your data, and how to reach us."
-effective_date: December 22, 2026
+effective_date: December 24, 2026
 lang-ref: roomraid-support
 game_update: true
 ---
@@ -26,7 +26,7 @@ Play together in a clear, private indoor space with everyone’s consent. Each p
 
 ### Do I need Wi-Fi or an internet connection?
 
-You can play solo offline. For nearby games, keep Wi-Fi and Bluetooth on. Purchases, restoring purchases, support chat, Game Center and iCloud sync need an internet connection.
+You can play solo offline. For nearby games, keep Wi-Fi and Bluetooth on. Online play, purchases, restoring purchases, support chat, Game Center and iCloud sync need an internet connection.
 
 ### Where are the purchases in version 2.2?
 
@@ -54,6 +54,7 @@ Some information can remain after you delete the app.
 - **Clips.** Remove saved videos in Photos.
 - **The support chat.** Open the chat's ⋯ menu and choose Delete conversation. This deletes your messages and files from the chat, for you and for us. Three things can remain: a note our team made of a problem you reported, which may quote you or include your files; the details of your phone; and the codes the chat uses. To have those deleted too, ask us in the chat before you delete it. If you have already deleted the chat or the app, write to [contact@magiclabsolutions.com](mailto:contact@magiclabsolutions.com?subject=Room%20Raid%20AR) and tell us when you wrote and what about.
 - **iCloud.** If you are signed in to iCloud, the game keeps a copy of your progress in your own iCloud, so that it comes back if you install the game again. It stays there after you delete the app. We can't see it.
+- **Online play.** If you have opened Play online, your online player stays on our game server. To have it and its data deleted, ask us in Support or by email and include your player ID, which is under Play online → Friends.
 - **Game Center.** If you use Game Center, Apple has the scores and achievements the game sent it.
 
 The [privacy policy](/roomraid/privacy-policy/) explains all of this in full.
