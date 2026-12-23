@@ -1,0 +1,82 @@
+// The "update coming" card (_includes/game-update.html): the game's graphite and lime.
+.game-update {
+  clear: both; // the site's sections float
+  padding: 24px 20px;
+
+  // Pages pull their panel up over the title; under the card it would cover it.
+  + .single .single-post {
+    margin-top: 0;
+  }
+}
+
+.game-update__card {
+  display: flex;
+  gap: 20px;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+  border-radius: 20px;
+  background: linear-gradient(#1a1e23, #23282e);
+  border: 1px solid rgba(195, 245, 60, 0.35);
+  text-align: start;
+
+  @media (max-width: 480px) {
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px;
+  }
+
+  h2 {
+    display: block;
+    margin: 4px 0 8px;
+    color: #fff;
+    font-size: 24px;
+    line-height: 1.25;
+  }
+
+  p {
+    margin: 0;
+    color: #c9cdd3;
+    font-size: 16px;
+    line-height: 1.55;
+  }
+}
+
+.game-update__icon {
+  flex: none;
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+}
+
+.game-update__card .game-update__name {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+
+  span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-inline-end: 8px;
+    border-radius: 50%;
+    background: #c3f53c;
+  }
+}
+
+.game-update__card .game-update__tip {
+  margin-top: 8px;
+  color: #a4abb4;
+  font-size: 14px;
+}
+
+.game-update__card .game-update__countdown {
+  margin-top: 14px;
+
+  strong {
+    margin-inline-start: 6px;
+    color: #c3f53c;
+    font-size: 22px;
+    font-variant-numeric: tabular-nums;
+  }
+}

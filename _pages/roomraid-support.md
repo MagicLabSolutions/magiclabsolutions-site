@@ -5,6 +5,7 @@ permalink: /roomraid/support/
 description: "Answers about Room Raid AR: the floor isn't found, playing with a friend, which iPhones work, deleting your data, and how to reach us."
 effective_date: December 22, 2026
 lang-ref: roomraid-support
+game_update: true
 ---
 
 Room Raid AR is called AR Laser Tag on your iPhone.
