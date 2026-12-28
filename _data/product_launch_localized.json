@@ -354924,5 +354924,995 @@
         }
       ]
     }
+  },
+  "casecraft": {
+    "en-US": {
+      "palette": [
+        "#0B1F26",
+        "#F7F8F3",
+        "#F4C46A"
+      ],
+      "demo": "sudoku",
+      "hero": {
+        "image": {
+          "src": "/images/products/casecraft/iphone/native-1.webp",
+          "width": 840,
+          "height": 1825
+        },
+        "frame": {
+          "dimensions": [
+            1470,
+            3000
+          ],
+          "screen": [
+            75,
+            66,
+            1320,
+            2868
+          ],
+          "src": "/images/products/hardware/iphone.webp",
+          "width": 1470,
+          "height": 3000
+        },
+        "kind": "iphone",
+        "ratio": 0.49,
+        "source_sha256": "086ed249399f816aba72d3bdaad88725c535c54ea6e16e35299587950ce62e1d"
+      },
+      "hero_cutout": null,
+      "features": [
+        {
+          "title": "A murder\nin every case.",
+          "description": "1,020 logic puzzles in fifteen worlds,\nfrom London 1964 to the Moon.",
+          "label": "Fifteen worlds",
+          "device": {
+            "image": {
+              "src": "/images/products/casecraft/iphone/native-1.webp",
+              "width": 840,
+              "height": 1825
+            },
+            "frame": {
+              "dimensions": [
+                1470,
+                3000
+              ],
+              "screen": [
+                75,
+                66,
+                1320,
+                2868
+              ],
+              "src": "/images/products/hardware/iphone.webp",
+              "width": 1470,
+              "height": 3000
+            },
+            "kind": "iphone",
+            "ratio": 0.49,
+            "source_sha256": "086ed249399f816aba72d3bdaad88725c535c54ea6e16e35299587950ce62e1d"
+          },
+          "cutout": null
+        },
+        {
+          "title": "Place everyone.\nName the killer.",
+          "description": "Murder Sudoku: read the clues,\nfill the floor plan, accuse.",
+          "label": "Murder Sudoku",
+          "device": {
+            "image": {
+              "src": "/images/products/casecraft/iphone/native-2.webp",
+              "width": 840,
+              "height": 1825
+            },
+            "frame": {
+              "dimensions": [
+                1470,
+                3000
+              ],
+              "screen": [
+                75,
+                66,
+                1320,
+                2868
+              ],
+              "src": "/images/products/hardware/iphone.webp",
+              "width": 1470,
+              "height": 3000
+            },
+            "kind": "iphone",
+            "ratio": 0.49,
+            "source_sha256": "a63eca79e3c0346aa4444824a095a7885c383601c73db6d868a5160f94f5d033"
+          },
+          "cutout": null
+        },
+        {
+          "title": "Fifteen worlds\nto investigate.",
+          "description": "Paris, Tokyo, Venice and more,\neach with its own cast and city.",
+          "label": "Cities and eras",
+          "device": {
+            "image": {
+              "src": "/images/products/casecraft/iphone/native-3.webp",
+              "width": 840,
+              "height": 1825
+            },
+            "frame": {
+              "dimensions": [
+                1470,
+                3000
+              ],
+              "screen": [
+                75,
+                66,
+                1320,
+                2868
+              ],
+              "src": "/images/products/hardware/iphone.webp",
+              "width": 1470,
+              "height": 3000
+            },
+            "kind": "iphone",
+            "ratio": 0.49,
+            "source_sha256": "0271fbc4585d2b431a715395aaeefd39af0fe9be1d589ca617a25ba0a47fdd47"
+          },
+          "cutout": null
+        },
+        {
+          "title": "Catch the one\nwho is lying.",
+          "description": "Alibi Check: weigh every statement\nuntil only the truth fits.",
+          "label": "Alibi Check",
+          "device": {
+            "image": {
+              "src": "/images/products/casecraft/iphone/native-4.webp",
+              "width": 840,
+              "height": 1825
+            },
+            "frame": {
+              "dimensions": [
+                1470,
+                3000
+              ],
+              "screen": [
+                75,
+                66,
+                1320,
+                2868
+              ],
+              "src": "/images/products/hardware/iphone.webp",
+              "width": 1470,
+              "height": 3000
+            },
+            "kind": "iphone",
+            "ratio": 0.49,
+            "source_sha256": "50ae7a8f545a73b36f58c64ef2b45f91412c9ad67b835366be870085ea45e233"
+          },
+          "cutout": null
+        },
+        {
+          "title": "Rebuild\nthe night.",
+          "description": "Evidence Timeline: put the events\nin order and the gap appears.",
+          "label": "Evidence Timeline",
+          "device": {
+            "image": {
+              "src": "/images/products/casecraft/iphone/native-5.webp",
+              "width": 840,
+              "height": 1825
+            },
+            "frame": {
+              "dimensions": [
+                1470,
+                3000
+              ],
+              "screen": [
+                75,
+                66,
+                1320,
+                2868
+              ],
+              "src": "/images/products/hardware/iphone.webp",
+              "width": 1470,
+              "height": 3000
+            },
+            "kind": "iphone",
+            "ratio": 0.49,
+            "source_sha256": "664b8028e48b2eea0ebe3c8a565890c8792739fa72877f5859f5602b2ac6d48e"
+          },
+          "cutout": null
+        },
+        {
+          "title": "Crack the note\nthey left.",
+          "description": "Coded notes and crosswords,\nwritten for every world.",
+          "label": "Coded notes",
+          "device": {
+            "image": {
+              "src": "/images/products/casecraft/iphone/native-6.webp",
+              "width": 840,
+              "height": 1825
+            },
+            "frame": {
+              "dimensions": [
+                1470,
+                3000
+              ],
+              "screen": [
+                75,
+                66,
+                1320,
+                2868
+              ],
+              "src": "/images/products/hardware/iphone.webp",
+              "width": 1470,
+              "height": 3000
+            },
+            "kind": "iphone",
+            "ratio": 0.49,
+            "source_sha256": "e2fabe386f41b89ed84d316fd8d56f2db5c5476e435225851fa297f46a0c90d6"
+          },
+          "cutout": null
+        }
+      ],
+      "props": [
+        {
+          "src": "/images/products/casecraft/prop-1.webp",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "src": "/images/products/casecraft/prop-2.webp",
+          "width": 600,
+          "height": 600
+        }
+      ],
+      "fleet": [
+        {
+          "label": "iPhone",
+          "device": {
+            "image": {
+              "src": "/images/products/casecraft/iphone/native-2.webp",
+              "width": 840,
+              "height": 1825
+            },
+            "frame": {
+              "dimensions": [
+                1470,
+                3000
+              ],
+              "screen": [
+                75,
+                66,
+                1320,
+                2868
+              ],
+              "src": "/images/products/hardware/iphone.webp",
+              "width": 1470,
+              "height": 3000
+            },
+            "kind": "iphone",
+            "ratio": 0.49,
+            "source_sha256": "a63eca79e3c0346aa4444824a095a7885c383601c73db6d868a5160f94f5d033"
+          }
+        },
+        {
+          "label": "iPad",
+          "device": {
+            "image": {
+              "src": "/images/products/casecraft/ipad/native-1.webp",
+              "width": 1100,
+              "height": 1467
+            },
+            "frame": {
+              "dimensions": [
+                2300,
+                3000
+              ],
+              "screen": [
+                118,
+                124,
+                2064,
+                2752
+              ],
+              "src": "/images/products/hardware/ipad.webp",
+              "width": 2300,
+              "height": 3000
+            },
+            "kind": "ipad",
+            "ratio": 0.7666666666666667,
+            "source_sha256": "a3d6c517bc39cc0654f6836442a7eccfaf1a8e4dd5e622164601248079664ef8"
+          }
+        }
+      ],
+      "platforms": [
+        "iPhone",
+        "iPad",
+        "Mac",
+        "Apple TV"
+      ],
+      "legacy_details": null,
+      "locale": "en-US",
+      "localized_copy": {
+        "headline": "A murder in every case.",
+        "description": "Detective logic puzzles across fifteen illustrated worlds. Place every suspect, catch the liar, rebuild the night. London 1964 is free."
+      },
+      "direction": "ltr",
+      "capture_locale": "en-US",
+      "platform_galleries": [
+        {
+          "label": "iPad",
+          "kind": "ipad",
+          "items": [
+            {
+              "label": "Fifteen worlds",
+              "title": "A murder\nin every case.",
+              "description": "1,020 logic puzzles in fifteen worlds,\nfrom London 1964 to the Moon.",
+              "device": {
+                "image": {
+                  "src": "/images/products/casecraft/ipad/native-1.webp",
+                  "width": 1100,
+                  "height": 1467
+                },
+                "frame": {
+                  "dimensions": [
+                    2300,
+                    3000
+                  ],
+                  "screen": [
+                    118,
+                    124,
+                    2064,
+                    2752
+                  ],
+                  "src": "/images/products/hardware/ipad.webp",
+                  "width": 2300,
+                  "height": 3000
+                },
+                "kind": "ipad",
+                "ratio": 0.7666666666666667,
+                "source_sha256": "a3d6c517bc39cc0654f6836442a7eccfaf1a8e4dd5e622164601248079664ef8"
+              }
+            },
+            {
+              "label": "Murder Sudoku",
+              "title": "Place everyone.\nName the killer.",
+              "description": "Murder Sudoku: read the clues,\nfill the floor plan, accuse.",
+              "device": {
+                "image": {
+                  "src": "/images/products/casecraft/ipad/native-2.webp",
+                  "width": 1100,
+                  "height": 1467
+                },
+                "frame": {
+                  "dimensions": [
+                    2300,
+                    3000
+                  ],
+                  "screen": [
+                    118,
+                    124,
+                    2064,
+                    2752
+                  ],
+                  "src": "/images/products/hardware/ipad.webp",
+                  "width": 2300,
+                  "height": 3000
+                },
+                "kind": "ipad",
+                "ratio": 0.7666666666666667,
+                "source_sha256": "2b30a1e3634f768ec3771a8919c8ceb295307368961446ab3912c03d0c20f0d1"
+              }
+            },
+            {
+              "label": "Cities and eras",
+              "title": "Fifteen worlds\nto investigate.",
+              "description": "Paris, Tokyo, Venice and more,\neach with its own cast and city.",
+              "device": {
+                "image": {
+                  "src": "/images/products/casecraft/ipad/native-3.webp",
+                  "width": 1100,
+                  "height": 1467
+                },
+                "frame": {
+                  "dimensions": [
+                    2300,
+                    3000
+                  ],
+                  "screen": [
+                    118,
+                    124,
+                    2064,
+                    2752
+                  ],
+                  "src": "/images/products/hardware/ipad.webp",
+                  "width": 2300,
+                  "height": 3000
+                },
+                "kind": "ipad",
+                "ratio": 0.7666666666666667,
+                "source_sha256": "353fb31f0bf01384fe5949e01e65cdd2eedf0176ba3788f5ba4fb0069a4d09dc"
+              }
+            },
+            {
+              "label": "Alibi Check",
+              "title": "Catch the one\nwho is lying.",
+              "description": "Alibi Check: weigh every statement\nuntil only the truth fits.",
+              "device": {
+                "image": {
+                  "src": "/images/products/casecraft/ipad/native-4.webp",
+                  "width": 1100,
+                  "height": 1467
+                },
+                "frame": {
+                  "dimensions": [
+                    2300,
+                    3000
+                  ],
+                  "screen": [
+                    118,
+                    124,
+                    2064,
+                    2752
+                  ],
+                  "src": "/images/products/hardware/ipad.webp",
+                  "width": 2300,
+                  "height": 3000
+                },
+                "kind": "ipad",
+                "ratio": 0.7666666666666667,
+                "source_sha256": "5dad7f5aaf5346faa01be1f16b8c6732f27aadb0b40c1b15146a16d01b3235e3"
+              }
+            },
+            {
+              "label": "Evidence Timeline",
+              "title": "Rebuild\nthe night.",
+              "description": "Evidence Timeline: put the events\nin order and the gap appears.",
+              "device": {
+                "image": {
+                  "src": "/images/products/casecraft/ipad/native-5.webp",
+                  "width": 1100,
+                  "height": 1467
+                },
+                "frame": {
+                  "dimensions": [
+                    2300,
+                    3000
+                  ],
+                  "screen": [
+                    118,
+                    124,
+                    2064,
+                    2752
+                  ],
+                  "src": "/images/products/hardware/ipad.webp",
+                  "width": 2300,
+                  "height": 3000
+                },
+                "kind": "ipad",
+                "ratio": 0.7666666666666667,
+                "source_sha256": "40714da36d2a5f73b1a7f1e30e6a8400d71df2037bb2612cfdcaa39acd3f7cb8"
+              }
+            },
+            {
+              "label": "Coded notes",
+              "title": "Crack the note\nthey left.",
+              "description": "Coded notes and crosswords,\nwritten for every world.",
+              "device": {
+                "image": {
+                  "src": "/images/products/casecraft/ipad/native-6.webp",
+                  "width": 1100,
+                  "height": 1467
+                },
+                "frame": {
+                  "dimensions": [
+                    2300,
+                    3000
+                  ],
+                  "screen": [
+                    118,
+                    124,
+                    2064,
+                    2752
+                  ],
+                  "src": "/images/products/hardware/ipad.webp",
+                  "width": 2300,
+                  "height": 3000
+                },
+                "kind": "ipad",
+                "ratio": 0.7666666666666667,
+                "source_sha256": "a3e12afedcce13c9b6fc4f26317c02427a2ec25974b93ecb17b9746e7811590c"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "pt-BR": {
+      "palette": [
+        "#0B1F26",
+        "#F7F8F3",
+        "#F4C46A"
+      ],
+      "demo": "sudoku",
+      "hero": {
+        "image": {
+          "src": "/images/products-localized/casecraft/pt-BR/iphone/native-1.webp",
+          "width": 840,
+          "height": 1825
+        },
+        "frame": {
+          "dimensions": [
+            1470,
+            3000
+          ],
+          "screen": [
+            75,
+            66,
+            1320,
+            2868
+          ],
+          "src": "/images/products/hardware/iphone.webp",
+          "width": 1470,
+          "height": 3000
+        },
+        "kind": "iphone",
+        "ratio": 0.49,
+        "source_sha256": "71084327b4a77ec12a7497745f9a7d84edfa7a0841936cd04ee3524c17ee4de7"
+      },
+      "hero_cutout": null,
+      "features": [
+        {
+          "title": "Um crime\nem cada caso.",
+          "description": "1.020 enigmas em quinze mundos,\nde Londres 1964 até a Lua.",
+          "label": "Quinze mundos",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/casecraft/pt-BR/iphone/native-1.webp",
+              "width": 840,
+              "height": 1825
+            },
+            "frame": {
+              "dimensions": [
+                1470,
+                3000
+              ],
+              "screen": [
+                75,
+                66,
+                1320,
+                2868
+              ],
+              "src": "/images/products/hardware/iphone.webp",
+              "width": 1470,
+              "height": 3000
+            },
+            "kind": "iphone",
+            "ratio": 0.49,
+            "source_sha256": "71084327b4a77ec12a7497745f9a7d84edfa7a0841936cd04ee3524c17ee4de7"
+          },
+          "cutout": null
+        },
+        {
+          "title": "Posicione todos.\nAcuse o culpado.",
+          "description": "Sudoku do Assassino: leia as pistas,\npreencha a planta e acuse.",
+          "label": "Murder Sudoku",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/casecraft/pt-BR/iphone/native-2.webp",
+              "width": 840,
+              "height": 1825
+            },
+            "frame": {
+              "dimensions": [
+                1470,
+                3000
+              ],
+              "screen": [
+                75,
+                66,
+                1320,
+                2868
+              ],
+              "src": "/images/products/hardware/iphone.webp",
+              "width": 1470,
+              "height": 3000
+            },
+            "kind": "iphone",
+            "ratio": 0.49,
+            "source_sha256": "cdb8b3a5863ab49acc9008680e482f1704396940fdbae486fee02cabd1e6dc09"
+          },
+          "cutout": null
+        },
+        {
+          "title": "Quinze mundos\npara investigar.",
+          "description": "Paris, Tóquio, Veneza e mais,\ncada um com seu elenco e cidade.",
+          "label": "Cidades e épocas",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/casecraft/pt-BR/iphone/native-3.webp",
+              "width": 840,
+              "height": 1825
+            },
+            "frame": {
+              "dimensions": [
+                1470,
+                3000
+              ],
+              "screen": [
+                75,
+                66,
+                1320,
+                2868
+              ],
+              "src": "/images/products/hardware/iphone.webp",
+              "width": 1470,
+              "height": 3000
+            },
+            "kind": "iphone",
+            "ratio": 0.49,
+            "source_sha256": "7fae844526620f707810f3dc22a1277ed631a976f75708206e98f4718991bf77"
+          },
+          "cutout": null
+        },
+        {
+          "title": "Descubra quem\nestá mentindo.",
+          "description": "Álibis: pese cada depoimento\naté só a verdade se encaixar.",
+          "label": "Álibis",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/casecraft/pt-BR/iphone/native-4.webp",
+              "width": 840,
+              "height": 1825
+            },
+            "frame": {
+              "dimensions": [
+                1470,
+                3000
+              ],
+              "screen": [
+                75,
+                66,
+                1320,
+                2868
+              ],
+              "src": "/images/products/hardware/iphone.webp",
+              "width": 1470,
+              "height": 3000
+            },
+            "kind": "iphone",
+            "ratio": 0.49,
+            "source_sha256": "dc121243f16367253e31d06a3dacf552bd67cefd09997e5edfd539bb924eb7ee"
+          },
+          "cutout": null
+        },
+        {
+          "title": "Refaça\na noite.",
+          "description": "Linha do tempo: ordene os eventos\ne a lacuna aparece.",
+          "label": "Linha do tempo",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/casecraft/pt-BR/iphone/native-5.webp",
+              "width": 840,
+              "height": 1825
+            },
+            "frame": {
+              "dimensions": [
+                1470,
+                3000
+              ],
+              "screen": [
+                75,
+                66,
+                1320,
+                2868
+              ],
+              "src": "/images/products/hardware/iphone.webp",
+              "width": 1470,
+              "height": 3000
+            },
+            "kind": "iphone",
+            "ratio": 0.49,
+            "source_sha256": "76b448354872a30174056ea23a29fe785ca0845f22874892547ed1227e3206dd"
+          },
+          "cutout": null
+        },
+        {
+          "title": "Decifre\no bilhete.",
+          "description": "Bilhetes cifrados e palavras cruzadas\nem cada mundo.",
+          "label": "Bilhetes cifrados",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/casecraft/pt-BR/iphone/native-6.webp",
+              "width": 840,
+              "height": 1825
+            },
+            "frame": {
+              "dimensions": [
+                1470,
+                3000
+              ],
+              "screen": [
+                75,
+                66,
+                1320,
+                2868
+              ],
+              "src": "/images/products/hardware/iphone.webp",
+              "width": 1470,
+              "height": 3000
+            },
+            "kind": "iphone",
+            "ratio": 0.49,
+            "source_sha256": "b8736c4351bbf3666323fe2e2996f5635f81830ae6694abd9b4e29d8a4604018"
+          },
+          "cutout": null
+        }
+      ],
+      "props": [
+        {
+          "src": "/images/products/casecraft/prop-1.webp",
+          "width": 600,
+          "height": 600
+        },
+        {
+          "src": "/images/products/casecraft/prop-2.webp",
+          "width": 600,
+          "height": 600
+        }
+      ],
+      "fleet": [
+        {
+          "label": "iPhone",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/casecraft/pt-BR/iphone/native-2.webp",
+              "width": 840,
+              "height": 1825
+            },
+            "frame": {
+              "dimensions": [
+                1470,
+                3000
+              ],
+              "screen": [
+                75,
+                66,
+                1320,
+                2868
+              ],
+              "src": "/images/products/hardware/iphone.webp",
+              "width": 1470,
+              "height": 3000
+            },
+            "kind": "iphone",
+            "ratio": 0.49,
+            "source_sha256": "cdb8b3a5863ab49acc9008680e482f1704396940fdbae486fee02cabd1e6dc09"
+          }
+        },
+        {
+          "label": "iPad",
+          "device": {
+            "image": {
+              "src": "/images/products-localized/casecraft/pt-BR/ipad/native-1.webp",
+              "width": 1100,
+              "height": 1467
+            },
+            "frame": {
+              "dimensions": [
+                2300,
+                3000
+              ],
+              "screen": [
+                118,
+                124,
+                2064,
+                2752
+              ],
+              "src": "/images/products/hardware/ipad.webp",
+              "width": 2300,
+              "height": 3000
+            },
+            "kind": "ipad",
+            "ratio": 0.7666666666666667,
+            "source_sha256": "0272476880f1f6c4cf17ff7e607e925d335f0d5ef1954c6ddb5ee84cb8ca7a8b"
+          }
+        }
+      ],
+      "platforms": [
+        "iPhone",
+        "iPad",
+        "Mac",
+        "Apple TV"
+      ],
+      "legacy_details": null,
+      "locale": "pt-BR",
+      "localized_copy": {
+        "headline": "Um crime em cada caso.",
+        "description": "Enigmas de lógica de detetive em quinze mundos ilustrados. Posicione os suspeitos, descubra quem mente, refaça a noite. Londres 1964 é grátis."
+      },
+      "direction": "ltr",
+      "capture_locale": "pt-BR",
+      "platform_galleries": [
+        {
+          "label": "iPad",
+          "kind": "ipad",
+          "items": [
+            {
+              "label": "Quinze mundos",
+              "title": "Um crime\nem cada caso.",
+              "description": "1.020 enigmas em quinze mundos,\nde Londres 1964 até a Lua.",
+              "device": {
+                "image": {
+                  "src": "/images/products-localized/casecraft/pt-BR/ipad/native-1.webp",
+                  "width": 1100,
+                  "height": 1467
+                },
+                "frame": {
+                  "dimensions": [
+                    2300,
+                    3000
+                  ],
+                  "screen": [
+                    118,
+                    124,
+                    2064,
+                    2752
+                  ],
+                  "src": "/images/products/hardware/ipad.webp",
+                  "width": 2300,
+                  "height": 3000
+                },
+                "kind": "ipad",
+                "ratio": 0.7666666666666667,
+                "source_sha256": "0272476880f1f6c4cf17ff7e607e925d335f0d5ef1954c6ddb5ee84cb8ca7a8b"
+              }
+            },
+            {
+              "label": "Murder Sudoku",
+              "title": "Posicione todos.\nAcuse o culpado.",
+              "description": "Sudoku do Assassino: leia as pistas,\npreencha a planta e acuse.",
+              "device": {
+                "image": {
+                  "src": "/images/products-localized/casecraft/pt-BR/ipad/native-2.webp",
+                  "width": 1100,
+                  "height": 1467
+                },
+                "frame": {
+                  "dimensions": [
+                    2300,
+                    3000
+                  ],
+                  "screen": [
+                    118,
+                    124,
+                    2064,
+                    2752
+                  ],
+                  "src": "/images/products/hardware/ipad.webp",
+                  "width": 2300,
+                  "height": 3000
+                },
+                "kind": "ipad",
+                "ratio": 0.7666666666666667,
+                "source_sha256": "3a99a30f109814803220999412fc8c698dcc98fea89280078aac46b048c41296"
+              }
+            },
+            {
+              "label": "Cidades e épocas",
+              "title": "Quinze mundos\npara investigar.",
+              "description": "Paris, Tóquio, Veneza e mais,\ncada um com seu elenco e cidade.",
+              "device": {
+                "image": {
+                  "src": "/images/products-localized/casecraft/pt-BR/ipad/native-3.webp",
+                  "width": 1100,
+                  "height": 1467
+                },
+                "frame": {
+                  "dimensions": [
+                    2300,
+                    3000
+                  ],
+                  "screen": [
+                    118,
+                    124,
+                    2064,
+                    2752
+                  ],
+                  "src": "/images/products/hardware/ipad.webp",
+                  "width": 2300,
+                  "height": 3000
+                },
+                "kind": "ipad",
+                "ratio": 0.7666666666666667,
+                "source_sha256": "ac0818bc12a2acd4a18288306e6811ab13a40d73b74ab5403ab5424f120a9ccd"
+              }
+            },
+            {
+              "label": "Álibis",
+              "title": "Descubra quem\nestá mentindo.",
+              "description": "Álibis: pese cada depoimento\naté só a verdade se encaixar.",
+              "device": {
+                "image": {
+                  "src": "/images/products-localized/casecraft/pt-BR/ipad/native-4.webp",
+                  "width": 1100,
+                  "height": 1467
+                },
+                "frame": {
+                  "dimensions": [
+                    2300,
+                    3000
+                  ],
+                  "screen": [
+                    118,
+                    124,
+                    2064,
+                    2752
+                  ],
+                  "src": "/images/products/hardware/ipad.webp",
+                  "width": 2300,
+                  "height": 3000
+                },
+                "kind": "ipad",
+                "ratio": 0.7666666666666667,
+                "source_sha256": "66a2b0f03eb22f77f81da37910f853bceb818ee562b1adc96091d3aa0f0890db"
+              }
+            },
+            {
+              "label": "Linha do tempo",
+              "title": "Refaça\na noite.",
+              "description": "Linha do tempo: ordene os eventos\ne a lacuna aparece.",
+              "device": {
+                "image": {
+                  "src": "/images/products-localized/casecraft/pt-BR/ipad/native-5.webp",
+                  "width": 1100,
+                  "height": 1467
+                },
+                "frame": {
+                  "dimensions": [
+                    2300,
+                    3000
+                  ],
+                  "screen": [
+                    118,
+                    124,
+                    2064,
+                    2752
+                  ],
+                  "src": "/images/products/hardware/ipad.webp",
+                  "width": 2300,
+                  "height": 3000
+                },
+                "kind": "ipad",
+                "ratio": 0.7666666666666667,
+                "source_sha256": "d1a988712704001ae64bd20a75d240296f9e383832cefe3b65bc8ea5ba07b843"
+              }
+            },
+            {
+              "label": "Bilhetes cifrados",
+              "title": "Decifre\no bilhete.",
+              "description": "Bilhetes cifrados e palavras cruzadas\nem cada mundo.",
+              "device": {
+                "image": {
+                  "src": "/images/products-localized/casecraft/pt-BR/ipad/native-6.webp",
+                  "width": 1100,
+                  "height": 1467
+                },
+                "frame": {
+                  "dimensions": [
+                    2300,
+                    3000
+                  ],
+                  "screen": [
+                    118,
+                    124,
+                    2064,
+                    2752
+                  ],
+                  "src": "/images/products/hardware/ipad.webp",
+                  "width": 2300,
+                  "height": 3000
+                },
+                "kind": "ipad",
+                "ratio": 0.7666666666666667,
+                "source_sha256": "da81ec2715eca83f13425976b549fdeaa1b8bb1c1a80b568cc4aef7f696ff0f9"
+              }
+            }
+          ]
+        }
+      ]
+    }
   }
 }
