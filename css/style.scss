@@ -143,6 +143,7 @@ $grid-spacing: {{ site.data.settings.post_settings.grid_spacing }}px;
 
 @import "_includes/_listing";
 @import "_includes/_hero";
+@import "_includes/_game-update";
 
 
 
@@ -745,7 +746,7 @@ $grid-spacing: {{ site.data.settings.post_settings.grid_spacing }}px;
   position: absolute;
   top: 16px;
   right: 16px;
-  color: #FFFFFF;
+  color: #101216; // the accents are pale: white on them is hard to read
   font-size: 11px;
   font-weight: 700;
   text-transform: uppercase;
@@ -759,7 +760,7 @@ $grid-spacing: {{ site.data.settings.post_settings.grid_spacing }}px;
   position: relative;
   background: $background-alt-color;
   border-radius: 20px;
-  padding: 40px 28px;
+  padding: 60px 28px 40px; // the badge sits above the icon
   text-align: center;
   border: 1px solid $border-color;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
@@ -936,39 +937,6 @@ $grid-spacing: {{ site.data.settings.post_settings.grid_spacing }}px;
 
   h2 {
     display: none;
-  }
-}
-
-// About page
-.about-photo {
-  text-align: center;
-  margin-bottom: 30px;
-
-  img {
-    border-radius: 16px;
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
-  }
-}
-
-.about-socials {
-  display: flex;
-  gap: 12px;
-  justify-content: center;
-  margin-top: 20px;
-
-  a {
-    display: inline-block;
-    padding: 10px 20px;
-    background: $accent-color;
-    color: #FFFFFF;
-    border-radius: 980px;
-    font-size: 15px;
-    font-weight: 500;
-
-    &:hover {
-      background: darken($accent-color, 8%);
-      color: #FFFFFF;
-    }
   }
 }
 

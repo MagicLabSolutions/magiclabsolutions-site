@@ -110,9 +110,9 @@ lang-ref: pauta-support
 
 <header class="masthead">
     <div class="masthead__inner">
-        <a class="masthead__name" href="{{ prefix }}/apps/pauta/"><img src="/images/pauta/app-icon.png" width="34" height="34" alt="">Pauta</a>
+        <span class="masthead__name"><img src="/images/pauta/app-icon.png" width="34" height="34" alt="">Pauta</span>
         <span class="masthead__rule">{{ s.masthead | default: "One headline a day. The rest is a footnote." }}</span>
-        <a class="masthead__back" href="{{ prefix }}/apps/pauta/">{{ s.back | default: "← About Pauta" }}</a>
+        <a class="masthead__back" href="{{ prefix }}/apps/">← {{ t.nav.apps | default: "Apps" }}</a>
     </div>
 </header>
 

@@ -1,6 +1,6 @@
 site: Magic Lab Solutions
 
-url: https://magiclabsolutions.com
+url: https://www.magiclabsolutions.com
 baseurl:
 
 collections:
@@ -71,6 +71,7 @@ exclude_from_localization:
   - battle/
   - invite/
   - giftly/share/
+  - giftly/redeem/
   - sundust-privacy-policy.html
   - apps/brainfold/screenshots
   - apps/zuzu/screenshots

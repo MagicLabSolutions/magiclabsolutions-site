@@ -1,0 +1,174 @@
+{% comment %}
+  Giftly gift guides (Açaí card 189). The hub sets no `guide`; a guide page sets `guide: <slug>`.
+  Copy: _data/giftly_guides/<lang>.json (all eight site languages). Store links carry the campaign
+  token `giftly-holiday-2026` (App Store `ct`, Google Play `utm_campaign`), so App Store Connect
+  and the Play Console show the installs these pages bring. The App Store needs the team's
+  provider token (`pt`) as well: set `app_store_provider_token` in _data/giftly_guides_links.json
+  (App Store Connect → Analytics → Acquisition → Campaigns → Generate link shows it).
+{% endcomment %}
+{% assign copy_lang = 'en' %}{% if site.data.giftly_guides[site.active_lang] %}{% assign copy_lang = site.active_lang %}{% endif %}
+{% assign data = site.data.giftly_guides[copy_lang] %}
+{% assign ui = data.ui %}
+{% assign links = site.data.giftly_guides_links %}
+{% assign slug = page.guide %}
+{% if slug %}{% assign g = data.guides[slug] %}{% assign title = g.title %}{% assign description = g.description %}{% else %}{% assign title = ui.hub_title %}{% assign description = ui.hub_description %}{% endif %}
+{% assign self_prefix = '' %}{% if copy_lang != 'en' %}{% assign self_prefix = copy_lang | prepend: '/' %}{% endif %}
+{% capture app_store_url %}https://apps.apple.com/app/apple-store/id6802913010?{% if links.app_store_provider_token != '' %}pt={{ links.app_store_provider_token }}&amp;{% endif %}ct={{ links.campaign }}&amp;mt=8{% endcapture %}
+{% capture play_url %}https://play.google.com/store/apps/details?id=com.magiclabsolutions.giftly&amp;referrer=utm_source%3Dmagiclabsolutions.com%26utm_medium%3Dgift-guide%26utm_campaign%3D{{ links.campaign }}{% endcapture %}
+<!DOCTYPE html>
+<html lang="{{ copy_lang }}">
+<head>
+    {% include gtag.html %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <meta name="description" content="{{ description | escape }}">
+    <meta name="theme-color" content="#F7F4ED">
+    <link rel="icon" href="/images/favicon.png" type="image/png">
+    <link rel="canonical" {% static_href %}href="{{ site.url }}{{ self_prefix }}{{ page.url }}"{% endstatic_href %}>
+    {% for lang in site.languages %}{% if site.data.giftly_guides[lang] %}{% assign lp = '' %}{% if lang != site.default_lang %}{% assign lp = lang | prepend: '/' %}{% endif %}<link rel="alternate" hreflang="{{ lang }}" {% static_href %}href="{{ site.url }}{{ lp }}{{ page.url }}"{% endstatic_href %}>
+    {% endif %}{% endfor %}<link rel="alternate" hreflang="x-default" {% static_href %}href="{{ site.url }}{{ page.url }}"{% endstatic_href %}>
+    <meta property="og:type" content="{% if slug %}article{% else %}website{% endif %}">
+    <meta property="og:site_name" content="Magic Lab Solutions">
+    <meta property="og:title" content="{{ title | escape }}">
+    <meta property="og:description" content="{{ description | escape }}">
+    <meta property="og:url" content="{{ site.url }}{{ self_prefix }}{{ page.url }}">
+    <meta property="og:image" content="{{ site.url }}/images/giftly/guides/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="{{ ui.image_alt | escape }}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ title | escape }}">
+    <meta name="twitter:description" content="{{ description | escape }}">
+    <meta name="twitter:image" content="{{ site.url }}/images/giftly/guides/share.jpg">
+    <meta name="twitter:image:alt" content="{{ ui.image_alt | escape }}">
+    {% if slug %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":{{ g.heading | jsonify }},"description":{{ g.description | jsonify }},"inLanguage":{{ copy_lang | jsonify }},"datePublished":"2026-12-09","dateModified":"2026-12-09","image":"{{ site.url }}/images/giftly/guides/hero.jpg","author":{"@type":"Organization","name":"Magic Lab Solutions","url":"{{ site.url }}/"},"publisher":{"@type":"Organization","name":"Magic Lab Solutions","logo":{"@type":"ImageObject","url":"{{ site.url }}/images/favicon.png"}},"mainEntityOfPage":"{{ site.url }}{{ self_prefix }}{{ page.url }}"}</script>{% endif %}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --paper: #F7F4ED; --surface: #FFFDF8; --ink: #26231C; --muted: #8A8577; --line: #E7E1D2;
+            --evergreen: #1E6B58; --evergreen-deep: #14513F; --green-tint: #E4EFEA; --marigold: #E2A63D;
+            --display: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+            --body: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+        }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { -webkit-text-size-adjust: 100%; }
+        body { font-family: var(--body); background: var(--paper); color: var(--ink); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+        .wrap { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 24px; }
+        h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.12; letter-spacing: -0.02em; }
+        a { color: var(--evergreen); }
+        a:focus-visible { outline: 3px solid var(--marigold); outline-offset: 3px; border-radius: 6px; }
+        .topbar { background: var(--surface); border-bottom: 1px solid var(--line); }
+        .topbar__inner { display: flex; align-items: center; gap: 10px; height: 62px; max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+        .topbar__brand { display: flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 700; font-size: 18px; text-decoration: none; color: var(--ink); }
+        .topbar__brand img { width: 30px; height: 30px; border-radius: 8px; }
+        .topbar__back { margin-left: auto; font-size: 14.5px; font-weight: 500; text-decoration: none; color: var(--muted); }
+        .topbar__back:hover { color: var(--ink); }
+        .head { padding: 52px 0 26px; }
+        .kicker { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--evergreen); margin-bottom: 10px; }
+        .head h1 { font-size: clamp(32px, 5.4vw, 46px); margin-bottom: 14px; }
+        .head p { color: #555044; font-size: 18px; }
+        .hero { margin: 8px 0 34px; border-radius: 22px; overflow: hidden; border: 1px solid var(--line); aspect-ratio: 16 / 9; background: var(--green-tint); }
+        .hero img { display: block; width: 100%; height: 100%; object-fit: cover; }
+        .body h2 { font-size: 25px; margin: 34px 0 10px; }
+        .body p { font-size: 17px; color: #3B372E; margin-bottom: 12px; }
+        .body ul { padding-left: 22px; margin: 4px 0 12px; }
+        .body li { font-size: 16.5px; color: #3B372E; margin-bottom: 6px; }
+        .body li::marker { color: var(--marigold); }
+        .cta { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 26px; margin: 42px 0 10px; display: grid; gap: 12px; }
+        .cta__head { display: flex; align-items: center; gap: 14px; }
+        .cta__head img { width: 56px; height: 56px; border-radius: 13px; }
+        .cta h2 { font-size: 22px; }
+        .cta p { color: #555044; font-size: 15.5px; }
+        .cta__buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+        .btn { display: inline-flex; align-items: center; padding: 12px 20px; border-radius: 999px; font-size: 15px; font-weight: 600; text-decoration: none; transition: background .16s ease; }
+        .btn--solid { background: var(--evergreen); color: #FFFDF8; }
+        .btn--solid:hover { background: var(--evergreen-deep); }
+        .btn--outline { border: 1.5px solid var(--evergreen); color: var(--evergreen); }
+        .btn--outline:hover { background: var(--green-tint); }
+        .cards { display: grid; gap: 14px; margin: 10px 0 20px; }
+        @media (min-width: 640px) { .cards { grid-template-columns: 1fr 1fr; } }
+        .card { display: block; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 22px; text-decoration: none; color: var(--ink); transition: border-color .16s ease, transform .16s ease; }
+        .card:hover { border-color: #CFC4A8; transform: translateY(-2px); }
+        .card h3 { font-size: 19px; margin-bottom: 8px; }
+        .card p { font-size: 15px; color: #555044; margin-bottom: 10px; }
+        .card span { font-size: 14.5px; font-weight: 600; color: var(--evergreen); }
+        .more h2 { font-size: 22px; margin: 40px 0 6px; }
+        .foot { padding: 34px 0 46px; border-top: 1px solid var(--line); margin-top: 40px; }
+        .foot__inner { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; font-size: 14px; color: var(--muted); max-width: 760px; margin: 0 auto; padding: 0 24px; }
+        .foot a { color: var(--muted); text-decoration: none; }
+        .foot a:hover { color: var(--ink); text-decoration: underline; }
+        .foot__spacer { margin-left: auto; }
+        @media (prefers-reduced-motion: reduce) { .card, .btn { transition: none; } .card:hover { transform: none; } }
+    </style>
+</head>
+<body>
+<header class="topbar">
+    <div class="topbar__inner">
+        <a class="topbar__brand" href="/apps/giftly/"><img src="/images/giftly/app_icon.png" alt="">Giftly</a>
+        <a class="topbar__back" href="{% if slug %}/giftly/gift-guides/{% else %}/apps/giftly/{% endif %}">{% if slug %}← {{ ui.all_guides }}{% else %}{{ ui.back }}{% endif %}</a>
+    </div>
+</header>
+<main class="wrap">
+{% if slug %}
+    <article>
+        <div class="head">
+            <p class="kicker">{{ ui.hub_heading }} · {{ ui.updated }}</p>
+            <h1>{{ g.heading }}</h1>
+            <p>{{ g.lede }}</p>
+        </div>
+        <div class="hero"><img src="/images/giftly/guides/hero.jpg" width="1600" height="900" alt="{{ ui.image_alt | escape }}"></div>
+        <div class="body">
+        {% for s in g.sections %}
+            <h2>{{ s.heading }}</h2>
+            {% for p in s.paragraphs %}<p>{{ p }}</p>
+            {% endfor %}{% if s.items %}<ul>{% for i in s.items %}<li>{{ i }}</li>{% endfor %}</ul>{% endif %}
+        {% endfor %}
+        </div>
+    </article>
+{% else %}
+    <div class="head">
+        <h1>{{ ui.hub_heading }}</h1>
+        <p>{{ ui.hub_lede }}</p>
+    </div>
+    <div class="hero"><img src="/images/giftly/guides/hero.jpg" width="1600" height="900" alt="{{ ui.image_alt | escape }}"></div>
+    <div class="cards">
+    {% for entry in data.guides %}
+        <a class="card" href="/giftly/gift-guides/{{ entry[0] }}/"><h3>{{ entry[1].heading }}</h3><p>{{ entry[1].card }}</p><span>{{ ui.read }} →</span></a>
+    {% endfor %}
+    </div>
+{% endif %}
+    <aside class="cta">
+        <div class="cta__head"><img src="/images/giftly/app_icon.png" alt="" width="56" height="56"><h2>{{ ui.cta_title }}</h2></div>
+        <p>{{ ui.cta_body }}</p>
+        <div class="cta__buttons">
+            <a class="btn btn--solid" href="{{ app_store_url }}">{{ ui.cta_app_store }}</a>
+            <a class="btn btn--outline" href="{{ play_url }}">{{ ui.cta_google_play }}</a>
+        </div>
+    </aside>
+{% if slug %}
+    <section class="more">
+        <h2>{{ ui.more_guides }}</h2>
+        <div class="cards">
+        {% for entry in data.guides %}{% if entry[0] != slug %}
+            <a class="card" href="/giftly/gift-guides/{{ entry[0] }}/"><h3>{{ entry[1].heading }}</h3><p>{{ entry[1].card }}</p><span>{{ ui.read }} →</span></a>
+        {% endif %}{% endfor %}
+        </div>
+    </section>
+{% endif %}
+</main>
+<footer class="foot">
+    <div class="foot__inner">
+        <span>&copy; {{ site.time | date: "%Y" }} Magic Lab Solutions</span>
+        <span class="foot__spacer"></span>
+        <a href="/apps/giftly/">Giftly</a>
+        <a href="/giftly/support/">Support</a>
+        <a href="/giftly/privacy-policy/">{{ site.data.translations[site.active_lang].footer.privacy_policy | default: "Privacy Policy" }}</a>
+        <a href="/terms-of-use/">{{ site.data.translations[site.active_lang].footer.terms_of_use | default: "Terms of Use" }}</a>
+    </div>
+</footer>
+</body>
+</html>

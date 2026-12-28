@@ -11,6 +11,7 @@ lang-ref: giftly-page
 {% endcomment %}
 {% assign released = true %}
 {% assign app_store_url = "https://apps.apple.com/app/id6802913010" %}
+{% assign play_store_url = "https://play.google.com/store/apps/details?id=com.magiclabsolutions.giftly" %}
 <!DOCTYPE html>
 <html lang="{{ site.active_lang }}">
 <head>
@@ -18,7 +19,7 @@ lang-ref: giftly-page
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ s.title | default: "Giftly — Never Forget a Birthday" }}</title>
-    <meta name="description" content="{{ s.description | default: "Giftly keeps the people you love, the dates that matter, and the gift ideas worth remembering. Reminders that arrive in time to shop, and around 890 curated suggestions matched to tastes, age, and sizes — on iPhone, iPad, and Mac, synced privately through iCloud." }}">
+    <meta name="description" content="{{ s.description | default: "Giftly keeps the people you love, the dates that matter, and the gift ideas worth remembering. Reminders that arrive in time to shop, and around 890 curated suggestions matched to tastes, age, and sizes — on iPhone, iPad, Mac, and Android, with no account." }}">
     <meta name="theme-color" content="#F7F4ED">
     <link rel="icon" href="/images/favicon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -213,18 +214,19 @@ lang-ref: giftly-page
     <section class="hero">
         <div class="wrap hero__grid">
             <div>
-                <span class="hero__kicker">{{ s.hero_kicker | default: "iPhone · iPad · Mac" }}</span>
+                <span class="hero__kicker">{{ s.hero_kicker | default: "iPhone · iPad · Mac · Android" }}</span>
                 <h1>{{ s.hero_heading_1 | default: "Never arrive" }}<br><em>{{ s.hero_heading_2 | default: "empty-handed" }}</em></h1>
                 <p class="hero__lede">{{ s.hero_lede | default: "Giftly keeps the people you love, the dates that matter, and the gift ideas worth remembering — and reminds you while there is still time to do something about it." }}</p>
                 <div class="hero__actions">
                     {% if released %}
                     <a class="btn btn--solid" href="{{ app_store_url }}" target="_blank" rel="noopener">{{ s.cta_download | default: "Download on the App Store" }}</a>
+                    <a class="btn btn--solid" href="{{ play_store_url }}" target="_blank" rel="noopener">{{ s.cta_play | default: "Get it on Google Play" }}</a>
                     {% else %}
                     <span class="btn btn--soon">{{ s.cta_soon | default: "Coming soon to the App Store" }}</span>
                     {% endif %}
                     <a class="btn btn--ghost" href="#experience">{{ s.cta_learn | default: "See what it does" }}</a>
                 </div>
-                <p class="hero__platforms">{{ s.hero_platforms | default: "Free · No ads · No account · Synced through iCloud" }}</p>
+                <p class="hero__platforms">{{ s.hero_platforms | default: "Free · No ads · No account · iCloud sync on Apple devices" }}</p>
             </div>
             <div class="hero__art">
                 <a href="{{ giftly_campaign.gallery[0].output | relative_url }}" target="_blank" rel="noopener" aria-label="View Giftly’s product image in English"><img src="{{ giftly_campaign.gallery[0].output | relative_url }}" alt="{{ giftly_campaign.gallery[0].alt | escape }}" lang="en" loading="eager" fetchpriority="high" width="{{ giftly_campaign.gallery[0].width }}" height="{{ giftly_campaign.gallery[0].height }}"></a>
@@ -280,8 +282,8 @@ lang-ref: giftly-page
                     <div class="card__glyph">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 .5-8.98A6 6 0 0 0 6.3 9.4 4.5 4.5 0 0 0 7 19z"/></svg>
                     </div>
-                    <h3>{{ s.f6_title | default: "On all your devices" }}</h3>
-                    <p>{{ s.f6_body | default: "iPhone, iPad, and Mac stay in step through your own iCloud account. Nothing passes through our servers." }}</p>
+                    <h3>{{ s.f6_title | default: "iPhone, iPad, Mac or Android" }}</h3>
+                    <p>{{ s.f6_body | default: "On iPhone, iPad, and Mac, your own iCloud account keeps everything in step. On Android, your list stays on your phone. Either way, nobody on your list passes through our servers." }}</p>
                 </div>
             </div>
         </div>
@@ -347,8 +349,8 @@ lang-ref: giftly-page
                     <span>{{ s.p2_body | default: "No analytics on your contacts" }}</span>
                 </div>
                 <div class="privacy__item reveal">
-                    <strong>{{ s.p3_title | default: "Your iCloud" }}</strong>
-                    <span>{{ s.p3_body | default: "Synced in your private database" }}</span>
+                    <strong>{{ s.p3_title | default: "Your devices" }}</strong>
+                    <span>{{ s.p3_body | default: "Your own iCloud on Apple, on-device on Android" }}</span>
                 </div>
                 <div class="privacy__item reveal">
                     <strong>{{ s.p4_title | default: "34 languages" }}</strong>
@@ -364,6 +366,7 @@ lang-ref: giftly-page
             <p>{{ s.closer_body | default: "Add them once. Giftly takes it from there." }}</p>
             {% if released %}
             <a class="btn btn--solid" href="{{ app_store_url }}" target="_blank" rel="noopener">{{ s.cta_download | default: "Download on the App Store" }}</a>
+            <a class="btn btn--solid" href="{{ play_store_url }}" target="_blank" rel="noopener">{{ s.cta_play | default: "Get it on Google Play" }}</a>
             {% else %}
             <span class="btn btn--soon">{{ s.cta_soon | default: "Coming soon to the App Store" }}</span>
             {% endif %}

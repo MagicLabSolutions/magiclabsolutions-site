@@ -4,6 +4,7 @@ subtitle: We'd love to hear from you.
 description: Get in touch with Magic Lab Solutions for questions, feedback, or collaboration.
 permalink: /contact/
 lang-ref: contact_page
+game_update: true
 ---
 
 {% assign t = site.data.translations[site.active_lang] %}

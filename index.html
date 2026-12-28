@@ -19,14 +19,10 @@ lang-ref: home
   <div class="hero-lab" id="hero-lab" data-product="toctoc">
     <span class="hero-spark spark-one" aria-hidden="true">✳&#xFE0E;</span><span class="hero-spark spark-two" aria-hidden="true">✦</span>
     <div class="hero-stage">
-      <div class="stage-label"><span><span class="status-dot"></span> {{ h.spotlight }}</span><span data-stage-number>01 / 04</span></div>
+      <div class="stage-label"><span><span class="status-dot"></span> {{ h.spotlight }}</span><span data-stage-number>01 / 03</span></div>
       <div class="stage-panel" id="preview-toctoc" role="tabpanel" aria-labelledby="tab-toctoc">
         <div class="hero-monitor"><img src="{{ '/images/toctoc/' | append: site.active_lang | append: '/mac-knock.jpg' | relative_url }}" alt="{{ t.projects.project-toctoc.subtitle }}" width="1600" height="1000" fetchpriority="high"></div>
-        <div class="stage-caption"><img src="{{ '/images/home/toctoc.webp' | relative_url }}" width="58" height="58" alt=""><div><strong>Toc Toc</strong><p>{{ t.projects.project-toctoc.subtitle }}</p></div><a href="{{ '/apps/toctoc/' | relative_url }}" aria-label="{{ t.app_card.learn_more }} — Toc Toc">↗</a></div><span class="stage-tag">{{ h.soon }} · Mac + iPhone</span>
-      </div>
-      <div class="stage-panel" id="preview-pauta" role="tabpanel" aria-labelledby="tab-pauta" hidden>
-        <div class="hero-monitor"><img src="{{ '/images/portfolio/pauta/screen-2.webp' | relative_url }}" width="1440" height="1080" loading="lazy" alt="Pauta — {{ t.projects.project-pauta.subtitle }}"></div>
-        <div class="stage-caption"><img src="{{ '/images/home/pauta.webp' | relative_url }}" width="58" height="58" alt=""><div><strong>Pauta</strong><p>{{ t.projects.project-pauta.subtitle }}</p></div><a href="{{ '/apps/pauta/' | relative_url }}" aria-label="{{ t.app_card.learn_more }} — Pauta">↗</a></div><span class="stage-tag">{{ h.soon }} · iPhone, iPad + Mac</span>
+        <div class="stage-caption"><img src="{{ '/images/home/toctoc.webp' | relative_url }}" width="58" height="58" alt=""><div><strong>Toc Toc</strong><p>{{ t.projects.project-toctoc.subtitle }}</p></div><a href="{{ '/apps/toctoc/' | relative_url }}" aria-label="{{ t.app_card.learn_more }} — Toc Toc">↗</a></div><span class="stage-tag">Mac + iPhone</span>
       </div>
       <div class="stage-panel" id="preview-sundust" role="tabpanel" aria-labelledby="tab-sundust" hidden>
         <div class="space-preview"><img src="{{ '/images/sundust/preview-poster.jpg' | relative_url }}" width="1200" height="675" loading="lazy" alt="Sundust — {{ t.projects.project-sundust.subtitle }}"></div>
@@ -39,7 +35,6 @@ lang-ref: home
     </div>
     <div class="product-tabs" role="tablist" aria-label="{{ h.spotlight }}">
       <button id="tab-toctoc" role="tab" aria-selected="true" aria-controls="preview-toctoc" data-preview="toctoc"><img src="{{ '/images/home/toctoc.webp' | relative_url }}" width="34" height="34" alt=""><span>Toc Toc</span></button>
-      <button id="tab-pauta" role="tab" aria-selected="false" aria-controls="preview-pauta" data-preview="pauta" tabindex="-1"><img src="{{ '/images/home/pauta.webp' | relative_url }}" width="34" height="34" alt=""><span>Pauta</span></button>
       <button id="tab-sundust" role="tab" aria-selected="false" aria-controls="preview-sundust" data-preview="sundust" tabindex="-1"><img src="{{ '/images/home/sundust.webp' | relative_url }}" width="34" height="34" alt=""><span>Sundust</span></button>
       <button id="tab-poof" role="tab" aria-selected="false" aria-controls="preview-poof" data-preview="poof" tabindex="-1"><img src="{{ '/images/home/poof.webp' | relative_url }}" width="34" height="34" alt=""><span>Poof</span></button>
     </div>
@@ -66,10 +61,11 @@ lang-ref: home
     </div>
   </div>
 </section>
+{% assign toctoc = site.data.portfolio | where: 'slug', 'toctoc' | first %}
 <section class="lab-play lab-wrap" id="play" aria-labelledby="play-title">
   <div class="section-heading" data-reveal><div><p class="lab-kicker">01 / {{ h.try }}</p><h2 id="play-title">{{ h.play_title }}</h2></div><p>{{ h.play_intro }}</p></div>
   <div class="demo-layout" data-reveal>
-    <div class="demo-copy"><img src="{{ '/images/home/toctoc.webp' | relative_url }}" width="70" height="70" loading="lazy" alt="Toc Toc"><span class="lab-pill">{{ h.soon }} · Mac + iPhone</span><h3>{{ h.demo_title }}</h3><p>{{ h.demo_intro }}</p><ol class="demo-steps"><li class="is-active" data-step="0"><span>01</span>{{ h.step_focus }}</li><li data-step="1"><span>02</span>{{ h.step_knock }}</li><li data-step="2"><span>03</span>{{ h.step_join }}</li></ol><a class="lab-text-link" href="{{ '/apps/toctoc/' | relative_url }}">{{ t.app_card.learn_more }} — Toc Toc ↗</a></div>
+    <div class="demo-copy"><img src="{{ '/images/home/toctoc.webp' | relative_url }}" width="70" height="70" loading="lazy" alt="Toc Toc"><span class="lab-pill">{{ ui.status[toctoc.status] }} · Mac + iPhone</span><h3>{{ h.demo_title }}</h3><p>{{ h.demo_intro }}</p><ol class="demo-steps"><li class="is-active" data-step="0"><span>01</span>{{ h.step_focus }}</li><li data-step="1"><span>02</span>{{ h.step_knock }}</li><li data-step="2"><span>03</span>{{ h.step_join }}</li></ol><a class="lab-text-link" href="{{ '/apps/toctoc/' | relative_url }}">{{ t.app_card.learn_more }} — Toc Toc ↗</a></div>
     <div class="demo-interactive">
       <div class="demo-window" id="demo-window"><div class="window-bar"><span class="window-dots" aria-hidden="true">● ● ●</span><span>{{ h.demo_workspace }}</span><span>09:59</span></div>
         <div class="demo-desktop"><div class="focus-paper"><span class="lab-kicker">{{ h.paper_today }}</span><strong>{{ h.focus_title }}</strong><div class="skeleton-line"></div><div class="skeleton-line short"></div><div class="focus-task">✓ {{ h.paper_item }}</div><div class="focus-task">○ {{ h.paper_task }}</div><div class="focus-cursor" aria-hidden="true"></div></div><span class="desktop-note">{{ h.focus_note }}</span></div>
@@ -89,7 +85,7 @@ lang-ref: home
     {% assign catalog = site.data.portfolio | sort: 'name' %}
     {% assign ui = site.data.portfolio_ui[site.active_lang] | default: site.data.portfolio_ui.en %}
     {% for app in catalog %}{% assign info = app.copy[site.active_lang] | default: app.copy.en %}
-    <a class="product-card" href="{{ '/apps/' | append: app.slug | append: '/' | relative_url }}" data-category="{{ app.category }}" data-status="{{ app.status }}" data-soon="{% if app.status == 'development' or app.status == 'beta' or app.status == 'concept' %}true{% else %}false{% endif %}" data-search="{{ app.name | append: ' ' | append: info.description | escape }}" style="--product-color:{{ app.color }}"><img class="catalog-icon" src="{{ app.icon | relative_url }}" width="72" height="72" loading="lazy" alt=""><div class="product-card-copy"><span class="product-category">{{ ui.status[app.status] }} · {% if app.category == 'games' %}{{ t.nav.games }}{% else %}{{ t.nav.apps }}{% endif %}</span><h3>{{ app.name }}</h3><p>{{ info.headline }}</p></div><span class="product-arrow" aria-hidden="true">↗</span></a>
+    <a class="product-card" href="{% if app.site_url %}{{ app.site_url[site.active_lang] | default: app.site_url.en }}{% else %}{{ '/apps/' | append: app.slug | append: '/' | relative_url }}{% endif %}" data-category="{{ app.category }}" data-status="{{ app.status }}" data-soon="{% if app.status == 'development' or app.status == 'beta' or app.status == 'concept' %}true{% else %}false{% endif %}" data-search="{{ app.name | append: ' ' | append: info.description | escape }}" style="--product-color:{{ app.color }}"><img class="catalog-icon" src="{{ app.icon | relative_url }}" width="72" height="72" loading="lazy" alt=""><div class="product-card-copy"><span class="product-category">{{ ui.status[app.status] }} · {% if app.category == 'games' %}{{ t.nav.games }}{% else %}{{ t.nav.apps }}{% endif %}</span><h3>{{ app.name }}</h3><p>{{ info.headline }}</p></div><span class="product-arrow" aria-hidden="true">↗</span></a>
     {% endfor %}
   </div><p id="catalog-status" class="sr-only" role="status" data-label="{{ h.collection }}"></p>
 </section>
@@ -97,5 +93,5 @@ lang-ref: home
   <div class="section-heading" data-reveal><div><p class="lab-kicker">03 / {{ t.nav.games }}</p><h2 id="games-title">{{ h.worlds_title }}</h2></div><p>{{ h.worlds_intro }}</p></div>
   <div class="worlds-grid"><a class="world-card world-space" href="{{ '/apps/sundust/' | relative_url }}" data-reveal><div class="world-image"><img src="{{ '/images/sundust/preview-poster.jpg' | relative_url }}" width="1200" height="675" loading="lazy" alt="Sundust — {{ t.projects.project-sundust.subtitle }}"></div><div class="world-copy"><span class="lab-kicker">SUNDUST</span><h3>{{ t.projects.project-sundust.subtitle }}</h3><span>{{ t.app_card.learn_more }} ↗</span></div></a><a class="world-card world-paper" href="{{ '/apps/tumtum/' | relative_url }}" data-reveal><div class="world-image"><img src="{{ shots[1].ipad[0].path | relative_url }}" width="640" height="853" loading="lazy" alt="{{ shots[1].alt | escape }}"></div><div class="world-copy"><span class="lab-kicker">TUMTUM · {{ site.data.tumtum_page[site.active_lang].soon }}</span><h3>{{ h.tumtum }}</h3><span>{{ t.app_card.learn_more }} ↗</span></div></a></div>
 </section>
-<section class="lab-studio lab-wrap" id="studio" aria-labelledby="studio-title" data-reveal><div class="studio-photo"><img src="{{ '/images/home/founders.webp' | relative_url }}" width="800" height="600" loading="lazy" alt="Evandro & Fabio"><span>EVANDRO + FABIO</span></div><div><p class="lab-kicker">04 / {{ h.studio }}</p><h2 id="studio-title">{{ h.studio_title }}</h2><p>{{ h.studio_intro }}</p><a class="lab-text-link" href="{{ '/about/' | relative_url }}">{{ t.home.about_us }} ↗</a></div></section>
+<section class="lab-studio lab-wrap" id="studio" aria-labelledby="studio-title" data-reveal><div class="studio-apps" aria-hidden="true">{% assign studio_apps = site.data.portfolio | where: "status", "released" %}{% for app in studio_apps limit:16 %}<img src="{{ app.icon | relative_url }}" width="96" height="96" loading="lazy" alt=""{% if app.platform == "Mac" %} class="has-margin"{% endif %}>{% endfor %}</div><div><p class="lab-kicker">04 / {{ h.studio }}</p><h2 id="studio-title">{{ h.studio_title }}</h2><p>{{ h.studio_intro }}</p><a class="lab-text-link" href="{{ '/about/' | relative_url }}">{{ t.home.about_us }} ↗</a></div></section>
 <section class="lab-outro lab-wrap" data-reveal><span aria-hidden="true">✳&#xFE0E;</span><h2>{{ h.outro }}</h2><a class="lab-button" href="{{ '/contact/' | relative_url }}">{{ t.home.get_in_touch }} ↗</a></section>

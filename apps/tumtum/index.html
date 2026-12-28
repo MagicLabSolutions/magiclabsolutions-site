@@ -18,12 +18,12 @@ lang-ref: tumtum-page
   <title>TumTum — {{ copy.soon }} · Magic Lab Solutions</title>
   <meta name="description" content="{{ copy.description | escape }}">
   <meta name="theme-color" content="#f6f0e5">
-  <link rel="canonical" {% static_href %}href="https://magiclabsolutions.com{{ prefix }}/apps/tumtum/"{% endstatic_href %}>
+  <link rel="canonical" {% static_href %}href="{{ site.url }}{{ prefix }}/apps/tumtum/"{% endstatic_href %}>
   {% for lang in site.languages %}
   {% assign lang_prefix = '' %}{% if lang != site.default_lang %}{% assign lang_prefix = lang | prepend: '/' %}{% endif %}
-  <link rel="alternate" hreflang="{{ lang }}" {% static_href %}href="https://magiclabsolutions.com{{ lang_prefix }}/apps/tumtum/"{% endstatic_href %}>
+  <link rel="alternate" hreflang="{{ lang }}" {% static_href %}href="{{ site.url }}{{ lang_prefix }}/apps/tumtum/"{% endstatic_href %}>
   {% endfor %}
-  <link rel="alternate" hreflang="x-default" {% static_href %}href="https://magiclabsolutions.com/apps/tumtum/"{% endstatic_href %}>
+  <link rel="alternate" hreflang="x-default" {% static_href %}href="{{ site.url }}/apps/tumtum/"{% endstatic_href %}>
   <link rel="icon" href="/images/portfolio/tumtum/icon.webp" type="image/png">
   <link rel="stylesheet" href="/css/tumtum-coming-soon.css?v={{ site.portfolio_asset_version }}">
   <script src="/js/tumtum-gallery.js?v={{ site.portfolio_asset_version }}" defer></script>
@@ -42,7 +42,7 @@ lang-ref: tumtum-page
       <nav aria-label="{{ copy.languages }}">
         {% for lang in site.languages %}
         {% assign lang_prefix = '' %}{% if lang != site.default_lang %}{% assign lang_prefix = lang | prepend: '/' %}{% endif %}
-        <a lang="{{ lang }}" hreflang="{{ lang }}" {% if lang == site.active_lang %}aria-current="page"{% endif %} {% static_href %}href="https://magiclabsolutions.com{{ lang_prefix }}/apps/tumtum/"{% endstatic_href %}>{{ site.data.language_names[lang] }}</a>
+        <a lang="{{ lang }}" hreflang="{{ lang }}" {% if lang == site.active_lang %}aria-current="page"{% endif %} {% static_href %}href="{{ site.url }}{{ lang_prefix }}/apps/tumtum/"{% endstatic_href %}>{{ site.data.language_names[lang] }}</a>
         {% endfor %}
       </nav>
     </details>
@@ -207,8 +207,8 @@ lang-ref: tumtum-page
     <p><strong>TumTum</strong> <span>· {{ copy.soon }}</span></p>
     <nav aria-label="{{ copy.footer_label }}">
       <a href="mailto:contact@magiclabsolutions.com?subject=TumTum">{{ copy.contact }}</a>
-      <a {% static_href %}href="https://magiclabsolutions.com{{ legal_prefix }}/tumtum/privacy-policy/"{% endstatic_href %}>{{ copy.privacy }}</a>
-      <a {% static_href %}href="https://magiclabsolutions.com{{ legal_prefix }}/tumtum/terms-of-use/"{% endstatic_href %}>{{ copy.terms }}</a>
+      <a {% static_href %}href="{{ site.url }}{{ legal_prefix }}/tumtum/privacy-policy/"{% endstatic_href %}>{{ copy.privacy }}</a>
+      <a {% static_href %}href="{{ site.url }}{{ legal_prefix }}/tumtum/terms-of-use/"{% endstatic_href %}>{{ copy.terms }}</a>
     </nav>
     <small>© {{ site.time | date: '%Y' }} Magic Lab Solutions</small>
   </footer>

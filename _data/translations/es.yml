@@ -34,11 +34,7 @@ projects:
   project-toctoc:
     title: Toc Toc
     subtitle: Toca antes de cada reunión
-    description: "Un minuto antes de cada reunión, Toc Toc toca: en toda la pantalla de tu Mac, con una cuenta atrás y un botón Unirse, y como alarma en tu iPhone, incluso en modo Silencio. Sin cuenta, nada sale de tus dispositivos. Muy pronto para Mac y iPhone."
-  project-pauta:
-    title: Pauta
-    subtitle: Un titular al día
-    description: Un planificador diario para ti y tu familia, con aire de periódico impreso. Captura por voz o por texto, deja que un asistente lo archive en el proyecto correcto y mantén la casa — tareas, compra, deseos — en la misma página. Muy pronto para iPhone, iPad y Mac.
+    description: "Un minuto antes de cada reunión, Toc Toc toca: en toda la pantalla de tu Mac, con una cuenta atrás y un botón Unirse, y como alarma en tu iPhone, incluso en modo Silencio. Sin cuenta, nada sale de tus dispositivos. Disponible para Mac y iPhone."
   project-giftly:
     title: Giftly
     subtitle: Nunca más olvides un cumpleaños
@@ -125,24 +121,13 @@ thanks:
   explore_apps: Explorar nuestras apps
   about_us: Acerca de nosotros
 about:
-  title: Acerca de nosotros
-  subtitle: Dos hermanos creando apps que realmente usan.
+  title: Acerca de Magic Lab
+  subtitle: Un estudio independiente de apps y juegos.
   description: Diseñamos, creamos y mantenemos aplicaciones móviles nativas para iOS y Android que se sienten perfectamente en cualquier dispositivo.
-  content: >
-    <div class="about-photo" style="display: flex; justify-content: center;">
-      <img src="/images/evandro_fabio.jpeg" alt="Evandro y Fabio" style="width: 225px; height: 300px; object-fit: cover;" />
-    </div>
+  content: |
+    Magic Lab crea [apps](/apps/) que dejan espacio para la vida y [juegos](/games/) que despiertan la curiosidad. Son para el trabajo, la familia, el aprendizaje y todo lo demás, y cada proyecto empieza con una pequeña idea. Nos importa mucho que sean útiles, simples y agradables.
 
-    ¡Hola! Somos Evandro y Fabio — dos hermanos de Brasil que crean apps que realmente usamos nosotros mismos. Nos importa mucho que sean útiles, simples y agradables. Si tienes ideas, comentarios o algo no funciona bien, nos encantaría saber de ti.
-
-    <div class="about-socials">
-      <a href="https://www.linkedin.com/in/evandro-harrison-hoffmann" target="_blank">
-        <i class="fab fa-linkedin" aria-hidden="true"></i> Evandro
-      </a>
-      <a href="https://www.linkedin.com/in/fabio-gustavo-hoffmann-03931625" target="_blank">
-        <i class="fab fa-linkedin" aria-hidden="true"></i> Fabio
-      </a>
-    </div>
+    Si tienes ideas, comentarios o algo no funciona bien, nos encantaría [saber de ti](/contact).
 
     ---
 
@@ -552,20 +537,21 @@ lang:
   label: Idioma
 giftly_page:
   title: "Giftly — No olvides ningún cumpleaños"
-  description: "Giftly guarda a las personas que quieres, las fechas que importan y las ideas de regalo que vale la pena recordar. Recordatorios que llegan a tiempo para comprar y unas 890 sugerencias seleccionadas según gustos, edad y tallas — en iPhone, iPad y Mac, sincronizado de forma privada con iCloud."
-  og_description: "Las personas que quieres, las fechas que importan y las ideas de regalo que vale la pena recordar — en iPhone, iPad y Mac."
+  description: "Giftly guarda a las personas que quieres, las fechas que importan y las ideas de regalo que vale la pena recordar. Recordatorios que llegan a tiempo para comprar y unas 890 sugerencias seleccionadas según gustos, edad y tallas — en iPhone, iPad, Mac y Android, sin cuentas."
+  og_description: "Las personas que quieres, las fechas que importan y las ideas de regalo que vale la pena recordar — en iPhone, iPad, Mac y Android."
   nav_features: "Funciones"
   nav_suggestions: "Sugerencias"
   nav_privacy: "Privacidad"
   nav_support: "Soporte"
-  hero_kicker: "iPhone · iPad · Mac"
+  hero_kicker: "iPhone · iPad · Mac · Android"
   hero_heading_1: "Nunca llegues"
   hero_heading_2: "con las manos vacías"
   hero_lede: "Giftly guarda a las personas que quieres, las fechas que importan y las ideas de regalo que vale la pena recordar — y te avisa cuando todavía hay tiempo para hacer algo."
   cta_download: "Descargar en el App Store"
   cta_soon: "Próximamente en el App Store"
+  cta_play: "Disponible en Google Play"
   cta_learn: "Mira lo que hace"
-  hero_platforms: "Gratis · Sin anuncios · Sin cuenta · Sincronizado con iCloud"
+  hero_platforms: "Gratis · Sin anuncios · Sin cuenta · Sincroniza con iCloud en dispositivos Apple"
   icon_alt: "Icono de la app Giftly"
   features_heading: "Lo que siempre se te olvida, resuelto"
   features_sub: "Todo lo que hace Giftly existe para evitar una sola cosa: darte cuenta, tres días tarde, de que se te pasó."
@@ -579,8 +565,8 @@ giftly_page:
   f4_body: "Cien gustos en catorce categorías, además de talla de calzado y de ropa — esos detalles que nunca recuerdas en la tienda."
   f5_title: "Lo que regalaste el año pasado"
   f5_body: "Un breve historial por persona, para que la misma bufanda nunca aparezca dos veces."
-  f6_title: "En todos tus dispositivos"
-  f6_body: "iPhone, iPad y Mac se mantienen al día con tu propia cuenta de iCloud. Nada pasa por nuestros servidores."
+  f6_title: "iPhone, iPad, Mac o Android"
+  f6_body: "En iPhone, iPad y Mac, tu propia cuenta de iCloud lo mantiene todo al día. En Android, tu lista se queda en tu teléfono. Sea como sea, nadie de tu lista pasa por nuestros servidores."
   sugg_heading: "Sugerencias a la medida de cada persona"
   sugg_sub: "Unas 890 ideas seleccionadas — cosas y experiencias — según sus gustos, la relación, las tallas y, sobre todo, la edad. Un niño de siete años y un abuelo reciben listas realmente distintas."
   band_kids: "Niños"
@@ -604,8 +590,8 @@ giftly_page:
   p1_body: "Nada que registrar"
   p2_title: "Sin rastreo"
   p2_body: "Ningún análisis de tus contactos"
-  p3_title: "Tu iCloud"
-  p3_body: "Sincronizado en tu base de datos privada"
+  p3_title: "Tus dispositivos"
+  p3_body: "Tu iCloud en Apple, en el propio dispositivo en Android"
   p4_title: "34 idiomas"
   p4_body: "Incluido el catálogo de regalos"
   closer_heading: "Alguien a quien quieres cumple años pronto"
@@ -615,7 +601,6 @@ pauta_support:
   title: "Soporte de Pauta — Magic Lab Solutions"
   description: "Ayuda con Pauta: capturar por voz, invitar a tu familia, el código de seis letras para niños, planes y restaurar compras, exportar tus datos y cerrar la redacción."
   masthead: "Un titular al día. Lo demás es pie de página."
-  back: "← Sobre Pauta"
   kicker: "Mostrador de atención"
   heading: "Soporte de Pauta"
   subheading: "Las preguntas que más llegan — y una persona de verdad al otro lado del correo."

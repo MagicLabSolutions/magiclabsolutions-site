@@ -25,6 +25,20 @@ with pointer and keyboard. Both changed JavaScript files pass syntax checks. The
 176 product-route checks pass. Reduced-motion behavior was reviewed in source; no OS preference
 was changed for testing. Why Me? remains in development and has no fabricated app captures.
 
+## Catalog changes — 2026-12-28
+
+- CaseCraft is back at Fabio's request, for its 1.0 launch: catalog entry, app page with screens of the build, privacy policy and support.
+
+## Catalog changes — 2026-12-22
+
+- CaseCraft, Murmur and Why Me? were taken off the site at the owner's request, the same way as the three below.
+- Toc Toc's copy no longer says it is coming soon: it is in the App Store (1.2.0, checked 2026-12-22).
+- Pauta, Hortulus and Moonfold were taken off the site at the owner's request: catalog entries, app pages, footer link and
+  Pauta's place in the home page showcase. Their images stay in the repository, and the pages are in Git history.
+- Pauta's privacy policy, terms and support pages stay at `/pauta/…`, because its beta may link to them.
+- Zuzu uses its current "Moon and baby" icon, checked against the App Store (2.8.5). The Zuzu and home link previews were
+  redrawn with it.
+
 ## Availability and imagery
 
 | Product | Status | Real captures | Game illustrations |
@@ -35,16 +49,11 @@ was changed for testing. Why Me? remains in development and has no fabricated ap
 | Poof | unverified | 1 | 0 |
 | Hooray | released | 2 | 0 |
 | Memories | released | 3 | 0 |
-| CaseCraft | development | 0 | 2 |
+| CaseCraft | development | 6 | 2 |
 | Dona Neusa | released | 1 | 0 |
-| Pauta | beta | 3 | 0 |
 | Brainfold | released | 2 | 0 |
 | Starwake | development | 0 | 2 |
-| Murmur | development | 3 | 0 |
 | Zuzu | released | 3 | 0 |
-| Hortulus | development | 0 | 0 |
-| Moonfold | development | 3 | 0 |
-| Why Me? | development | 0 | 0 |
 | TumTum | released | 2 | 0 |
 | Giftly | released | 3 | 0 |
 | Sundust | released | 1 | 0 |
@@ -59,7 +68,7 @@ was changed for testing. Why Me? remains in development and has no fabricated ap
 - Poof: its existing store ID 6816976275 returns no public BR/US listing and the public URL returned 404. The page offers a preview without a download promise. This does not prove that it has never launched in another channel.
 - Why Me?: rechecked after the repository was populated. README, product brief, design tokens and implementation checklist establish a bar-table / who-pays game for iPhone and iPad, still in development. The site now uses the native Tampinha placeholder icon, descriptive copy and a labeled browser-only draw. No native app screenshots exist in the repository yet. Active app changes were preserved.
 - Soooon and Hortulus: no screenshots were present. Native app capture was blocked because the Mac session was locked.
-- CaseCraft and Starwake: current game illustrations are displayed and labeled; gameplay captures remain to be added.
+- Starwake: current game illustrations are displayed and labeled; gameplay captures remain to be added.
 - Native-app icon asset catalogs were preserved. Newly generated icons are website assets, with masters ready for future app integration.
 
 ## Verification
@@ -83,16 +92,10 @@ Search phrases belong in meaningful copy, titles and descriptions. Google does n
 | Poof | limpeza de Mac, Mac cleaner, liberar espaço macOS |
 | Hooray | cartão coletivo online, group greeting cards, cartão aniversário |
 | Memories | vídeo mesversário, baby milestone video, fotos bebê |
-| CaseCraft | jogo detetive, detective puzzle, jogo lógica investigação |
 | Dona Neusa | abrigo de animais, plataforma adoção, gestão abrigo |
-| Pauta | gerenciador de tarefas, organizador de projetos, task planner |
 | Brainfold | flashcards com IA, repetição espaçada, AI flashcards |
 | Starwake | exploração espacial, procedural galaxy game, jogo planetas |
-| Murmur | histórias interativas, interactive chat stories, ficção escolhas |
 | Zuzu | rotina do bebê, baby tracker, sono alimentação fraldas |
-| Hortulus | cuidados com plantas, plant care app, herbário digital |
-| Moonfold | histórias para dormir, bedtime stories app, rotina noturna infantil |
-| Why Me? | jogos de boteco, quem paga a conta, party games iPhone, who pays the bill app |
 | TumTum | brinquedos digitais infantis, jogo Montessori, toddler playroom |
 | Giftly | organizador presentes, gift planner, lista de presentes |
 | Sundust | jogo exploração espacial, space exploration game, Sundust |

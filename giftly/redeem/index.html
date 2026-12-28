@@ -1,0 +1,176 @@
+---
+layout: null
+permalink: /giftly/redeem/
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="no-referrer">
+    <title>Your Giftly code</title>
+    <meta name="theme-color" content="#F7F4ED">
+    <!-- Where a Giftly code link lands when the app isn't installed (with the
+         app, iOS and Android open it straight away: apple-app-site-association
+         and assetlinks.json cover /giftly/redeem). Horse's codeLink for Giftly
+         is https://www.magiclabsolutions.com/giftly/redeem?code={code};
+         /giftly/redeem/CODE comes here through 404.html. -->
+    <link rel="icon" href="/images/giftly/favicon-64.png" type="image/png" sizes="64x64">
+    <link rel="apple-touch-icon" href="/images/giftly/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Giftly">
+    <meta property="og:title" content="Giftly">
+    <meta property="og:url" content="https://www.magiclabsolutions.com/giftly/redeem/">
+    <meta property="og:image" content="https://www.magiclabsolutions.com/images/giftly/share-icon-512.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:image:alt" content="Giftly">
+    <meta name="twitter:card" content="summary">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- No analytics on this page: the code is the visitor's, nothing here
+         reads or reports it. Not localized by polyglot (exclude_from_localization):
+         the page picks the visitor's language itself, from the app's 34. -->
+    <style>
+        :root {
+            --paper: #F7F4ED;
+            --surface: #FFFDF8;
+            --ink: #26231C;
+            --muted: #8A8577;
+            --line: #E7E1D2;
+            --evergreen: #1E6B58;
+            --evergreen-deep: #14513F;
+            --green-tint: #E4EFEA;
+            --marigold: #E2A63D;
+            --display: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+            --body: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+        }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: var(--body); background: var(--paper); color: var(--ink);
+            line-height: 1.6; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+            min-height: 100vh; display: grid; place-items: center; padding: 32px 22px;
+        }
+        .card {
+            width: 100%; max-width: 440px; text-align: center;
+            background: var(--surface); border: 1px solid var(--line); border-radius: 22px;
+            padding: 40px 28px 32px;
+        }
+        .icon { width: 84px; height: 84px; border-radius: 20px; margin: 0 auto 22px; display: block;
+                filter: drop-shadow(0 14px 26px rgba(20, 81, 63, 0.2)); }
+        .kicker { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600;
+                  letter-spacing: .16em; text-transform: uppercase; color: var(--evergreen); margin-bottom: 12px; }
+        .kicker::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--marigold); }
+        h1 { font-family: var(--display); font-weight: 700; font-size: clamp(26px, 6vw, 32px);
+             line-height: 1.12; letter-spacing: -0.02em; margin-bottom: 12px; }
+        p { color: #555044; font-size: 16px; margin-bottom: 26px; }
+        .actions { display: grid; gap: 10px; }
+        .btn { display: flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 999px;
+               font-family: var(--body); font-size: 16px; font-weight: 600; text-decoration: none;
+               border: 1px solid transparent; transition: background .16s ease; padding: 0 18px; }
+        .btn--solid { background: var(--evergreen); color: #FFFDF8; }
+        .btn--solid:hover { background: var(--evergreen-deep); }
+        .btn--ghost { border-color: var(--evergreen); color: var(--evergreen); }
+        .btn--ghost:hover { background: var(--green-tint); }
+        .btn[hidden] { display: none; }
+        .btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+        .note { margin: 18px 0 0; font-size: 13.5px; color: var(--muted); }
+        .note--warn { color: #9A6B1F; }
+        .code { display: flex; align-items: center; justify-content: space-between; gap: 12px;
+                margin: 0 0 18px; padding: 12px 12px 12px 18px; border: 1px dashed var(--evergreen);
+                border-radius: 14px; background: var(--green-tint); }
+        .code[hidden] { display: none; }
+        .code strong { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 19px;
+                       letter-spacing: .08em; color: var(--evergreen-deep); word-break: break-all; text-align: left; }
+        .code button { flex: none; min-height: 40px; padding: 0 14px; border-radius: 999px; cursor: pointer;
+                       border: 1px solid var(--evergreen); background: var(--surface); color: var(--evergreen);
+                       font-family: var(--body); font-size: 14px; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <main class="card">
+        <img class="icon" src="/images/giftly/app_icon.png" alt="Giftly app icon" data-i18n-alt="icon" width="84" height="84">
+        <span class="kicker">Giftly Pro</span>
+        <h1 id="heading" data-i18n="heading">You've got a Giftly code</h1>
+        <p id="lede" data-i18n="lede">Open it in Giftly and Pro turns on. No app yet? Get Giftly, then type the code in Settings → Redeem code.</p>
+        <div class="code" id="code-box" hidden>
+            <strong id="code"></strong>
+            <button type="button" id="copy" data-i18n="copy">Copy code</button>
+        </div>
+        <div class="actions">
+            <a id="open" class="btn btn--solid" href="giftly://redeem" data-i18n="open">Open in Giftly</a>
+            <a id="get" class="btn btn--ghost" href="https://apps.apple.com/app/id6802913010" target="_blank" rel="noopener" data-i18n="get">Get Giftly on the App Store</a>
+            <a id="get-play" class="btn btn--ghost" href="https://play.google.com/store/apps/details?id=com.magiclabsolutions.giftly" target="_blank" rel="noopener" data-i18n="getPlay" hidden>Get Giftly on Google Play</a>
+        </div>
+        <p class="note" id="note" data-i18n="note">Giftly is free for iPhone, iPad and Mac.</p>
+        <p class="note note--warn" id="missing" data-i18n="missing" hidden>This link has no code. Ask for a new one.</p>
+    </main>
+    {% raw %}<script>
+        (function () {
+            var strings = {"en":{"title":"Your Giftly code","icon":"Giftly app icon","heading":"You've got a Giftly code","lede":"Open it in Giftly and Pro turns on. No app yet? Get Giftly, then type the code in Settings → Redeem code.","open":"Open in Giftly","get":"Get Giftly on the App Store","getPlay":"Get Giftly on Google Play","note":"Giftly is free for iPhone, iPad and Mac.","noteAndroid":"Giftly is free on Android.","copy":"Copy code","copied":"Copied","missing":"This link has no code. Ask for a new one."},"pt-BR":{"title":"Seu código do Giftly","icon":"Ícone do app Giftly","heading":"Você ganhou um código do Giftly","lede":"Abre no Giftly e o Pro é ativado. Ainda não tem o app? Baixa o Giftly e digita o código em Ajustes → Resgatar código.","open":"Abrir no Giftly","get":"Baixar o Giftly na App Store","getPlay":"Baixar o Giftly no Google Play","note":"O Giftly é grátis para iPhone, iPad e Mac.","noteAndroid":"O Giftly é grátis para Android.","copy":"Copiar código","copied":"Copiado","missing":"Este link não tem código. Pede um novo."},"pt-PT":{"title":"O teu código do Giftly","icon":"Ícone da app Giftly","heading":"Recebeste um código do Giftly","lede":"Abre-o no Giftly e o Pro fica ativo. Ainda não tens a app? Instala o Giftly e escreve o código em Definições → Resgatar código.","open":"Abrir no Giftly","get":"Descarregar o Giftly na App Store","getPlay":"Obter o Giftly no Google Play","note":"O Giftly é gratuito para iPhone, iPad e Mac.","noteAndroid":"O Giftly é gratuito para Android.","copy":"Copiar código","copied":"Copiado","missing":"Esta ligação não tem código. Pede uma nova."},"es":{"title":"Tu código de Giftly","icon":"Icono de la app Giftly","heading":"Tienes un código de Giftly","lede":"Ábrelo en Giftly y se activa Pro. ¿Aún no tienes la app? Descarga Giftly y escribe el código en Ajustes → Canjear código.","open":"Abrir en Giftly","get":"Descargar Giftly en el App Store","getPlay":"Descargar Giftly en Google Play","note":"Giftly es gratis para iPhone, iPad y Mac.","noteAndroid":"Giftly es gratis para Android.","copy":"Copiar código","copied":"Copiado","missing":"Este enlace no tiene código. Pide uno nuevo."},"ca":{"title":"El teu codi de Giftly","icon":"Icona de l'app Giftly","heading":"Tens un codi de Giftly","lede":"Obre'l a Giftly i s'activarà Pro. Encara no tens l'app? Baixa Giftly i escriu el codi a Configuració → Bescanvia un codi.","open":"Obre a Giftly","get":"Baixa Giftly a l'App Store","getPlay":"Baixa Giftly a Google Play","note":"Giftly és gratuït per a iPhone, iPad i Mac.","noteAndroid":"Giftly és gratuït per a Android.","copy":"Copia el codi","copied":"Copiat","missing":"Aquest enllaç no té codi. Demana'n un de nou."},"fr":{"title":"Ton code Giftly","icon":"Icône de l'app Giftly","heading":"Tu as un code Giftly","lede":"Ouvre-le dans Giftly et Pro s'active. Pas encore l'app ? Installe Giftly, puis saisis le code dans Réglages → Utiliser un code.","open":"Ouvrir dans Giftly","get":"Télécharger Giftly sur l'App Store","getPlay":"Télécharger Giftly sur Google Play","note":"Giftly est gratuit sur iPhone, iPad et Mac.","noteAndroid":"Giftly est gratuit sur Android.","copy":"Copier le code","copied":"Copié","missing":"Ce lien n'a pas de code. Demandes-en un nouveau."},"it":{"title":"Il tuo codice Giftly","icon":"Icona dell'app Giftly","heading":"Hai un codice Giftly","lede":"Aprilo in Giftly e Pro si attiva. Non hai ancora l'app? Scarica Giftly e scrivi il codice in Impostazioni → Riscatta codice.","open":"Apri in Giftly","get":"Scarica Giftly dall'App Store","getPlay":"Scarica Giftly su Google Play","note":"Giftly è gratis per iPhone, iPad e Mac.","noteAndroid":"Giftly è gratis per Android.","copy":"Copia codice","copied":"Copiato","missing":"Questo link non ha un codice. Chiedine uno nuovo."},"de":{"title":"Dein Giftly-Code","icon":"Giftly-App-Symbol","heading":"Du hast einen Giftly-Code","lede":"Öffne ihn in Giftly und Pro ist aktiv. Noch keine App? Lade Giftly und gib den Code unter Einstellungen → Code einlösen ein.","open":"In Giftly öffnen","get":"Giftly im App Store laden","getPlay":"Giftly bei Google Play laden","note":"Giftly ist kostenlos für iPhone, iPad und Mac.","noteAndroid":"Giftly ist kostenlos für Android.","copy":"Code kopieren","copied":"Kopiert","missing":"In diesem Link steckt kein Code. Bitte um einen neuen."},"nl":{"title":"Je Giftly-code","icon":"App-icoon van Giftly","heading":"Je hebt een Giftly-code","lede":"Open hem in Giftly en Pro gaat aan. Nog geen app? Download Giftly en typ de code bij Instellingen → Code inwisselen.","open":"Openen in Giftly","get":"Download Giftly in de App Store","getPlay":"Download Giftly op Google Play","note":"Giftly is gratis voor iPhone, iPad en Mac.","noteAndroid":"Giftly is gratis voor Android.","copy":"Code kopiëren","copied":"Gekopieerd","missing":"Deze link heeft geen code. Vraag om een nieuwe."},"da":{"title":"Din Giftly-kode","icon":"Giftly-appikon","heading":"Du har fået en Giftly-kode","lede":"Åbn den i Giftly, så slår Pro til. Har du ikke appen endnu? Hent Giftly, og skriv koden under Indstillinger → Indløs kode.","open":"Åbn i Giftly","get":"Hent Giftly i App Store","getPlay":"Hent Giftly i Google Play","note":"Giftly er gratis til iPhone, iPad og Mac.","noteAndroid":"Giftly er gratis til Android.","copy":"Kopiér kode","copied":"Kopieret","missing":"Der er ingen kode i dette link. Bed om et nyt."},"sv":{"title":"Din Giftly-kod","icon":"Giftlys appsymbol","heading":"Du har fått en Giftly-kod","lede":"Öppna den i Giftly så slås Pro på. Har du inte appen än? Hämta Giftly och skriv koden under Inställningar → Lös in kod.","open":"Öppna i Giftly","get":"Hämta Giftly på App Store","getPlay":"Hämta Giftly på Google Play","note":"Giftly är gratis för iPhone, iPad och Mac.","noteAndroid":"Giftly är gratis för Android.","copy":"Kopiera kod","copied":"Kopierad","missing":"Den här länken saknar kod. Be om en ny."},"nb":{"title":"Giftly-koden din","icon":"Giftly-appikon","heading":"Du har fått en Giftly-kode","lede":"Åpne den i Giftly, så slås Pro på. Har du ikke appen ennå? Last ned Giftly og skriv koden under Innstillinger → Løs inn kode.","open":"Åpne i Giftly","get":"Last ned Giftly i App Store","getPlay":"Last ned Giftly på Google Play","note":"Giftly er gratis for iPhone, iPad og Mac.","noteAndroid":"Giftly er gratis for Android.","copy":"Kopier kode","copied":"Kopiert","missing":"Denne lenken har ingen kode. Be om en ny."},"fi":{"title":"Giftly-koodisi","icon":"Giftly-apin kuvake","heading":"Sait Giftly-koodin","lede":"Avaa se Giftlyssä, niin Pro kytkeytyy päälle. Eikö sovellusta vielä ole? Lataa Giftly ja kirjoita koodi kohtaan Asetukset → Lunasta koodi.","open":"Avaa Giftlyssä","get":"Lataa Giftly App Storesta","getPlay":"Lataa Giftly Google Playsta","note":"Giftly on ilmainen iPhonelle, iPadille ja Macille.","noteAndroid":"Giftly on ilmainen Androidille.","copy":"Kopioi koodi","copied":"Kopioitu","missing":"Tässä linkissä ei ole koodia. Pyydä uusi."},"pl":{"title":"Twój kod Giftly","icon":"Ikona aplikacji Giftly","heading":"Masz kod Giftly","lede":"Otwórz go w Giftly, a Pro się włączy. Nie masz jeszcze aplikacji? Pobierz Giftly i wpisz kod w Ustawienia → Zrealizuj kod.","open":"Otwórz w Giftly","get":"Pobierz Giftly z App Store","getPlay":"Pobierz Giftly z Google Play","note":"Giftly jest bezpłatne na iPhone'a, iPada i Maca.","noteAndroid":"Giftly jest bezpłatny na Androida.","copy":"Kopiuj kod","copied":"Skopiowano","missing":"Ten link nie ma kodu. Poproś o nowy."},"cs":{"title":"Tvůj kód Giftly","icon":"Ikona aplikace Giftly","heading":"Máš kód Giftly","lede":"Otevři ho v Giftly a Pro se zapne. Ještě nemáš aplikaci? Stáhni Giftly a zadej kód v Nastavení → Uplatnit kód.","open":"Otevřít v Giftly","get":"Stáhnout Giftly v App Storu","getPlay":"Stáhnout Giftly z Google Play","note":"Giftly je zdarma pro iPhone, iPad i Mac.","noteAndroid":"Giftly je pro Android zdarma.","copy":"Kopírovat kód","copied":"Zkopírováno","missing":"Tento odkaz nemá kód. Požádej o nový."},"sk":{"title":"Tvoj kód Giftly","icon":"Ikona aplikácie Giftly","heading":"Máš kód Giftly","lede":"Otvor ho v Giftly a Pro sa zapne. Ešte nemáš aplikáciu? Stiahni Giftly a zadaj kód v Nastavenia → Uplatniť kód.","open":"Otvoriť v Giftly","get":"Stiahnuť Giftly v App Store","getPlay":"Stiahnuť Giftly z Google Play","note":"Giftly je zadarmo pre iPhone, iPad aj Mac.","noteAndroid":"Giftly je pre Android zadarmo.","copy":"Kopírovať kód","copied":"Skopírované","missing":"Tento odkaz nemá kód. Požiadaj o nový."},"hr":{"title":"Tvoj Giftly kôd","icon":"Ikona aplikacije Giftly","heading":"Imaš Giftly kôd","lede":"Otvori ga u Giftlyju i Pro se uključuje. Još nemaš aplikaciju? Preuzmi Giftly i upiši kôd u Postavke → Iskoristi kôd.","open":"Otvori u Giftlyju","get":"Preuzmi Giftly na App Storeu","getPlay":"Preuzmi Giftly na Google Playu","note":"Giftly je besplatan za iPhone, iPad i Mac.","noteAndroid":"Giftly je besplatan za Android.","copy":"Kopiraj kôd","copied":"Kopirano","missing":"Ova poveznica nema kôd. Zatraži novi."},"hu":{"title":"A Giftly-kódod","icon":"A Giftly app ikonja","heading":"Kaptál egy Giftly-kódot","lede":"Nyisd meg a Giftlyben, és bekapcsol a Pro. Még nincs meg az app? Töltsd le a Giftlyt, és írd be a kódot itt: Beállítások → Kód beváltása.","open":"Megnyitás a Giftlyben","get":"Giftly letöltése az App Store-ból","getPlay":"Töltsd le a Giftlyt a Google Playről","note":"A Giftly ingyenes iPhone-ra, iPadre és Macre.","noteAndroid":"A Giftly ingyenes Androidra.","copy":"Kód másolása","copied":"Másolva","missing":"Ebben a linkben nincs kód. Kérj egy újat."},"ro":{"title":"Codul tău Giftly","icon":"Pictograma aplicației Giftly","heading":"Ai un cod Giftly","lede":"Deschide-l în Giftly și Pro se activează. Nu ai încă aplicația? Descarcă Giftly și scrie codul în Setări → Folosește un cod.","open":"Deschide în Giftly","get":"Descarcă Giftly din App Store","getPlay":"Descarcă Giftly din Google Play","note":"Giftly este gratuit pentru iPhone, iPad și Mac.","noteAndroid":"Giftly este gratuit pentru Android.","copy":"Copiază codul","copied":"Copiat","missing":"Linkul ăsta nu are cod. Cere unul nou."},"ru":{"title":"Твой код Giftly","icon":"Значок приложения Giftly","heading":"У тебя есть код Giftly","lede":"Открой его в Giftly — и Pro включится. Ещё нет приложения? Установи Giftly и введи код в Настройки → Активировать код.","open":"Открыть в Giftly","get":"Загрузить Giftly в App Store","getPlay":"Скачать Giftly в Google Play","note":"Giftly бесплатен для iPhone, iPad и Mac.","noteAndroid":"Giftly бесплатен для Android.","copy":"Скопировать код","copied":"Скопировано","missing":"В этой ссылке нет кода. Попроси новую."},"uk":{"title":"Твій код Giftly","icon":"Значок застосунку Giftly","heading":"У тебе є код Giftly","lede":"Відкрий його в Giftly — і Pro увімкнеться. Ще немає застосунку? Встанови Giftly і введи код у Налаштування → Активувати код.","open":"Відкрити в Giftly","get":"Завантажити Giftly з App Store","getPlay":"Завантажити Giftly з Google Play","note":"Giftly безкоштовний для iPhone, iPad і Mac.","noteAndroid":"Giftly безкоштовний для Android.","copy":"Скопіювати код","copied":"Скопійовано","missing":"У цьому посиланні немає коду. Попроси нове."},"el":{"title":"Ο κωδικός σου Giftly","icon":"Εικονίδιο της εφαρμογής Giftly","heading":"Έχεις κωδικό Giftly","lede":"Άνοιξέ τον στο Giftly και το Pro ενεργοποιείται. Δεν έχεις ακόμα την εφαρμογή; Κατέβασε το Giftly και γράψε τον κωδικό στις Ρυθμίσεις → Εξαργύρωση κωδικού.","open":"Άνοιγμα στο Giftly","get":"Κατέβασε το Giftly από το App Store","getPlay":"Κατέβασε το Giftly από το Google Play","note":"Το Giftly είναι δωρεάν για iPhone, iPad και Mac.","noteAndroid":"Το Giftly είναι δωρεάν για Android.","copy":"Αντιγραφή κωδικού","copied":"Αντιγράφηκε","missing":"Αυτός ο σύνδεσμος δεν έχει κωδικό. Ζήτα νέο."},"tr":{"title":"Giftly kodun","icon":"Giftly uygulama simgesi","heading":"Bir Giftly kodun var","lede":"Giftly'de aç, Pro açılsın. Uygulama henüz yok mu? Giftly'yi indir ve kodu Ayarlar → Kod kullan bölümüne yaz.","open":"Giftly'de aç","get":"Giftly'yi App Store'dan indir","getPlay":"Giftly’yi Google Play’den indir","note":"Giftly; iPhone, iPad ve Mac için ücretsiz.","noteAndroid":"Giftly Android için ücretsiz.","copy":"Kodu kopyala","copied":"Kopyalandı","missing":"Bu bağlantıda kod yok. Yenisini iste."},"ar":{"title":"رمز Giftly الخاص بك","icon":"أيقونة تطبيق Giftly","heading":"لديك رمز Giftly","lede":"افتحه في Giftly وسيتم تفعيل Pro. ليس لديك التطبيق بعد؟ نزّل Giftly ثم اكتب الرمز في الإعدادات ← استبدال رمز.","open":"فتح في Giftly","get":"نزّل Giftly من App Store","getPlay":"نزّل Giftly من Google Play","note":"Giftly مجاني على iPhone وiPad وMac.","noteAndroid":"Giftly مجاني على Android.","copy":"نسخ الرمز","copied":"تم النسخ","missing":"هذا الرابط لا يحتوي على رمز. اطلب رابطًا جديدًا."},"he":{"title":"קוד ה‑Giftly שלך","icon":"סמל האפליקציה Giftly","heading":"יש לך קוד Giftly","lede":"פותחים אותו ב‑Giftly ו‑Pro מופעל. עוד אין לך את האפליקציה? מורידים את Giftly ומקלידים את הקוד בהגדרות ← מימוש קוד.","open":"פתיחה ב-Giftly","get":"הורדת Giftly מה-App Store","getPlay":"להורדת Giftly ב‑Google Play","note":"Giftly חינמי ל-iPhone, ל-iPad ול-Mac.","noteAndroid":"Giftly חינמי ל‑Android.","copy":"העתקת הקוד","copied":"הועתק","missing":"אין קוד בקישור הזה. כדאי לבקש קישור חדש."},"hi":{"title":"तुम्हारा Giftly कोड","icon":"Giftly ऐप आइकन","heading":"तुम्हें Giftly कोड मिला है","lede":"इसे Giftly में खोलो और Pro चालू हो जाएगा। ऐप अभी नहीं है? Giftly डाउनलोड करो और कोड सेटिंग्स → कोड रिडीम करो में लिखो।","open":"Giftly में खोलें","get":"App Store से Giftly पाएँ","getPlay":"Google Play से Giftly पाएं","note":"Giftly iPhone, iPad और Mac के लिए मुफ़्त है।","noteAndroid":"Giftly, Android के लिए मुफ़्त है।","copy":"कोड कॉपी करो","copied":"कॉपी हो गया","missing":"इस लिंक में कोई कोड नहीं है। नया माँगो।"},"th":{"title":"โค้ด Giftly ของคุณ","icon":"ไอคอนแอป Giftly","heading":"คุณได้โค้ด Giftly","lede":"เปิดใน Giftly แล้ว Pro จะเปิดใช้งาน ยังไม่มีแอปใช่ไหม ดาวน์โหลด Giftly แล้วพิมพ์โค้ดที่ การตั้งค่า → แลกโค้ด","open":"เปิดใน Giftly","get":"ดาวน์โหลด Giftly จาก App Store","getPlay":"ดาวน์โหลด Giftly บน Google Play","note":"Giftly ใช้ได้ฟรีบน iPhone, iPad และ Mac","noteAndroid":"Giftly ใช้ฟรีบน Android","copy":"คัดลอกโค้ด","copied":"คัดลอกแล้ว","missing":"ลิงก์นี้ไม่มีโค้ด ขอลิงก์ใหม่นะ"},"vi":{"title":"Mã Giftly của bạn","icon":"Biểu tượng ứng dụng Giftly","heading":"Bạn có một mã Giftly","lede":"Mở trong Giftly để bật Pro. Chưa có ứng dụng? Tải Giftly rồi nhập mã ở Cài đặt → Đổi mã.","open":"Mở trong Giftly","get":"Tải Giftly trên App Store","getPlay":"Tải Giftly trên Google Play","note":"Giftly miễn phí cho iPhone, iPad và Mac.","noteAndroid":"Giftly miễn phí trên Android.","copy":"Sao chép mã","copied":"Đã sao chép","missing":"Liên kết này không có mã. Hãy xin một liên kết mới."},"id":{"title":"Kode Giftly-mu","icon":"Ikon aplikasi Giftly","heading":"Kamu punya kode Giftly","lede":"Buka di Giftly dan Pro langsung aktif. Belum punya aplikasinya? Unduh Giftly, lalu ketik kodenya di Pengaturan → Tukarkan kode.","open":"Buka di Giftly","get":"Unduh Giftly di App Store","getPlay":"Dapatkan Giftly di Google Play","note":"Giftly gratis untuk iPhone, iPad, dan Mac.","noteAndroid":"Giftly gratis untuk Android.","copy":"Salin kode","copied":"Tersalin","missing":"Tautan ini tidak berisi kode. Minta yang baru."},"ms":{"title":"Kod Giftly anda","icon":"Ikon apl Giftly","heading":"Anda dapat kod Giftly","lede":"Buka dalam Giftly dan Pro akan aktif. Belum ada aplikasinya? Muat turun Giftly, kemudian taip kod di Tetapan → Tebus kod.","open":"Buka dalam Giftly","get":"Muat turun Giftly di App Store","getPlay":"Dapatkan Giftly di Google Play","note":"Giftly percuma untuk iPhone, iPad dan Mac.","noteAndroid":"Giftly percuma untuk Android.","copy":"Salin kod","copied":"Disalin","missing":"Pautan ini tiada kod. Minta yang baharu."},"ja":{"title":"あなたの Giftly コード","icon":"Giftlyアプリのアイコン","heading":"Giftly のコードが届いたよ","lede":"Giftly で開くと Pro がオンになるよ。まだアプリがない？Giftly を入れて、設定 → コードを使う でコードを入力してね。","open":"Giftlyで開く","get":"App StoreでGiftlyを入手","getPlay":"Google PlayでGiftlyを入手","note":"GiftlyはiPhone、iPad、Macで無料です。","noteAndroid":"GiftlyはAndroidで無料です。","copy":"コードをコピー","copied":"コピーしました","missing":"このリンクにはコードがないよ。新しいリンクをもらってね。"},"ko":{"title":"내 Giftly 코드","icon":"Giftly 앱 아이콘","heading":"Giftly 코드가 도착했어요","lede":"Giftly에서 열면 Pro가 켜져요. 아직 앱이 없나요? Giftly를 받고 설정 → 코드 사용에 코드를 입력하세요.","open":"Giftly에서 열기","get":"App Store에서 Giftly 받기","getPlay":"Google Play에서 Giftly 받기","note":"Giftly는 iPhone, iPad, Mac에서 무료예요.","noteAndroid":"Giftly는 Android에서 무료예요.","copy":"코드 복사","copied":"복사됨","missing":"이 링크에는 코드가 없어요. 새 링크를 요청하세요."},"zh-Hans":{"title":"你的 Giftly 代码","icon":"Giftly App 图标","heading":"你收到了一个 Giftly 代码","lede":"在 Giftly 中打开，Pro 就会开启。还没有 App？下载 Giftly，然后在“设置 → 兑换代码”中输入代码。","open":"在 Giftly 中打开","get":"在 App Store 下载 Giftly","getPlay":"在 Google Play 获取 Giftly","note":"Giftly 在 iPhone、iPad 和 Mac 上免费。","noteAndroid":"Giftly 在 Android 上免费。","copy":"复制代码","copied":"已复制","missing":"此链接没有代码。请索取新的链接。"},"zh-Hant":{"title":"你的 Giftly 代碼","icon":"Giftly App 圖示","heading":"你收到了一個 Giftly 代碼","lede":"在 Giftly 中打開，Pro 就會開啟。還沒有 App？下載 Giftly，然後在「設定 → 兌換代碼」中輸入代碼。","open":"在 Giftly 中打開","get":"在 App Store 下載 Giftly","getPlay":"在 Google Play 取得 Giftly","note":"Giftly 在 iPhone、iPad 和 Mac 上免費。","noteAndroid":"Giftly 在 Android 上免費。","copy":"複製代碼","copied":"已複製","missing":"此連結沒有代碼。請索取新的連結。"}};
+
+            // ?lang=xx first (handy for checking a translation), then the browser's languages
+            function pickLanguage() {
+                var wanted = [new URLSearchParams(window.location.search).get('lang')]
+                    .concat(navigator.languages || [navigator.language]);
+                for (var i = 0; i < wanted.length; i++) {
+                    var tag = String(wanted[i] || '').toLowerCase().replace('_', '-');
+                    if (!tag) continue;
+                    if (/^zh-(hant|tw|hk|mo)/.test(tag)) return 'zh-Hant';
+                    if (/^zh/.test(tag)) return 'zh-Hans';
+                    if (/^pt-(pt|ao|mz|cv|gw|st|tl)/.test(tag)) return 'pt-PT';
+                    if (/^pt/.test(tag)) return 'pt-BR';
+                    if (/^(nb|no|nn)\b/.test(tag)) return 'nb';
+                    var base = tag.split('-')[0];
+                    if (strings[base]) return base;
+                }
+                return 'en';
+            }
+
+            var lang = pickLanguage();
+            var t = strings[lang];
+            document.documentElement.lang = lang;
+            if (lang === 'ar' || lang === 'he') document.documentElement.dir = 'rtl';
+            document.title = t.title;
+            Array.prototype.forEach.call(document.querySelectorAll('[data-i18n]'), function (el) {
+                el.textContent = t[el.getAttribute('data-i18n')];
+            });
+            Array.prototype.forEach.call(document.querySelectorAll('[data-i18n-alt]'), function (el) {
+                el.alt = t[el.getAttribute('data-i18n-alt')];
+            });
+
+            // Android visitors get the Play Store; everyone else the App Store
+            if (/android/i.test(navigator.userAgent || '')) {
+                document.getElementById('get').hidden = true;
+                document.getElementById('get-play').hidden = false;
+                document.getElementById('note').textContent = t.noteAndroid;
+            }
+
+            // The code: ?code= (Horse's link), ?promo_code= or ?promo= (campaign tools)
+            var params = new URLSearchParams(window.location.search);
+            var code = (params.get('code') || params.get('promo_code') || params.get('promo') || '').trim();
+            if (/^[A-Za-z0-9-]{3,64}$/.test(code)) {
+                code = code.toUpperCase();
+                document.getElementById('code').textContent = code;
+                document.getElementById('code-box').hidden = false;
+                // The app's own scheme opens the code box and redeems at once
+                document.getElementById('open').href = 'giftly://redeem?code=' + encodeURIComponent(code);
+                var copy = document.getElementById('copy');
+                copy.addEventListener('click', function () {
+                    if (!navigator.clipboard) return;
+                    navigator.clipboard.writeText(code).then(function () {
+                        copy.textContent = t.copied;
+                        setTimeout(function () { copy.textContent = t.copy; }, 1600);
+                    });
+                });
+            } else {
+                document.getElementById('missing').hidden = false;
+            }
+        })();
+    </script>{% endraw %}
+</body>
+</html>

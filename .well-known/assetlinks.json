@@ -1,12 +1,42 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.magiclabsolutions.zuzu",
       "sha256_cert_fingerprints": [
         "E9:AD:74:6F:FD:3F:C0:1F:DE:9C:69:C1:92:0F:A1:12:BD:92:F9:82:86:A0:2B:48:2E:4F:81:68:2E:56:1A:C8",
         "4F:42:5A:91:E1:78:00:80:9B:06:F7:CF:6A:28:9D:E3:D1:C9:8F:FA:C8:09:58:DF:B7:D1:1B:F6:8F:D1:C9:22"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.magiclabsolutions.giftly",
+      "sha256_cert_fingerprints": [
+        "9B:C8:5A:48:A9:7E:51:E5:ED:46:DD:B4:19:A4:03:9F:54:EE:6C:D8:C4:7D:CC:A9:5F:33:65:0D:5D:56:C0:67",
+        "3D:30:0E:1A:E2:72:E9:6C:D6:81:BA:6B:3F:7E:CD:3B:49:E2:76:75:B3:BC:ED:C6:87:29:B7:AB:E3:4F:10:D3",
+        "1D:C7:2D:B4:BE:50:A0:4D:1B:CF:5E:F9:7B:E6:87:D6:85:15:96:AC:D7:48:66:40:A4:03:89:CF:DB:44:8C:13"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.magiclabsolutions.brainfold",
+      "sha256_cert_fingerprints": [
+        "31:EF:4B:7F:36:F5:F9:08:3A:36:9E:F7:84:79:B6:89:3C:F9:83:E6:2F:DD:FE:63:C4:7D:65:F0:23:B5:9D:A8",
+        "90:91:04:E4:CB:8A:64:18:D0:54:5D:18:1D:9D:AE:23:22:D0:0F:DF:08:69:C9:FF:F0:4F:E4:E4:B8:3B:90:2A",
+        "DA:88:8E:B5:D1:1E:19:33:31:27:BF:1B:07:45:DF:C6:FA:D2:0F:90:FE:DA:DB:30:FC:73:DA:CE:E0:C7:DE:84"
       ]
     }
   }

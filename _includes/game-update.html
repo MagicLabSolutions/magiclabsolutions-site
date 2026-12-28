@@ -1,0 +1,51 @@
+{% assign update = site.data.game_update %}
+{% if update.show %}
+{% assign words = update.text[site.active_lang] | default: update.text.en %}
+<aside class="game-update" id="game-update" aria-label="AR Laser Tag"{% if update.release_at != "" %} data-release="{{ update.release_at }}"{% endif %}>
+	<div class="game-update__card">
+		<img class="game-update__icon" src="{{ '/images/home/laser-tag.webp' | relative_url }}" width="72" height="72" alt="">
+		<div class="game-update__words">
+			<p class="game-update__name"><span aria-hidden="true"></span>AR Laser Tag</p>
+			<h2 data-word="title">{{ words.title }}</h2>
+			<p data-word="body">{{ words.body }}</p>
+			<p class="game-update__tip" data-word="tip">{{ words.tip }}</p>
+			<p class="game-update__countdown" hidden><span data-word="countdown">{{ words.countdown }}</span> <strong role="timer" dir="ltr"></strong></p>
+		</div>
+	</div>
+	<script type="application/json" id="game-update-text">{{ update.text | jsonify }}</script>
+	<script>
+	(function () {
+		var card = document.getElementById('game-update');
+		var texts = JSON.parse(document.getElementById('game-update-text').textContent);
+		// The phone's first language that we have, unless the reader picked a translated page themselves.
+		function match(tag) {
+			if (/^zh/i.test(tag)) return /hant|tw|hk|mo/i.test(tag) ? 'zh-Hant' : 'zh-Hans';
+			if (/^pt/i.test(tag)) return 'pt-BR';
+			if (/^iw/i.test(tag)) return 'he';
+			return tag.slice(0, 2).toLowerCase();
+		}
+		if (document.documentElement.lang === 'en') {
+			var pick = (navigator.languages || [navigator.language]).map(match).filter(function (l) { return texts[l]; })[0];
+			if (pick && pick !== 'en') {
+				card.lang = pick;
+				card.dir = pick === 'ar' || pick === 'he' ? 'rtl' : 'ltr';
+				card.querySelectorAll('[data-word]').forEach(function (el) { el.textContent = texts[pick][el.dataset.word]; });
+			}
+		}
+		var end = Date.parse(card.dataset.release || '');
+		if (isNaN(end)) return;
+		var row = card.querySelector('.game-update__countdown');
+		var clock = row.querySelector('strong');
+		function two(n) { return (n < 10 ? '0' : '') + n; }
+		function tick() {
+			var left = Math.floor((end - Date.now()) / 1000);
+			row.hidden = left <= 0;
+			if (left <= 0) return clearInterval(timer);
+			clock.textContent = two(Math.floor(left / 3600)) + ':' + two(Math.floor(left / 60) % 60) + ':' + two(left % 60);
+		}
+		var timer = setInterval(tick, 1000);
+		tick();
+	})();
+	</script>
+</aside>
+{% endif %}

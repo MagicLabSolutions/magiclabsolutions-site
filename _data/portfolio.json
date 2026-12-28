@@ -70,7 +70,7 @@
       },
       "de": {
         "headline": "Klopft vor jedem Meeting an",
-        "description": "Eine Minute vor jedem Meeting klopft Toc Toc an – im Vollbild auf deinem Mac, mit Countdown und Beitreten-Button, und mit einem Wecker auf deinem iPhone, selbst im Stummmodus. Kein Account, nichts verlässt deine Geräte. Demnächst für Mac und iPhone.",
+        "description": "Eine Minute vor jedem Meeting klopft Toc Toc an – im Vollbild auf deinem Mac, mit Countdown und Beitreten-Button, und mit einem Wecker auf deinem iPhone, selbst im Stummmodus. Kein Account, nichts verlässt deine Geräte. Für Mac und iPhone verfügbar.",
         "features": [
           "Two knocks to get your attention",
           "A countdown you can see",
@@ -79,7 +79,7 @@
       },
       "es": {
         "headline": "Toca antes de cada reunión",
-        "description": "Un minuto antes de cada reunión, Toc Toc toca: en toda la pantalla de tu Mac, con una cuenta atrás y un botón Unirse, y como alarma en tu iPhone, incluso en modo Silencio. Sin cuenta, nada sale de tus dispositivos. Muy pronto para Mac y iPhone.",
+        "description": "Un minuto antes de cada reunión, Toc Toc toca: en toda la pantalla de tu Mac, con una cuenta atrás y un botón Unirse, y como alarma en tu iPhone, incluso en modo Silencio. Sin cuenta, nada sale de tus dispositivos. Disponible para Mac y iPhone.",
         "features": [
           "Two knocks to get your attention",
           "A countdown you can see",
@@ -88,7 +88,7 @@
       },
       "fr": {
         "headline": "Frappe avant chaque réunion",
-        "description": "Une minute avant chaque réunion, Toc Toc frappe — en plein écran sur votre Mac, avec un compte à rebours et un bouton Rejoindre, et avec une alarme sur votre iPhone, même en mode Silence. Sans compte, rien ne quitte vos appareils. Bientôt disponible sur Mac et iPhone.",
+        "description": "Une minute avant chaque réunion, Toc Toc frappe — en plein écran sur votre Mac, avec un compte à rebours et un bouton Rejoindre, et avec une alarme sur votre iPhone, même en mode Silence. Sans compte, rien ne quitte vos appareils. Disponible sur Mac et iPhone.",
         "features": [
           "Two knocks to get your attention",
           "A countdown you can see",
@@ -97,7 +97,7 @@
       },
       "ja": {
         "headline": "会議の前に、ノックでお知らせ",
-        "description": "会議の1分前、Toc Tocがノックします。Macでは画面いっぱいにカウントダウンと「参加」ボタンを表示し、iPhoneでは消音モードのときでもアラームが鳴ります。アカウント不要で、データがデバイスの外に出ることはありません。Mac・iPhone向けに近日公開。",
+        "description": "会議の1分前、Toc Tocがノックします。Macでは画面いっぱいにカウントダウンと「参加」ボタンを表示し、iPhoneでは消音モードのときでもアラームが鳴ります。アカウント不要で、データがデバイスの外に出ることはありません。MacとiPhoneで利用できます。",
         "features": [
           "Two knocks to get your attention",
           "A countdown you can see",
@@ -106,7 +106,7 @@
       },
       "ko": {
         "headline": "회의 직전마다 똑똑 노크",
-        "description": "회의 1분 전, Toc Toc이 노크합니다. Mac에서는 카운트다운과 참가 버튼으로 화면 전체를 채우고, iPhone에서는 무음 모드에서도 알람으로 울립니다. 계정이 필요 없고, 어떤 데이터도 기기 밖으로 나가지 않습니다. Mac과 iPhone용으로 출시 예정입니다.",
+        "description": "회의 1분 전, Toc Toc이 노크합니다. Mac에서는 카운트다운과 참가 버튼으로 화면 전체를 채우고, iPhone에서는 무음 모드에서도 알람으로 울립니다. 계정이 필요 없고, 어떤 데이터도 기기 밖으로 나가지 않습니다. Mac 및 iPhone에서 이용할 수 있습니다.",
         "features": [
           "Two knocks to get your attention",
           "A countdown you can see",
@@ -115,7 +115,7 @@
       },
       "zh-Hans": {
         "headline": "每场会议前都来敲门",
-        "description": "每场会议开始前一分钟，Toc Toc 就会来敲门：在 Mac 上全屏显示倒计时和“加入”按钮，在 iPhone 上以闹钟响起，静音模式下也不例外。无需账户，数据不会离开你的设备。即将登陆 Mac 和 iPhone。",
+        "description": "每场会议开始前一分钟，Toc Toc 就会来敲门：在 Mac 上全屏显示倒计时和“加入”按钮，在 iPhone 上以闹钟响起，静音模式下也不例外。无需账户，数据不会离开你的设备。现已支持 Mac 和 iPhone。",
         "features": [
           "Two knocks to get your attention",
           "A countdown you can see",
@@ -611,13 +611,13 @@
       "enigma de lógica"
     ],
     "screenshots": [],
-    "checked_at": "2026-11-09",
+    "checked_at": "2026-12-28",
     "copy": {
       "pt-BR": {
         "headline": "Um crime em cada caso.",
         "description": "Enigmas de lógica de detetive em quinze mundos ilustrados. Posicione os suspeitos, descubra quem mente, refaça a noite. Londres 1964 é grátis.",
         "features": [
-          "Murder Sudoku",
+          "Sudoku do Assassino",
           "Álibis e linha do tempo",
           "Quinze mundos ilustrados"
         ]
@@ -706,84 +706,6 @@
     },
     "web_url": "https://abrigodonaneusa.com.br",
     "evidence": "https://abrigodonaneusa.com.br — public website verified 2026-09-30; staff app has restricted distribution",
-    "release_platforms": []
-  },
-  {
-    "slug": "pauta",
-    "name": "Pauta",
-    "category": "apps",
-    "status": "beta",
-    "color": "#E9CD94",
-    "platform": "iPhone · iPad · Mac",
-    "demo": "tasks",
-    "repositories": [
-      "Pauta"
-    ],
-    "icon": "/images/portfolio/pauta/icon.webp",
-    "keywords": [
-      "gerenciador de tarefas",
-      "organizador de projetos",
-      "task planner"
-    ],
-    "screenshots": [
-      {
-        "source": "Pauta/docs/verification/daily-workspaces/iphone-today.png",
-        "output": "/images/portfolio/pauta/screen-1.webp",
-        "kind": "app-capture",
-        "alt": {
-          "pt-BR": "A pauta do dia no iPhone",
-          "en": "Today’s agenda on iPhone"
-        }
-      },
-      {
-        "source": "Pauta/docs/verification/daily-workspaces/ipad-home.png",
-        "output": "/images/portfolio/pauta/screen-2.webp",
-        "kind": "app-capture",
-        "alt": {
-          "pt-BR": "Visão de trabalho no iPad",
-          "en": "Workspace on iPad"
-        }
-      },
-      {
-        "source": "Pauta/docs/verification/daily-workspaces/iphone-project.png",
-        "output": "/images/portfolio/pauta/screen-3.webp",
-        "kind": "app-capture",
-        "alt": {
-          "pt-BR": "Detalhes de um projeto",
-          "en": "Project details"
-        }
-      }
-    ],
-    "checked_at": "2026-10-12",
-    "copy": {
-      "pt-BR": {
-        "headline": "Sua vida merece uma boa pauta.",
-        "description": "Tarefas, projetos e rotina em uma interface com cara de jornal. Do que precisa ser feito hoje ao que você está construindo.",
-        "features": [
-          "Seu dia organizado",
-          "Projetos no horizonte",
-          "Pequenos próximos passos"
-        ]
-      },
-      "en": {
-        "headline": "Give your day a little direction.",
-        "description": "Tasks, projects and routines in an interface inspired by newspapers. From today’s essentials to what you are building next.",
-        "features": [
-          "Your day organised",
-          "Projects on the horizon",
-          "Small next steps"
-        ]
-      },
-      "es": {
-        "headline": "Un titular al día",
-        "description": "Un planificador diario para ti y tu familia, con aire de periódico impreso. Captura por voz o por texto, deja que un asistente lo archive en el proyecto correcto y mantén la casa — tareas, compra, deseos — en la misma página. Muy pronto para iPhone, iPad y Mac.",
-        "features": [
-          "Your day organised",
-          "Projects on the horizon",
-          "Small next steps"
-        ]
-      }
-    },
     "release_platforms": []
   },
   {
@@ -1056,75 +978,6 @@
     "release_platforms": []
   },
   {
-    "slug": "murmur",
-    "name": "Murmur",
-    "category": "games",
-    "status": "development",
-    "color": "#B3ADDE",
-    "platform": "iPhone · iPad",
-    "demo": "story",
-    "repositories": [
-      "Murmur"
-    ],
-    "icon": "/images/portfolio/murmur/icon.webp",
-    "keywords": [
-      "histórias interativas",
-      "interactive chat stories",
-      "ficção escolhas"
-    ],
-    "screenshots": [
-      {
-        "source": "Murmur/fastlane/screenshots_final/en-US/iPhone17ProMax-01_picker.png",
-        "output": "/images/portfolio/murmur/screen-1.webp",
-        "kind": "app-capture",
-        "alt": {
-          "pt-BR": "Biblioteca de histórias por mensagens",
-          "en": "Library of chat stories"
-        }
-      },
-      {
-        "source": "Murmur/fastlane/screenshots_final/en-US/iPhone17ProMax-03_choice.png",
-        "output": "/images/portfolio/murmur/screen-2.webp",
-        "kind": "app-capture",
-        "alt": {
-          "pt-BR": "Escolhas dentro de uma conversa",
-          "en": "Choices in a conversation"
-        }
-      },
-      {
-        "source": "Murmur/fastlane/screenshots_final/en-US/iPhone17ProMax-04_world.png",
-        "output": "/images/portfolio/murmur/screen-3.webp",
-        "kind": "app-capture",
-        "alt": {
-          "pt-BR": "O mundo da história",
-          "en": "The story world"
-        }
-      }
-    ],
-    "checked_at": "2026-10-12",
-    "copy": {
-      "pt-BR": {
-        "headline": "Uma mensagem muda tudo.",
-        "description": "Histórias que acontecem em conversas. Escolha o que responder e descubra aonde cada decisão pode levar.",
-        "features": [
-          "Converse com a história",
-          "Escolha uma resposta",
-          "Descubra outros caminhos"
-        ]
-      },
-      "en": {
-        "headline": "One message changes everything.",
-        "description": "Stories told through conversations. Choose your reply and discover where each decision can lead.",
-        "features": [
-          "Talk to the story",
-          "Choose a reply",
-          "Discover other paths"
-        ]
-      }
-    },
-    "release_platforms": []
-  },
-  {
     "slug": "zuzu",
     "name": "Zuzu",
     "category": "apps",
@@ -1271,161 +1124,6 @@
     ]
   },
   {
-    "slug": "hortulus",
-    "name": "Hortulus",
-    "category": "apps",
-    "status": "development",
-    "color": "#AAC58F",
-    "platform": "iPhone · iPad · Mac · Apple Watch",
-    "demo": "plant",
-    "repositories": [
-      "Hortulus"
-    ],
-    "icon": "/images/portfolio/hortulus/icon.webp",
-    "keywords": [
-      "cuidados com plantas",
-      "plant care app",
-      "herbário digital"
-    ],
-    "screenshots": [],
-    "checked_at": "2026-09-30",
-    "copy": {
-      "pt-BR": {
-        "headline": "Um jardim que você entende.",
-        "description": "Seu herbário vivo: plantas, cuidados com explicação e uma horta planejada para o seu clima. Em desenvolvimento.",
-        "features": [
-          "Um herbário vivo",
-          "Cuidados com explicação",
-          "Planejamento da horta"
-        ]
-      },
-      "en": {
-        "headline": "A garden you understand.",
-        "description": "Your living herbarium: plants, care with explanations and a vegetable garden planned for your climate. In development.",
-        "features": [
-          "A living herbarium",
-          "Care with explanations",
-          "Garden planning"
-        ]
-      }
-    }
-  },
-  {
-    "slug": "moonfold",
-    "name": "Moonfold",
-    "category": "apps",
-    "status": "development",
-    "color": "#DABAD4",
-    "platform": "iPhone · iPad",
-    "demo": "bedtime",
-    "repositories": [
-      "Moonfold"
-    ],
-    "icon": "/images/portfolio/moonfold/icon.webp",
-    "keywords": [
-      "histórias para dormir",
-      "bedtime stories app",
-      "rotina noturna infantil"
-    ],
-    "screenshots": [
-      {
-        "source": "Moonfold/docs/proofs/routine-phone-pt.png",
-        "output": "/images/portfolio/moonfold/screen-1.webp",
-        "kind": "app-capture",
-        "alt": {
-          "pt-BR": "Rotina noturna em desenvolvimento",
-          "en": "Bedtime routine in development"
-        }
-      },
-      {
-        "source": "Moonfold/docs/proofs/train-phone-pt.png",
-        "output": "/images/portfolio/moonfold/screen-2.webp",
-        "kind": "app-capture",
-        "alt": {
-          "pt-BR": "Trem noturno em desenvolvimento",
-          "en": "Night train in development"
-        }
-      },
-      {
-        "source": "Moonfold/docs/proofs/studio-phone.png",
-        "output": "/images/portfolio/moonfold/screen-3.webp",
-        "kind": "app-capture",
-        "alt": {
-          "pt-BR": "Estúdio de histórias em desenvolvimento",
-          "en": "Story studio in development"
-        }
-      }
-    ],
-    "checked_at": "2026-09-30",
-    "copy": {
-      "pt-BR": {
-        "headline": "A noite chega devagar.",
-        "description": "Um quarto de papel, histórias e pequenos rituais para a hora de dormir. Uma experiência calma em construção para crianças e famílias.",
-        "features": [
-          "Um ritual mais calmo",
-          "Histórias para compartilhar",
-          "Um quarto que adormece"
-        ]
-      },
-      "en": {
-        "headline": "Let the night arrive gently.",
-        "description": "A paper room, stories and little bedtime rituals. A calm experience in development for children and families.",
-        "features": [
-          "A calmer ritual",
-          "Stories to share",
-          "A room that falls asleep"
-        ]
-      }
-    }
-  },
-  {
-    "slug": "whyme",
-    "name": "Why Me?",
-    "category": "games",
-    "status": "development",
-    "color": "#F5A524",
-    "platform": "iPhone · iPad",
-    "demo": "table",
-    "repositories": [
-      "WhyMe"
-    ],
-    "icon": "/images/portfolio/whyme/icon.webp",
-    "keywords": [
-      "Why Me jogos de boteco",
-      "quem paga a conta",
-      "jogos de mesa para amigos",
-      "who pays the bill app",
-      "party games iPhone"
-    ],
-    "screenshots": [],
-    "checked_at": "2026-09-30",
-    "copy": {
-      "pt-BR": {
-        "headline": "A conta chegou. A mesa decide.",
-        "description": "Jogos rápidos para decidir quem paga e continuar a diversão entre amigos. O Why Me? transforma o iPhone ou iPad em uma mesa de boteco, com sorteios, jogos tradicionais e combinados do grupo. Em desenvolvimento.",
-        "features": [
-          "Sorteios rápidos entre amigos",
-          "Jogos de mesa de vários países",
-          "Combinados antes da brincadeira"
-        ]
-      },
-      "en": {
-        "headline": "The bill is here. The table decides.",
-        "description": "Quick draws to decide who pays and keep the fun going with friends. Why Me? turns an iPhone or iPad into a bar table, with draws, traditional games and your group’s house rules. In development.",
-        "features": [
-          "Quick draws with friends",
-          "Table games from around the world",
-          "Agree on the rules before playing"
-        ]
-      }
-    },
-    "availability_note": {
-      "pt-BR": "Em desenvolvimento para iPhone e iPad. A prévia abaixo ilustra a ideia no navegador.",
-      "en": "In development for iPhone and iPad. The preview below illustrates the idea in your browser."
-    },
-    "evidence": "WhyMe/CHECKLIST.md — S2 table UI, S3 quick draws and S7 hand games; not a public release"
-  },
-  {
     "slug": "tumtum",
     "name": "TumTum",
     "category": "games",
@@ -1566,7 +1264,7 @@
     "category": "apps",
     "status": "released",
     "color": "#F1ABA7",
-    "platform": "iPhone · iPad · Mac",
+    "platform": "iPhone · iPad · Mac · Android",
     "demo": "gift",
     "repositories": [
       "Giftly"
@@ -1692,6 +1390,7 @@
       }
     },
     "store_url": "https://apps.apple.com/app/id6802913010",
+    "play_url": "https://play.google.com/store/apps/details?id=com.magiclabsolutions.giftly",
     "version": "1.0.0",
     "evidence": "https://itunes.apple.com/lookup?id=6802913010&country=br",
     "marketing_locale": "en-US",
@@ -2235,5 +1934,52 @@
         "version": "1.2.0"
       }
     ]
+  },
+  {
+    "slug": "not-your-earth",
+    "name": "Not Your Earth",
+    "category": "games",
+    "status": "development",
+    "color": "#F0913A",
+    "platform": "iPhone · iPad · Apple Vision Pro",
+    "repositories": [
+      "Sundust2"
+    ],
+    "icon": "/images/portfolio/not-your-earth/icon.webp",
+    "keywords": [
+      "space survival game",
+      "solar system game",
+      "open world space game",
+      "dinosaur survival game",
+      "jogo de sobrevivência espacial",
+      "Apple Vision Pro space game"
+    ],
+    "screenshots": [],
+    "checked_at": "2026-12-13",
+    "copy": {
+      "pt-BR": {
+        "headline": "Parece a sua casa. Não é.",
+        "description": "Voe por todo o sistema solar. Pouse em quarenta mundos reais. Sobreviva aos dinossauros. Depois descubra por que ninguém na Terra responde.",
+        "features": [
+          "Voe por todo o sistema solar",
+          "Pouse em quarenta mundos",
+          "Sobreviva aos dinossauros"
+        ]
+      },
+      "en": {
+        "headline": "It looks like home. It isn’t.",
+        "description": "Fly the whole solar system. Land on forty real worlds. Survive the dinosaurs. Then find out why nobody on Earth answers.",
+        "features": [
+          "Fly the whole solar system",
+          "Land on forty worlds",
+          "Survive the dinosaurs"
+        ]
+      }
+    },
+    "release_platforms": [],
+    "site_url": {
+      "en": "https://notyourearth.com/",
+      "pt-BR": "https://notyourearth.com/pt-BR/"
+    }
   }
 ]

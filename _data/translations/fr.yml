@@ -34,7 +34,7 @@ projects:
   project-toctoc:
     title: Toc Toc
     subtitle: Frappe avant chaque réunion
-    description: Une minute avant chaque réunion, Toc Toc frappe — en plein écran sur votre Mac, avec un compte à rebours et un bouton Rejoindre, et avec une alarme sur votre iPhone, même en mode Silence. Sans compte, rien ne quitte vos appareils. Bientôt disponible sur Mac et iPhone.
+    description: Une minute avant chaque réunion, Toc Toc frappe — en plein écran sur votre Mac, avec un compte à rebours et un bouton Rejoindre, et avec une alarme sur votre iPhone, même en mode Silence. Sans compte, rien ne quitte vos appareils. Disponible sur Mac et iPhone.
   project-giftly:
     title: Giftly
     subtitle: N'oublie plus jamais un anniversaire
@@ -121,24 +121,13 @@ thanks:
   explore_apps: Découvrir nos apps
   about_us: À propos de nous
 about:
-  title: À propos
-  subtitle: Deux frères qui créent des apps qu'ils utilisent vraiment.
+  title: À propos de Magic Lab
+  subtitle: Un studio indépendant d’apps et de jeux.
   description: Nous concevons, créons et maintenons des applications mobiles natives pour iOS et Android qui s'adaptent parfaitement à chaque appareil.
-  content: >
-    <div class="about-photo" style="display: flex; justify-content: center;">
-      <img src="/images/evandro_fabio.jpeg" alt="Evandro et Fabio" style="width: 225px; height: 300px; object-fit: cover;" />
-    </div>
+  content: |
+    Magic Lab crée des [apps](/apps/) qui font place à la vie et des [jeux](/games/) qui éveillent la curiosité. Pour le travail, la famille, l’apprentissage et tout le reste, et chaque projet commence par une petite idée. Nous tenons beaucoup à ce qu’ils soient utiles, simples et agréables.
 
-    Bonjour ! Nous sommes Evandro et Fabio — deux frères du Brésil qui développent des apps qu'ils utilisent vraiment au quotidien. Nous tenons beaucoup à ce qu'elles soient utiles, simples et agréables. Si vous avez des idées, des retours ou si quelque chose ne fonctionne pas correctement, nous serions ravis d'en discuter avec vous.
-
-    <div class="about-socials">
-      <a href="https://www.linkedin.com/in/evandro-harrison-hoffmann" target="_blank">
-        <i class="fab fa-linkedin" aria-hidden="true"></i> Evandro
-      </a>
-      <a href="https://www.linkedin.com/in/fabio-gustavo-hoffmann-03931625" target="_blank">
-        <i class="fab fa-linkedin" aria-hidden="true"></i> Fabio
-      </a>
-    </div>
+    Si vous avez des idées, des retours ou si quelque chose ne fonctionne pas correctement, nous serions ravis d’[en discuter avec vous](/contact).
 
     ---
 
@@ -548,20 +537,21 @@ lang:
   label: Langue
 giftly_page:
   title: "Giftly — N'oubliez plus aucun anniversaire"
-  description: "Giftly garde les personnes que vous aimez, les dates qui comptent et les idées cadeaux à ne pas oublier. Des rappels qui arrivent à temps pour faire les boutiques, et environ 890 suggestions choisies selon les goûts, l'âge et les tailles — sur iPhone, iPad et Mac, synchronisé en privé via iCloud."
-  og_description: "Les personnes que vous aimez, les dates qui comptent et les idées cadeaux à ne pas oublier — sur iPhone, iPad et Mac."
+  description: "Giftly garde les personnes que vous aimez, les dates qui comptent et les idées cadeaux à ne pas oublier. Des rappels qui arrivent à temps pour faire les boutiques, et environ 890 suggestions choisies selon les goûts, l'âge et les tailles — sur iPhone, iPad, Mac et Android, sans compte."
+  og_description: "Les personnes que vous aimez, les dates qui comptent et les idées cadeaux à ne pas oublier — sur iPhone, iPad, Mac et Android."
   nav_features: "Fonctionnalités"
   nav_suggestions: "Suggestions"
   nav_privacy: "Confidentialité"
   nav_support: "Assistance"
-  hero_kicker: "iPhone · iPad · Mac"
+  hero_kicker: "iPhone · iPad · Mac · Android"
   hero_heading_1: "N'arrivez plus jamais"
   hero_heading_2: "les mains vides"
   hero_lede: "Giftly garde les personnes que vous aimez, les dates qui comptent et les idées cadeaux à ne pas oublier — et vous prévient tant qu'il est encore temps d'agir."
   cta_download: "Télécharger dans l'App Store"
   cta_soon: "Bientôt sur l'App Store"
+  cta_play: "Disponible sur Google Play"
   cta_learn: "Découvrir l'app"
-  hero_platforms: "Gratuit · Sans pub · Sans compte · Synchronisé via iCloud"
+  hero_platforms: "Gratuit · Sans pub · Sans compte · Synchro iCloud sur les appareils Apple"
   icon_alt: "Icône de l'app Giftly"
   features_heading: "Ce que vous oubliez toujours, pris en charge"
   features_sub: "Tout ce que fait Giftly sert à éviter une seule chose : réaliser, trois jours trop tard, que vous l'avez manqué."
@@ -575,8 +565,8 @@ giftly_page:
   f4_body: "Cent centres d'intérêt répartis en quatorze catégories, plus les pointures et les tailles de vêtements — ces détails impossibles à retrouver en boutique."
   f5_title: "Ce que vous avez offert l'an dernier"
   f5_body: "Un court historique par personne, pour que la même écharpe ne revienne jamais deux fois."
-  f6_title: "Sur tous vos appareils"
-  f6_body: "iPhone, iPad et Mac restent synchronisés grâce à votre propre compte iCloud. Rien ne passe par nos serveurs."
+  f6_title: "iPhone, iPad, Mac ou Android"
+  f6_body: "Sur iPhone, iPad et Mac, votre propre compte iCloud garde tout synchronisé. Sur Android, votre liste reste sur votre téléphone. Dans tous les cas, personne de votre liste ne passe par nos serveurs."
   sugg_heading: "Des suggestions à la mesure de chacun"
   sugg_sub: "Environ 890 idées sélectionnées — objets et expériences — adaptées aux goûts, à la relation, aux tailles et surtout à l'âge. Un enfant de sept ans et un grand-parent reçoivent des listes vraiment différentes."
   band_kids: "Enfants"
@@ -600,8 +590,8 @@ giftly_page:
   p1_body: "Aucune inscription"
   p2_title: "Sans pistage"
   p2_body: "Aucune analyse de vos contacts"
-  p3_title: "Votre iCloud"
-  p3_body: "Synchronisé dans votre base de données privée"
+  p3_title: "Vos appareils"
+  p3_body: "Votre iCloud chez Apple, sur l'appareil sous Android"
   p4_title: "34 langues"
   p4_body: "Catalogue de cadeaux compris"
   closer_heading: "Un proche fête bientôt son anniversaire"
