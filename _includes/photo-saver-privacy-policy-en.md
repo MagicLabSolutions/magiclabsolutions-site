@@ -13,9 +13,10 @@ app is used, under a random ID and never with your photos.
 
 You choose photos with Apple's photo picker, which gives the app only the photos you select, not
 your library, and needs no permission to read your library. The app keeps a copy of each photo you
-choose, resized for a TV screen, in its own storage on your device, as part of an album. That copy
-leaves out the photo's metadata, such as where it was taken. Nothing is sent to us until you link a
-TV.
+choose, resized for a TV screen, in its own storage on your device, as part of an album. From
+version 1.2.0, that copy keeps the date and time the photo was taken, if the photo has them. It
+leaves out the rest of the photo's metadata, such as where it was taken. Nothing is sent to us until
+you link a TV.
 
 ## Showing photos on your TV
 
@@ -30,7 +31,11 @@ A Roku can't read your phone, so your photos reach the TV through our server:
   your phone only by a scrambled (hashed) form of it. There's no account, name or email.
 - **Sending albums.** Linking a TV, or switching an album on for it, sends that album's name and
   photos to our server, as the TV-sized copies without their metadata, with your screensaver
-  choices (how long each photo stays; whether the date, weather and quote show).
+  choices (how long each photo stays; whether the date, weather, quote and date taken show).
+- **Date taken.** This option is off unless you switch it on. While it's on, the app also sends the
+  day each photo in those albums was taken, if it knows it, so the TV can show it with the photo. It
+  sends the day only, not the time. When you switch Date taken off, the app sends the albums again
+  without those days, which removes them from our server.
 - **Who sees them.** Only the TVs you link fetch your photos, through links that expire after 12
   hours. Anyone on your Wi-Fi with the app could link one of your TVs to their own phone; it then
   shows their albums instead of yours, and yours are deleted from our server.
@@ -112,8 +117,8 @@ us, under Apple's privacy policy.
 **Photos and albums.** A photo stays on our server only while it is in an album shown on one of your
 TVs. It is deleted from there when you switch that album off for every TV or unlink the TV. From
 version 1.1.1 you can also delete photos and whole albums in the app, and they leave our server too.
-If your phone is offline when you delete something, the app tells the server the next time it opens
-with a connection. The originals in your Photos app are never touched.
+If your phone is offline when you delete something or switch Date taken off, the app tells the server
+the next time it opens with a connection. The originals in your Photos app are never touched.
 
 **Before you delete the app, unlink your TVs.** Our server isn't told when an app is deleted, so
 albums still on a TV stay on the server, and on the TV. If you've already deleted the app, install
