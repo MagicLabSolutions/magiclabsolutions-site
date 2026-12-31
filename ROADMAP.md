@@ -18,7 +18,7 @@ studio's storefront and every app's legal/support home, so it moves with every r
 |---|---|---|
 | Pauta | `/pauta/privacy-policy/`, `/pauta/terms-of-use/`, `/pauta/support/` (en, pt-BR, es) stay up; its app page came off the site | 22/12 |
 | TumTum | flip `coming_soon` and add the store link the day it is approved; keep its pages script-free | at approval |
-| CaseCraft | flip `status` to released and add the store link the day it is approved | at approval |
+| CaseCraft | on Google Play since 30/12; add `store_url` and drop "coming soon" from `availability_note` the day Apple approves it | at approval |
 | Sundust | terms page (only privacy exists) + support page; Steam link when live | Oct |
 | Zuzu, Kinfold, MyRenewals, QRamen, Hooray | support pages (Apple requires a support URL per app) | Oct, one per Friday |
 | Giftly | done (share page, support) — keep the What's New in sync | — |
