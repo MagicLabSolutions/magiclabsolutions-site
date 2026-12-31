@@ -49,7 +49,7 @@ was changed for testing. Why Me? remains in development and has no fabricated ap
 | Poof | unverified | 1 | 0 |
 | Hooray | released | 2 | 0 |
 | Memories | released | 3 | 0 |
-| CaseCraft | development | 6 | 2 |
+| CaseCraft | released | 6 | 2 |
 | Dona Neusa | released | 1 | 0 |
 | Brainfold | released | 2 | 0 |
 | Starwake | development | 0 | 2 |

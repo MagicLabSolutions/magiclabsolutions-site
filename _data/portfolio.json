@@ -595,9 +595,9 @@
     "slug": "casecraft",
     "name": "CaseCraft",
     "category": "games",
-    "status": "development",
+    "status": "released",
     "color": "#78CCC6",
-    "platform": "iPhone · iPad · Mac · Apple TV",
+    "platform": "iPhone · iPad · Mac · Apple TV · Android",
     "demo": "clue",
     "repositories": [
       "CaseCraft"
@@ -611,7 +611,7 @@
       "enigma de lógica"
     ],
     "screenshots": [],
-    "checked_at": "2026-12-28",
+    "checked_at": "2026-12-31",
     "copy": {
       "pt-BR": {
         "headline": "Um crime em cada caso.",
@@ -645,15 +645,16 @@
       }
     ],
     "availability_note": {
-      "en": "Coming soon to the App Store for iPhone, iPad, Mac and Apple TV. London 1964 and its 64 cases are free; every other world is a one-time purchase, or all of them with the All Worlds pass.",
-      "pt-BR": "Em breve na App Store para iPhone, iPad, Mac e Apple TV. Londres 1964 e seus 64 casos são grátis; cada outro mundo é uma compra única, ou todos com o passe Todos os Mundos.",
-      "es": "Muy pronto en la App Store para iPhone, iPad, Mac y Apple TV. Londres 1964 y sus 64 casos son gratis; cada otro mundo es una compra única, o todos con el pase Todos los mundos.",
-      "fr": "Bientôt sur l’App Store pour iPhone, iPad, Mac et Apple TV. Londres 1964 et ses 64 enquêtes sont gratuits ; chaque autre monde est un achat unique, ou tous avec le pass Tous les mondes.",
-      "de": "Bald im App Store für iPhone, iPad, Mac und Apple TV. London 1964 mit 64 Fällen ist gratis; jede weitere Welt ist ein Einmalkauf, oder alle mit dem Pass „Alle Welten“.",
-      "ja": "iPhone、iPad、Mac、Apple TV向けにApp Storeで近日公開。ロンドン1964の64件は無料。ほかのワールドは個別購入、または全ワールドパスですべて。",
-      "ko": "iPhone, iPad, Mac, Apple TV용으로 App Store에 곧 출시됩니다. 런던 1964의 64개 사건은 무료이며, 다른 세계는 개별 구매하거나 모든 세계 패스로 모두 이용할 수 있습니다.",
-      "zh-Hans": "即将登陆 App Store，支持 iPhone、iPad、Mac 和 Apple TV。伦敦 1964 及其 64 个案件免费；其他世界可单独购买，或用全部世界通行证全部解锁。"
-    }
+      "en": "Out now on Google Play. Coming soon to the App Store for iPhone, iPad, Mac and Apple TV. London 1964 and its 64 cases are free; every other world is a one-time purchase, or all of them with the All Worlds pass.",
+      "pt-BR": "Já no Google Play. Em breve na App Store para iPhone, iPad, Mac e Apple TV. Londres 1964 e seus 64 casos são grátis; cada outro mundo é uma compra única, ou todos com o passe Todos os Mundos.",
+      "es": "Ya en Google Play. Muy pronto en la App Store para iPhone, iPad, Mac y Apple TV. Londres 1964 y sus 64 casos son gratis; cada otro mundo es una compra única, o todos con el pase Todos los mundos.",
+      "fr": "Disponible sur Google Play. Bientôt sur l’App Store pour iPhone, iPad, Mac et Apple TV. Londres 1964 et ses 64 enquêtes sont gratuits ; chaque autre monde est un achat unique, ou tous avec le pass Tous les mondes.",
+      "de": "Jetzt bei Google Play. Bald im App Store für iPhone, iPad, Mac und Apple TV. London 1964 mit 64 Fällen ist gratis; jede weitere Welt ist ein Einmalkauf, oder alle mit dem Pass „Alle Welten“.",
+      "ja": "Google Playで配信中。iPhone、iPad、Mac、Apple TV向けにApp Storeで近日公開。ロンドン1964の64件は無料。ほかのワールドは個別購入、または全ワールドパスですべて。",
+      "ko": "Google Play에서 지금 이용할 수 있습니다. iPhone, iPad, Mac, Apple TV용으로 App Store에 곧 출시됩니다. 런던 1964의 64개 사건은 무료이며, 다른 세계는 개별 구매하거나 모든 세계 패스로 모두 이용할 수 있습니다.",
+      "zh-Hans": "现已上架 Google Play。即将登陆 App Store，支持 iPhone、iPad、Mac 和 Apple TV。伦敦 1964 及其 64 个案件免费；其他世界可单独购买，或用全部世界通行证全部解锁。"
+    },
+    "play_url": "https://play.google.com/store/apps/details?id=com.magiclabsolutions.casecraft"
   },
   {
     "slug": "donaneusa",
